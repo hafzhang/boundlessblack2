@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { pageTitle } from "../../lib/seo";
+import { POKEDEX_STATS } from "../../lib/data";
 
 const title = pageTitle("How to Install Boundless Black 2 — Step-by-Step Guide");
 const description =
@@ -174,7 +175,7 @@ const jsonLd = [
       </a>
       <a href="/pokedex/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
         <div class="font-bold text-sm">Full Pokédex →</div>
-        <p class="text-xs text-dark-muted mt-1">All 1,025 species with locations.</p>
+        <p class="text-xs text-dark-muted mt-1">{POKEDEX_STATS.species} species across {POKEDEX_STATS.entries} entries; locations where documented.</p>
       </a>
     </div>
 

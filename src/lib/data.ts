@@ -18,6 +18,18 @@ export const evolutions = evolutionsData;
 export const megaEvolution = megaEvolutionData;
 export const learnsets = learnsetsData as Record<string, any>;
 
+const nationalIds = new Set(pokemon.map((p) => p.national_id).filter(Boolean));
+const documentedPokemon = pokemon.filter((p) => p.in_bb2);
+const documentedNationalIds = new Set(documentedPokemon.map((p) => p.national_id).filter(Boolean));
+
+export const POKEDEX_STATS = {
+  species: nationalIds.size,
+  entries: pokemon.length,
+  variants: pokemon.length - nationalIds.size,
+  documentedEntries: documentedPokemon.length,
+  documentedSpecies: documentedNationalIds.size,
+};
+
 // Build lookup maps
 export const pokemonBySlug = new Map(pokemon.map((p) => [p.slug, p]));
 export const pokemonByName = new Map(pokemon.map((p) => [p.name, p]));

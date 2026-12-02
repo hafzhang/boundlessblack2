@@ -383,6 +383,7 @@ with open(os.path.join(DATA_DIR, "pokemon.json"), encoding="utf-8") as f:
 # Regional forms found in the docs stay as extra pages on top of these.
 # --------------------------------------------------------------------------
 def species_slug(text: str) -> str:
+    text = text.replace("\u2019", "'").replace("\u2018", "'")
     text = text.replace("\u2640", "-f").replace("\u2642", "-m")
     text = strip_accents(text).lower()
     text = re.sub(r"['.]", "", text)
@@ -390,12 +391,31 @@ def species_slug(text: str) -> str:
     return text
 
 
+species_name_by_slug = {species_slug(name): name for name in species_name_en.values()}
+deduped = {}
+for p in pokemon:
+    key = species_slug(p["name"])
+    if key not in deduped:
+        deduped[key] = p
+        continue
+    existing = deduped[key]
+    for flag in ("seen_in_wild", "seen_in_trainers"):
+        existing[flag] = bool(existing.get(flag) or p.get(flag))
+    if key in species_name_by_slug:
+        existing["name"] = species_name_by_slug[key].replace("\u2019", "'").replace("\u2018", "'")
+        existing["slug"] = key
+
+removed_duplicates = len(pokemon) - len(deduped)
+pokemon = list(deduped.values())
+if removed_duplicates:
+    print(f"  Removed {removed_duplicates} duplicate name entries")
+
 used_slugs = {p["slug"] for p in pokemon if p.get("slug")}
-known_names = {p["name"].lower() for p in pokemon}
+known_names = {species_slug(p["name"]) for p in pokemon}
 added_species = 0
 for sid in sorted(species_by_id):
     nm = species_name_en.get(sid)
-    if not nm or nm.lower() in known_names:
+    if not nm or species_slug(nm) in known_names:
         continue
     slug = species_slug(nm)
     if slug in used_slugs:
@@ -404,7 +424,7 @@ for sid in sorted(species_by_id):
             n += 1
         slug = f"{slug}-{n}"
     used_slugs.add(slug)
-    known_names.add(nm.lower())
+    known_names.add(species_slug(nm))
     pokemon.append({
         "name": nm,
         "slug": slug,
@@ -536,7 +556,7 @@ for p in pokemon:
 
     enriched.append(p)
 
-# Mark whether each species is actually obtainable in Boundless Black 2
+# 标记条目是否出现在野外或训练家文档中；不代表玩家可获取
 for p in enriched:
     p["in_bb2"] = bool(p.get("seen_in_wild") or p.get("seen_in_trainers"))
 
@@ -586,8 +606,14 @@ print(f"Wrote type-efficacy.json ({len(type_out['efficacy'])} entries)")
 meta_path = os.path.join(DATA_DIR, "meta.json")
 with open(meta_path, encoding="utf-8") as f:
     meta = json.load(f)
+national_ids = {p["national_id"] for p in enriched if p.get("national_id")}
+documented = [p for p in enriched if p.get("in_bb2")]
 meta["stats"]["total_pokemon"] = len(enriched)
-meta["stats"]["pokemon_in_bb2"] = sum(1 for p in enriched if p.get("in_bb2"))
+meta["stats"]["national_dex_species"] = len(national_ids)
+meta["stats"]["form_and_variant_entries"] = len(enriched) - len(national_ids)
+meta["stats"]["pokemon_in_bb2"] = len(documented)
+meta["stats"]["documented_entries"] = len(documented)
+meta["stats"]["documented_species"] = len({p["national_id"] for p in documented if p.get("national_id")})
 meta["stats"]["pokemon_with_base_stats"] = sum(1 for p in enriched if p.get("base_stats"))
 meta["stats"]["pokemon_with_evolution"] = sum(1 for p in enriched if p.get("evolution"))
 meta["stats"]["pokemon_with_dex_entries"] = sum(1 for p in enriched if p.get("dex_entries"))

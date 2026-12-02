@@ -16,8 +16,9 @@ const list = [...pokemon]
   .filter((p: any) => p.generation === g.gen)
   .sort((a: any, b: any) => (a.national_id || 9999) - (b.national_id || 9999) || a.name.localeCompare(b.name));
 
+const speciesCount = new Set(list.map((p) => p.national_id).filter(Boolean)).size;
 const title = pageTitle(`${getGenerationName(g.gen)} Pokédex — ${g.region}`);
-const description = `All ${list.length} Pokémon introduced in ${getGenerationName(g.gen)} (${g.region}) with base stats, types and links to locations in Boundless Black 2.`;
+const description = `Browse ${speciesCount} species across ${list.length} entries introduced in ${getGenerationName(g.gen)} (${g.region}), with stats and locations where documented.`;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -32,8 +33,8 @@ const description = `All ${list.length} Pokémon introduced in ${getGenerationNa
 
     <h1 class="text-3xl font-extrabold mb-2">{getGenerationName(g.gen)} Pokédex</h1>
     <p class="text-dark-muted mb-5">
-      {list.length} species from {g.region} (#{g.range[0]}–#{g.range[1]}). Each links to its full page
-      with stats, learnset, evolution and wild locations.
+      {speciesCount} species from {g.region} (#{g.range[0]}–#{g.range[1]}), across {list.length} entries
+      including forms and variants. Locations are shown where the developer documentation provides them.
     </p>
 
     <div class="flex flex-wrap gap-1.5 mb-6">

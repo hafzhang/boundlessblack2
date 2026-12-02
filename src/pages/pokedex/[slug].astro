@@ -90,6 +90,8 @@ const dexEntries: Array<{ version: string; text: string }> = (p as any).dex_entr
 const speciesId: number | null = (p as any).species_id ?? null;
 
 const dexIdLabel = nationalId ? `#${String(nationalId).padStart(4, "0")}` : "";
+const speciesName = (p as any).species_name || p.name;
+const isVariant = p.name !== speciesName;
 
 // ---- Mega Evolution (local data, no runtime API) ----
 const megaEntries: any[] = ((megaEvolution as any).entries || []).filter(
@@ -215,8 +217,10 @@ const jsonLd = [
           <div class="flex gap-1.5">
             {p.types.map((t) => <TypeBadge type={t} />)}
           </div>
-          {p.is_regional_form && (
-            <span class="text-[11px] px-2 py-0.5 rounded bg-dark-border text-dark-muted font-bold uppercase tracking-wide">Regional Form</span>
+          {isVariant && (
+            <span class="text-[11px] px-2 py-0.5 rounded bg-dark-border text-dark-muted font-bold uppercase tracking-wide">
+              {p.is_regional_form ? "Regional Form" : "Form / Variant"}
+            </span>
           )}
         </div>
       </div>

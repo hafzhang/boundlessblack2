@@ -1,26 +1,27 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TypeBadge from "../../components/TypeBadge.astro";
-import { pokemon, GENERATIONS } from "../../lib/data";
+import { pokemon, GENERATIONS, POKEDEX_STATS } from "../../lib/data";
 import { pageTitle, pageDescription } from "../../lib/seo";
 
 // Sort alphabetically
 const sorted = [...pokemon].sort((a, b) => a.name.localeCompare(b.name));
 const letters = [...new Set(sorted.map((p) => p.name[0].toUpperCase()))].sort();
-const inBb2 = pokemon.filter((p: any) => p.in_bb2).length;
 ---
 
 <BaseLayout
-  title={pageTitle(`Pokédex — All ${pokemon.length} Pokémon`)}
+  title={pageTitle(`Pokédex — ${POKEDEX_STATS.species} Species`)}
   description={pageDescription(
-    `Complete Pokédex for Boundless Black 2. All ${pokemon.length} Pokémon with base stats, types, abilities, evolution and locations. ${inBb2} are obtainable in the hack.`
+    `Browse ${POKEDEX_STATS.species} species across ${POKEDEX_STATS.entries} Pokédex entries, including forms and variants. ${POKEDEX_STATS.documentedEntries} entries appear in Boundless Black 2 developer documentation.`
   )}
 >
   <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
     <h1 class="text-3xl font-extrabold mb-2">Pokédex</h1>
     <p class="text-dark-muted mb-5">
-      All {sorted.length} Pokémon entries with stats, evolution and encounter data — {inBb2} of them are
-      obtainable in Boundless Black 2.
+      {POKEDEX_STATS.species} National Pokédex species across {POKEDEX_STATS.entries} entries, including
+      {POKEDEX_STATS.variants} separate form and variant pages. {POKEDEX_STATS.documentedEntries} entries
+      covering {POKEDEX_STATS.documentedSpecies} species appear in the developer documentation as wild
+      encounters or trainer Pokémon.
     </p>
 
     <!-- Search + filters -->
@@ -40,11 +41,14 @@ const inBb2 = pokemon.filter((p: any) => p.in_bb2).length;
         ))}
         <span class="mx-1 text-dark-border">|</span>
         <label class="flex items-center gap-1.5 text-xs text-dark-muted cursor-pointer">
-          <input id="dex-bb2" type="checkbox" class="accent-current" /> Only obtainable in BB2
+          <input id="dex-bb2" type="checkbox" class="accent-current" /> Documented in BB2
         </label>
         <span id="dex-shown" class="ml-auto text-xs text-dark-muted"></span>
       </div>
     </div>
+    <p class="text-xs text-dark-muted -mt-2 mb-5">
+      Documented includes trainer-only appearances; it does not guarantee that the player can obtain that entry.
+    </p>
 
     <!-- Generation pages -->
     <div class="flex flex-wrap gap-1.5 mb-6">

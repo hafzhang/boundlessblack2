@@ -65,7 +65,7 @@ def clean_name(raw: str) -> str:
     name = unescape(raw).strip()
     # Remove trailing form qualifiers like "(Aqua Breed)" for now
     # But keep them for disambiguation - Paldean Tauros variants are distinct entries
-    return name
+    return name.replace("\u2019", "'").replace("\u2018", "'")
 
 def parse_lv(text: str) -> tuple[int | None, int | None]:
     """Parse 'Lv 36–41' or 'Lv 5' into (min, max)."""

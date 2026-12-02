@@ -1,5 +1,5 @@
 ---
-import { meta } from "../lib/data";
+import { meta, POKEDEX_STATS } from "../lib/data";
 ---
 
 <footer class="border-t border-dark-border mt-12">
@@ -40,7 +40,7 @@ import { meta } from "../lib/data";
         <li><a href="/disclaimer/" class="hover:text-dark-text">Disclaimer</a></li>
       </ul>
       <ul class="space-y-1 text-xs mt-3">
-        <li>{meta.stats.total_pokemon} Pokémon</li>
+        <li>{POKEDEX_STATS.species} species · {POKEDEX_STATS.entries} entries</li>
         <li>{meta.stats.regions} areas · {meta.stats.encounters} encounters</li>
       </ul>
     </div>
