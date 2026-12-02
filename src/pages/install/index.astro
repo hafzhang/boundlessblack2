@@ -1,0 +1,186 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pageTitle } from "../../lib/seo";
+
+const title = pageTitle("How to Install Boundless Black 2 — Step-by-Step Guide");
+const description =
+  "Install Boundless Black 2 in four steps: dump your own Black 2 ROM, apply the official browser patcher, set up melonDS, then pick your starter. Includes fixes for the most common errors.";
+
+const steps = [
+  {
+    n: "01",
+    title: "Prepare your own Black 2 ROM",
+    body: "Boundless Black 2 is a patch, not a standalone game. You need a legally obtained dump of Pokémon Black 2 or White 2 — ideally a clean, unmodified USA or EUR ROM in .nds format. Do not use a ROM that already has another hack, a translation patch or a save file baked in: the patcher expects the original bytes and will refuse or produce a broken file. If you dumped the cartridge yourself, verify the file size is 268,435,456 bytes (256 MB) for Black 2 and 536,870,912 bytes (512 MB) for White 2.",
+  },
+  {
+    n: "02",
+    title: "Apply the official browser patcher",
+    body: "The project ships a patcher that runs entirely in your browser — nothing is uploaded to a server. Open the patcher from the developer documentation, select your clean ROM, choose the difficulty you want, and let it generate the patched .nds. The output is a new file; keep your original untouched so you can re-patch later when a new version drops. Patching takes a minute or two depending on your machine. If your browser blocks the download, disable any download manager or aggressive ad-blocker for that one page.",
+  },
+  {
+    n: "03",
+    title: "Set up melonDS (or real hardware)",
+    body: "On PC, melonDS is the most compatible emulator for this hack. Install the latest stable release, then open the patched .nds. In Emu settings, enable DS BIOS and firmware files if you have them — the game boots without them, but real firmware avoids save-type detection problems. On Android, use melonDS for Android or DraStic (enable the high-compatibility option). On original hardware, run the patched file from a flashcard or install it as a CIA on a modded 3DS. Save files are standard .sav; back them up before every update.",
+  },
+  {
+    n: "04",
+    title: "Pick your starter and start the run",
+    body: "After the intro you choose between Snivy, Tepig and Oshawott — the same three Unova starters as the original Black 2, but with updated movepools and evolutions available earlier. Snivy is the hardest start because Grass has poor coverage against the first two gyms; Tepig is the easiest thanks to Fire/Fighting coverage; Oshawott is the most balanced. Whichever you pick, the level cap starts at 15 and only rises after each gym, so plan your team around the caps on the level caps page.",
+  },
+];
+
+const errors = [
+  ["The patcher says “invalid ROM”", "Your file is not a clean Black 2 / White 2 dump. Re-dump the cartridge, or verify the file hash against a known-good dump. Trimmed ROMs and .zip files renamed to .nds both fail."],
+  ["Patched ROM shows a white or black screen", "Usually a patcher/ROM region mismatch or an outdated emulator. Use the latest melonDS, make sure you selected the correct base ROM, and re-apply the patch. On Android, enable the compatibility mode."],
+  ["The game freezes after the title screen", "Missing firmware files or a save type issue. In melonDS, set the save type manually to “Auto” and provide DS BIOS/firmware. Delete any old .sav created by a different hack."],
+  ["“Save file corrupted” on load", "The .sav was created by a different game or a different hack version. Start a fresh save, or restore a backup made with this patch."],
+  ["Trainers are far above my level", "You are above the level cap. The cap is enforced by obedience, not by blocking EXP: over-levelled Pokémon may disobey. Check the current cap on the level caps page."],
+  ["No EXP after a battle", "You reached the current level cap for your badge count. Beat the next gym leader to raise it."],
+  ["Patcher download never finishes", "The patcher builds the ROM in browser memory. Close other tabs, use a desktop browser, and make sure you have at least 1 GB of free RAM."],
+  ["Updates overwrite my save", "Never replace your .sav when updating the patch. Keep the old .sav, copy it next to the new .nds, and rename it to match the new file name."],
+];
+
+const faqs = [
+  {
+    q: "Do I need a ROM to play Boundless Black 2?",
+    a: "Yes. Boundless Black 2 is distributed as a patch, so you must supply your own legally obtained Pokémon Black 2 or White 2 ROM. This site does not host ROMs or pre-patched files.",
+  },
+  {
+    q: "Can I install Boundless Black 2 on a phone?",
+    a: "Yes. Apply the patch on a desktop browser, then copy the patched .nds to your phone and open it with melonDS for Android or DraStic. iOS users need an emulator that supports .nds files.",
+  },
+  {
+    q: "Does the patcher work on macOS or Linux?",
+    a: "The patcher runs in the browser, so any modern desktop OS works. You only need a browser and enough RAM to hold the ROM in memory.",
+  },
+  {
+    q: "Will my original Black 2 save work?",
+    a: "No. Boundless Black 2 changes maps, trainers and Pokémon data, so original saves are incompatible. Start a new save and keep your vanilla save backed up separately.",
+  },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: "How to install Boundless Black 2",
+    description: "Patch your own Black 2 ROM, run it in melonDS and choose a starter.",
+    totalTime: "PT30M",
+    step: steps.map((s, i) => ({
+      "@type": "HowToStep",
+      position: i + 1,
+      name: s.title,
+      text: s.body,
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://boundlessblack2.guide/" },
+      { "@type": "ListItem", position: 2, name: "Install", item: "https://boundlessblack2.guide/install/" },
+    ],
+  },
+];
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Install</span>
+    </nav>
+
+    <h1 class="text-3xl md:text-4xl font-extrabold mb-3">How to Install Boundless Black 2</h1>
+    <p class="text-dark-muted mb-6">
+      Boundless Black 2 is a ROM hack of Pokémon Black 2, so “installing” it means patching your own
+      clean ROM and running the result in an emulator or on modded hardware. The whole process takes
+      about 30 minutes and needs no account, no installer and no admin rights.
+    </p>
+
+    <div class="bg-dark-card border border-dark-border rounded-xl p-5 mb-8">
+      <h2 class="font-bold mb-2 text-sm uppercase tracking-wide text-dark-accent">Before you start</h2>
+      <ul class="text-sm space-y-1.5 text-dark-muted list-disc pl-5">
+        <li>A legally obtained, clean <strong class="text-dark-text">Pokémon Black 2 or White 2</strong> ROM (.nds)</li>
+        <li>A desktop browser with ~1 GB free RAM (the patcher runs locally)</li>
+        <li><strong class="text-dark-text">melonDS</strong> on PC, or melonDS / DraStic on Android</li>
+        <li>A flashcard or modded 3DS if you want to play on real hardware</li>
+        <li>30 minutes and a backup folder for your saves</li>
+      </ul>
+    </div>
+
+    <ol class="space-y-6 mb-10">
+      {steps.map((s) => (
+        <li class="flex gap-4">
+          <div class="shrink-0 w-10 h-10 rounded-lg bg-dark-accent/15 text-dark-accent font-extrabold flex items-center justify-center text-sm">
+            {s.n}
+          </div>
+          <div>
+            <h2 class="text-lg font-bold mb-1.5">{s.title}</h2>
+            <p class="text-sm text-dark-muted leading-relaxed">{s.body}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    <h2 class="text-2xl font-bold mb-3">Common errors and fixes</h2>
+    <div class="overflow-x-auto mb-10">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+            <th class="text-left py-2 pr-4">Symptom</th>
+            <th class="text-left py-2">Fix</th>
+          </tr>
+        </thead>
+        <tbody>
+          {errors.map(([symptom, fix]) => (
+            <tr class="border-b border-dark-border/50 align-top">
+              <td class="py-3 pr-4 font-semibold whitespace-nowrap">{symptom}</td>
+              <td class="py-3 text-dark-muted">{fix}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="text-2xl font-bold mb-3">Frequently asked questions</h2>
+    <div class="space-y-2 mb-10">
+      {faqs.map((f) => (
+        <details open class="bg-dark-card rounded-xl border border-dark-border p-4">
+          <summary class="font-bold text-sm cursor-pointer select-none">{f.q}</summary>
+          <p class="text-sm text-dark-muted mt-2">{f.a}</p>
+        </details>
+      ))}
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-3">
+      <a href="/starters/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Choose a starter →</div>
+        <p class="text-xs text-dark-muted mt-1">Snivy, Tepig or Oshawott compared.</p>
+      </a>
+      <a href="/level-caps/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Level caps →</div>
+        <p class="text-xs text-dark-muted mt-1">15 → 21 → 28 … up to 74.</p>
+      </a>
+      <a href="/pokedex/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Full Pokédex →</div>
+        <p class="text-xs text-dark-muted mt-1">All 1,025 species with locations.</p>
+      </a>
+    </div>
+
+    <p class="text-xs text-dark-muted border-t border-dark-border pt-4 mt-8">
+      This guide is unofficial and does not host game ROMs, patches or Nintendo assets. Pokémon is a
+      trademark of Nintendo / Game Freak. See the <a href="/disclaimer/" class="underline hover:text-dark-text">disclaimer</a>.
+    </p>
+  </section>
+</BaseLayout>

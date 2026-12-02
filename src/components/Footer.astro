@@ -3,10 +3,10 @@ import { meta } from "../lib/data";
 ---
 
 <footer class="border-t border-dark-border mt-12">
-  <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-dark-muted grid md:grid-cols-3 gap-6">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-dark-muted grid sm:grid-cols-2 md:grid-cols-4 gap-6">
     <div>
       <p class="font-bold text-dark-text mb-2">Boundless Black 2 Guide</p>
-      <p>Complete data guide for the Boundless Black 2 ROM hack.</p>
+      <p>Data-first reference for the Boundless Black 2 ROM hack — Unova and Johto.</p>
       <p class="mt-2 text-xs">Data source: Developer Documentation {meta.data_version}</p>
     </div>
     <div>
@@ -14,20 +14,40 @@ import { meta } from "../lib/data";
       <ul class="space-y-1">
         <li><a href="/pokedex/" class="hover:text-dark-text">Pokédex</a></li>
         <li><a href="/routes/" class="hover:text-dark-text">Routes</a></li>
+        <li><a href="/mega-evolution/" class="hover:text-dark-text">Mega Evolution</a></li>
+        <li><a href="/evolutions/" class="hover:text-dark-text">Evolution Chains</a></li>
+        <li><a href="/legendaries/" class="hover:text-dark-text">Legendaries</a></li>
+        <li><a href="/regional-forms/" class="hover:text-dark-text">Regional Forms</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-bold text-dark-text mb-2">Tools &amp; Guides</p>
+      <ul class="space-y-1">
+        <li><a href="/install/" class="hover:text-dark-text">How to Install</a></li>
+        <li><a href="/level-caps/" class="hover:text-dark-text">Level Caps</a></li>
+        <li><a href="/starters/" class="hover:text-dark-text">Starters</a></li>
+        <li><a href="/items/" class="hover:text-dark-text">Items &amp; Shops</a></li>
+        <li><a href="/living-dex/" class="hover:text-dark-text">Living Dex Tracker</a></li>
         <li><a href="/patch/" class="hover:text-dark-text">Patch Notes</a></li>
       </ul>
     </div>
     <div>
-      <p class="font-bold text-dark-text mb-2">Data</p>
-      <ul class="space-y-1 text-xs">
+      <p class="font-bold text-dark-text mb-2">Site</p>
+      <ul class="space-y-1">
+        <li><a href="/about/" class="hover:text-dark-text">About</a></li>
+        <li><a href="/contact/" class="hover:text-dark-text">Contact</a></li>
+        <li><a href="/privacy/" class="hover:text-dark-text">Privacy Policy</a></li>
+        <li><a href="/disclaimer/" class="hover:text-dark-text">Disclaimer</a></li>
+      </ul>
+      <ul class="space-y-1 text-xs mt-3">
         <li>{meta.stats.total_pokemon} Pokémon</li>
-        <li>{meta.stats.regions} Regions</li>
-        <li>{meta.stats.encounters} Wild encounters</li>
+        <li>{meta.stats.regions} areas · {meta.stats.encounters} encounters</li>
       </ul>
     </div>
   </div>
   <div class="max-w-6xl mx-auto px-4 pb-6 text-xs text-dark-muted/70">
-    This is an unofficial fan site. Pokémon and related content are © Nintendo/Game Freak.
-    Data sourced from <a href="https://github.com/magickappy/boundless-black-2" class="underline hover:text-dark-text" target="_blank" rel="noopener">magickappy/boundless-black-2</a>.
+    This is an unofficial fan site. Pokémon and related content are © Nintendo/Game Freak. We do not
+    host ROMs, patches or game files. Data sourced from
+    <a href="https://github.com/magickappy/boundless-black-2" class="underline hover:text-dark-text" target="_blank" rel="noopener">magickappy/boundless-black-2</a>.
   </div>
 </footer>

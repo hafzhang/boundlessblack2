@@ -104,6 +104,10 @@ print("\n=== Parsing regions & wild encounters ===")
 regions = []
 encounters = []
 
+# Regions that appear several times (different floors / story stages) are kept
+# as separate pages: second occurrence gets "-2", third "-3", ...
+_region_occurrence = defaultdict(int)
+
 # Find all <section class="route" data-phase="..."> blocks
 # Use a simple regex to find boundaries
 route_pat = re.compile(
@@ -124,7 +128,10 @@ for m in route_pat.finditer(html):
     if not h2_m:
         continue
     region_name = unescape(h2_m.group(1))
-    region_slug = slugify(region_name)
+    base_slug = slugify(region_name)
+    _region_occurrence[(base_slug, phase)] += 1
+    _occ = _region_occurrence[(base_slug, phase)]
+    region_slug = base_slug if _occ == 1 else f"{base_slug}-{_occ}"
 
     region_entry = {
         "slug": region_slug,
@@ -382,33 +389,12 @@ print(f"  Regional forms: {sum(1 for p in pokemon_list if p['is_regional_form'])
 # 5. De-duplicate regions (same name in same phase)
 # ---------------------------------------------------------------------------
 
-print("\n=== De-duplicating regions ===")
+print("\n=== Finalising regions ===")
 
-# Some regions appear multiple times in the same phase (e.g. Relic Passage has 2 sections)
-# Merge encounters under one region entry
-region_key = lambda r: (r["slug"], r["phase"])
-
-merged_regions = {}
-for r in regions:
-    key = region_key(r)
-    if key not in merged_regions:
-        merged_regions[key] = r
-    else:
-        # Merge methods and update counts
-        existing = merged_regions[key]
-        for m in r["encounter_methods"]:
-            if m not in existing["encounter_methods"]:
-                existing["encounter_methods"].append(m)
-        existing["encounter_count"] += r["encounter_count"]
-        if r["level_min"] is not None:
-            if existing["level_min"] is None or r["level_min"] < existing["level_min"]:
-                existing["level_min"] = r["level_min"]
-        if r["level_max"] is not None:
-            if existing["level_max"] is None or r["level_max"] > existing["level_max"]:
-                existing["level_max"] = r["level_max"]
-
-regions = sorted(merged_regions.values(), key=lambda r: (r["phase"], r["name"]))
-print(f"  Regions after merge: {len(regions)}")
+# Each documented section is its own page (repeated names get -2/-3 suffixes),
+# so no merging is done here.
+regions = sorted(regions, key=lambda r: (r["phase"], r["name"], r["slug"]))
+print(f"  Regions total: {len(regions)}")
 
 # Also de-duplicate encounters (same pokemon + same method in same region)
 encounter_key = lambda e: (e["region_slug"], e["pokemon_name"], e["encounter_method"])

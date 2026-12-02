@@ -1,0 +1,132 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { megaEvolution } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+const title = pageTitle("Items & Shops — Ability Capsule, Mints, Mega Stones");
+const description =
+  "Where to buy Ability Capsules, Ability Patches, Bottle Caps and Nature Mints in Boundless Black 2, plus the full Mega Stone list by gym badge.";
+
+const entries = (megaEvolution as any).entries || [];
+const stoneGroups = new Map<number, number>();
+for (const e of entries) stoneGroups.set(e.badge, (stoneGroups.get(e.badge) || 0) + 1);
+const stoneSummary = [...stoneGroups.entries()].sort((a, b) => a[0] - b[0]);
+
+const reminderGirl = [
+  { item: "Ability Capsule", price: "$30,000", effect: "Switches a Pokémon between its two normal abilities." },
+  { item: "Ability Patch", price: "$100,000", effect: "Unlocks the hidden ability (or reverts to a normal one)." },
+  { item: "Bottle Cap", price: "$50,000", effect: "Hyper-trains one stat to its maximum IV." },
+  { item: "Gold Bottle Cap", price: "$300,000", effect: "Hyper-trains all six stats at once." },
+  { item: "Nature Mint (each)", price: "$20,000", effect: "Changes the stat nature of one Pokémon; all 21 natures are sold." },
+];
+
+const doctor = [
+  { item: "Vitamins", price: "$1,000", effect: "EV training items (Protein, Carbos, HP Up, etc.)." },
+  { item: "EV-reducing Berries", price: "$200", effect: "Remove unwanted EVs (Pomeg, Kelpsy, Qualot…)." },
+  { item: "Fresh Start Mochi", price: "$5,000", effect: "Resets all EVs of one Pokémon." },
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://boundlessblack2.guide/" },
+    { "@type": "ListItem", position: 2, name: "Items", item: "https://boundlessblack2.guide/items/" },
+  ],
+};
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Items</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-3">Items &amp; Shops</h1>
+    <p class="text-sm text-dark-muted mb-8 leading-relaxed">
+      Competitive items in Boundless Black 2 are concentrated in one place: the
+      <strong class="text-dark-text">reminder girl at the World Tournament grounds</strong>. She sells
+      ability items, Bottle Caps and every Nature Mint, so you can fix a Pokémon's ability, IVs and
+      nature without breeding. Prices below are from the developer documentation.
+    </p>
+
+    <h2 class="text-xl font-bold mb-3">Reminder girl — World Tournament grounds</h2>
+    <div class="overflow-x-auto mb-8">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+            <th class="text-left py-2 pr-4">Item</th>
+            <th class="text-right py-2 pr-4">Price</th>
+            <th class="text-left py-2">Effect</th>
+          </tr>
+        </thead>
+        <tbody>
+          {reminderGirl.map((i) => (
+            <tr class="border-b border-dark-border/50 align-top">
+              <td class="py-2.5 pr-4 font-semibold whitespace-nowrap">{i.item}</td>
+              <td class="py-2.5 pr-4 text-right font-mono">{i.price}</td>
+              <td class="py-2.5 text-dark-muted">{i.effect}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="text-xl font-bold mb-3">Doctor — World Tournament grounds</h2>
+    <div class="overflow-x-auto mb-6">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+            <th class="text-left py-2 pr-4">Item</th>
+            <th class="text-right py-2 pr-4">Price</th>
+            <th class="text-left py-2">Effect</th>
+          </tr>
+        </thead>
+        <tbody>
+          {doctor.map((i) => (
+            <tr class="border-b border-dark-border/50 align-top">
+              <td class="py-2.5 pr-4 font-semibold whitespace-nowrap">{i.item}</td>
+              <td class="py-2.5 pr-4 text-right font-mono">{i.price}</td>
+              <td class="py-2.5 text-dark-muted">{i.effect}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="text-sm text-dark-muted mb-8 leading-relaxed">
+      Vitamins are also available through BP exchange, the Shopping Mall Nine and the Goldenrod
+      Department Store 4F, which is usually cheaper than buying them in bulk at the tournament grounds.
+    </p>
+
+    <h2 class="text-xl font-bold mb-3">Mega Stones by badge</h2>
+    <p class="text-sm text-dark-muted mb-4 leading-relaxed">
+      There are <strong class="text-dark-text">{entries.length} Mega Stones</strong> in total. They
+      unlock in batches tied to gym badges, so you cannot collect them all in one sweep of Unova.
+    </p>
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+      {stoneSummary.map(([badge, count]) => (
+        <a href={`/mega-evolution/#badge-${badge}`} class="bg-dark-card border border-dark-border rounded-lg p-3 text-center hover:border-dark-accent/50">
+          <div class="text-2xl font-extrabold text-dark-accent font-mono">{count}</div>
+          <div class="text-xs text-dark-muted mt-0.5">{badge === 9 ? "Post-game" : `${badge} badge${badge === 1 ? "" : "s"}`}</div>
+        </a>
+      ))}
+    </div>
+    <a href="/mega-evolution/" class="inline-block text-sm text-dark-accent hover:underline mb-10">
+      See every Mega Stone and its exact location →
+    </a>
+
+    <div class="grid sm:grid-cols-2 gap-3">
+      <a href="/pokedex/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Full Pokédex →</div>
+        <p class="text-xs text-dark-muted mt-1">Find which Pokémon benefits from each item.</p>
+      </a>
+      <a href="/living-dex/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Living Dex tracker →</div>
+        <p class="text-xs text-dark-muted mt-1">Track caught Pokémon in your browser.</p>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

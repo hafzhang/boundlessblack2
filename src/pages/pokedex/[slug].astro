@@ -4,8 +4,8 @@ import TypeBadge from "../../components/TypeBadge.astro";
 import StatsTable from "../../components/StatsTable.astro";
 import TypeDefenses from "../../components/TypeDefenses.astro";
 import EvolutionChain from "../../components/EvolutionChain.astro";
-import { pokemon, encounters, megaEvolution } from "../../lib/data";
-import { pageTitle } from "../../lib/seo";
+import { pokemon, encounters, megaEvolution, learnsets, artworkUrl } from "../../lib/data";
+import { pageTitle, TYPE_COLORS } from "../../lib/seo";
 
 export function getStaticPaths() {
   return pokemon.map((p) => ({
@@ -100,11 +100,97 @@ const megaEntries: any[] = ((megaEvolution as any).entries || []).filter(
 const STAT_LABELS: Record<string, string> = {
   hp: "HP", attack: "Atk", defense: "Def", sp_atk: "SpA", sp_def: "SpD", speed: "Spe",
 };
+
+// ---- Full learnset (local JSON, no runtime API) ----
+const learnset = speciesId !== null ? learnsets[String(speciesId)] ?? null : null;
+const LEARNSET_GROUPS = [
+  { key: "level", label: "Level-up", hasLevel: true },
+  { key: "machine", label: "TM / HM", hasLevel: false },
+  { key: "egg", label: "Egg moves", hasLevel: false },
+  { key: "tutor", label: "Tutor moves", hasLevel: false },
+] as const;
+const learnsetCount = learnset
+  ? (learnset.level?.length || 0) + (learnset.machine?.length || 0) + (learnset.egg?.length || 0) + (learnset.tutor?.length || 0)
+  : 0;
+const learnsetLabel = learnset?.version_group === "black-2-white-2"
+  ? "Black 2 / White 2 learnset"
+  : learnset
+    ? "Latest learnset (this species postdates Gen 5)"
+    : "";
+
+// ---- FAQ content (also emitted as FAQPage JSON-LD) ----
+const topStat = baseStats
+  ? Object.entries(baseStats)
+      .filter(([k]) => k !== "total")
+      .sort((a, b) => (b[1] as number) - (a[1] as number))[0]
+  : null;
+
+const catchAnswer = locations.length
+  ? `Yes. ${p.name} appears in ${locations.length} documented location${locations.length === 1 ? "" : "s"} — ${locations
+      .slice(0, 3)
+      .map((l: any) => l.region_name)
+      .join(", ")}${locations.length > 3 ? " and more" : ""}. Encounter methods include ${[
+      ...new Set(locations.flatMap((l: any) => l.methods.map((m: any) => m.method))),
+    ]
+      .slice(0, 4)
+      .join(", ")}.`
+  : `No. ${p.name} is not available in the wild in Boundless Black 2 according to the developer documentation${
+      p.seen_in_trainers ? ", although in-game trainers use it" : ""
+    }.`;
+
+const statsAnswer = baseStats
+  ? `${p.name} is a ${p.types.join("/")} type${genus ? ` (${genus})` : ""}. Its base stat total is ${baseStats.total}${
+      topStat ? `, and its highest stat is ${STAT_LABELS[topStat[0]] ?? topStat[0]} at ${topStat[1]}` : ""
+    }.`
+  : `Base stats for ${p.name} are not available in the current dataset.`;
+
+const evo = (p as any).evolution;
+let evoAnswer = "";
+if (evo && (evo.evolves_from || (evo.evolves_to && evo.evolves_to.length))) {
+  const from = evo.evolves_from ? `${p.name} evolves from ${evo.evolves_from.name} (${evo.evolves_from.method}).` : "";
+  const to = evo.evolves_to?.length
+    ? `It evolves into ${evo.evolves_to.map((e: any) => `${e.name} (${e.method})`).join(" or ")}.`
+    : "";
+  evoAnswer = `${from} ${to}`.trim();
+} else {
+  evoAnswer = `${p.name} does not evolve${evo ? "" : " (evolution data is unavailable)"}.`;
+}
+
+const faqs = [
+  { q: `Where can I catch ${p.name} in Boundless Black 2?`, a: catchAnswer },
+  { q: `What type and base stats does ${p.name} have?`, a: statsAnswer },
+  { q: `How does ${p.name} evolve?`, a: evoAnswer },
+];
+
+const ogImage = artworkUrl(nationalId);
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://boundlessblack2.guide/" },
+      { "@type": "ListItem", position: 2, name: "Pokédex", item: "https://boundlessblack2.guide/pokedex/" },
+      { "@type": "ListItem", position: 3, name: p.name, item: `https://boundlessblack2.guide/pokedex/${p.slug}/` },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  },
+];
 ---
 
 <BaseLayout
   title={pageTitle(`${p.name} Pokédex: stats, evolution, locations & more`)}
   description={`${p.name} in Boundless Black 2 — ${p.types.join("/")} type, base stats${baseStats ? ` (total ${baseStats.total})` : ""}, abilities, evolution and ${locations.length} location${locations.length === 1 ? "" : "s"} where you can catch it.`}
+  image={ogImage}
+  jsonLd={jsonLd}
 >
   <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
     <!-- Breadcrumb -->
@@ -388,8 +474,71 @@ const STAT_LABELS: Record<string, string> = {
       </div>
     )}
 
-    <!-- Moves observed -->
-    {p.moves && p.moves.length > 0 && (
+    <!-- Full learnset -->
+    {learnset && learnsetCount > 0 && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Moves &amp; Learnset</h2>
+        <p class="text-xs text-dark-muted mb-3">
+          {learnsetLabel} — {learnsetCount} moves, grouped by how they are learned. Data from PokeAPI.
+        </p>
+        <div class="space-y-3">
+          {LEARNSET_GROUPS.map((group) => {
+            const rows: any[] = learnset[group.key] || [];
+            if (!rows.length) return null;
+            return (
+              <details open={group.key === "level"} class="bg-dark-card rounded-xl border border-dark-border">
+                <summary class="px-4 py-3 cursor-pointer font-bold text-sm select-none">
+                  {group.label} <span class="text-dark-muted font-normal">({rows.length})</span>
+                </summary>
+                <div class="overflow-x-auto px-2 pb-3">
+                  <table class="w-full text-sm border-collapse">
+                    <thead>
+                      <tr class="text-[11px] uppercase tracking-wide text-dark-muted border-b border-dark-border">
+                        {group.hasLevel && <th class="text-left py-2 px-2">Lv.</th>}
+                        <th class="text-left py-2 px-2">Move</th>
+                        <th class="text-left py-2 px-2">Type</th>
+                        <th class="text-left py-2 px-2">Cat.</th>
+                        <th class="text-right py-2 px-2">Power</th>
+                        <th class="text-right py-2 px-2">Acc.</th>
+                        <th class="text-right py-2 px-2">PP</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {rows.map((row) => {
+                        const off = group.hasLevel ? 1 : 0;
+                        const lv = group.hasLevel ? row[0] : null;
+                        const name = row[off];
+                        const type = row[off + 1];
+                        const power = row[off + 2];
+                        const acc = row[off + 3];
+                        const pp = row[off + 4];
+                        const cat = row[off + 5];
+                        return (
+                          <tr class="border-b border-dark-border/40">
+                            {group.hasLevel && <td class="py-1.5 px-2 font-mono text-dark-muted">{lv > 0 ? lv : "—"}</td>}
+                            <td class="py-1.5 px-2 font-medium">{name}</td>
+                            <td class="py-1.5 px-2">
+                              <span class="text-xs font-bold" style={`color:${TYPE_COLORS[type] || "#9fa19f"}`}>{type}</span>
+                            </td>
+                            <td class="py-1.5 px-2 text-xs text-dark-muted">{cat}</td>
+                            <td class="py-1.5 px-2 text-right font-mono">{power ?? "—"}</td>
+                            <td class="py-1.5 px-2 text-right font-mono">{acc ?? "—"}</td>
+                            <td class="py-1.5 px-2 text-right font-mono">{pp ?? "—"}</td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+            );
+          })}
+        </div>
+      </div>
+    )}
+
+    <!-- Moves observed (fallback when no learnset) -->
+    {!learnset && p.moves && p.moves.length > 0 && (
       <div class="mb-6">
         <h2 class="text-xl font-bold mb-3">Moves Observed</h2>
         <p class="text-xs text-dark-muted mb-3">* Moves seen on trainer-owned {p.name} in the developer docs — not a complete learnset.</p>
@@ -400,6 +549,19 @@ const STAT_LABELS: Record<string, string> = {
         </div>
       </div>
     )}
+
+    <!-- FAQ -->
+    <section class="mb-6">
+      <h2 class="text-xl font-bold mb-3">Frequently Asked Questions</h2>
+      <div class="space-y-2">
+        {faqs.map((f) => (
+          <details open class="bg-dark-card rounded-xl border border-dark-border p-4">
+            <summary class="font-bold text-sm cursor-pointer select-none">{f.q}</summary>
+            <p class="text-sm text-dark-muted mt-2">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
 
     <!-- Data source note -->
     <p class="text-xs text-dark-muted border-t border-dark-border pt-4 mt-8">

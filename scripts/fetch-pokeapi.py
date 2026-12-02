@@ -28,7 +28,13 @@ FILES = [
     "items.csv",
     "item_names.csv",
     "versions.csv",
+    "version_groups.csv",
     "type_efficacy.csv",
+    "pokemon_moves.csv",
+    "moves.csv",
+    "move_names.csv",
+    "move_learn_methods.csv",
+    "move_damage_classes.csv",
 ]
 
 os.makedirs(OUT_DIR, exist_ok=True)

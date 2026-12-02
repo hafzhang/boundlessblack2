@@ -1,8 +1,9 @@
 import type { APIRoute } from "astro";
-import { pokemon, regions } from "../lib/data";
+import { pokemon, regions, GENERATIONS } from "../lib/data";
 
 const STATIC_PATHS = [
   "/",
+  "/install/",
   "/pokedex/",
   "/routes/",
   "/mega-evolution/",
@@ -10,12 +11,21 @@ const STATIC_PATHS = [
   "/legendaries/",
   "/regional-forms/",
   "/patch/",
+  "/level-caps/",
+  "/living-dex/",
+  "/items/",
+  "/starters/",
+  "/about/",
+  "/contact/",
+  "/privacy/",
+  "/disclaimer/",
 ];
 
 export const GET: APIRoute = ({ site }) => {
   const base = (site?.toString() || "https://boundlessblack2.guide/").replace(/\/$/, "");
   const urls = [
     ...STATIC_PATHS,
+    ...GENERATIONS.map((g) => `/pokedex/gen-${g.gen}/`),
     ...pokemon.map((p: any) => `/pokedex/${p.slug}/`),
     ...regions.map((r: any) => `/routes/${r.slug}/`),
   ];

@@ -1,6 +1,8 @@
 /** Shared SEO helpers and slug utilities. */
 
 export function pageTitle(title: string, siteName = "Boundless Black 2 Guide"): string {
+  // Keep titles under ~62 chars so Google does not truncate them.
+  if (title.length + siteName.length + 3 > 62) return title;
   return `${title} | ${siteName}`;
 }
 

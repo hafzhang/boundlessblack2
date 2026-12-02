@@ -6,11 +6,23 @@ import Footer from "../components/Footer.astro";
 export interface Props {
   title?: string;
   description?: string;
+  image?: string | null;
+  jsonLd?: Record<string, any> | Record<string, any>[];
 }
 
-const { title = "Boundless Black 2 — Complete Guide", description = "All 1025 Pokémon, 156 Routes, version updates and more." } = Astro.props;
----
+const {
+  title = "Boundless Black 2 Guide — Pokédex, Routes, Install & Updates",
+  description = "Unofficial guide to the Boundless Black 2 ROM hack: full Pokédex, all 161 routes, wild encounters, Mega Stones, level caps and installation steps.",
+  image = null,
+  jsonLd = [],
+} = Astro.props;
 
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
+const blocks = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
+const imageUrl = image
+  ? new URL(image, Astro.site ?? Astro.url).toString()
+  : undefined;
+---
 <!doctype html>
 <html lang="en">
   <head>
@@ -20,16 +32,23 @@ const { title = "Boundless Black 2 — Complete Guide", description = "All 1025 
     <meta name="description" content={description} />
     <meta name="theme-color" content="#15171c" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href={Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined} />
-    <!-- OG -->
+    {canonical && <link rel="canonical" href={canonical} />}
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:site_name" content="Boundless Black 2 Guide" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    {imageUrl && <meta property="og:image" content={imageUrl} />}
+    {imageUrl && <meta property="og:image:alt" content={title} />}
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content={imageUrl ? "summary_large_image" : "summary"} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    {imageUrl && <meta name="twitter:image" content={imageUrl} />}
+    {blocks.map((block) => (
+      <script type="application/ld+json" set:html={JSON.stringify(block)} />
+    ))}
   </head>
   <body class="min-h-screen flex flex-col">
     <Header />

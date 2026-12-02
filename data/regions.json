@@ -31,7 +31,18 @@
     ],
     "level_min": 78,
     "level_max": 80,
-    "encounter_count": 48
+    "encounter_count": 24
+  },
+  {
+    "slug": "burned-tower-2",
+    "name": "Burned Tower",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 24
   },
   {
     "slug": "cianwood-city",
@@ -78,8 +89,21 @@
       "Fishing"
     ],
     "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "dark-cave-2",
+    "name": "Dark Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 89,
     "level_max": 91,
-    "encounter_count": 56
+    "encounter_count": 34
   },
   {
     "slug": "dragons-den",
@@ -114,7 +138,18 @@
     ],
     "level_min": 89,
     "level_max": 91,
-    "encounter_count": 36
+    "encounter_count": 12
+  },
+  {
+    "slug": "ice-path-2",
+    "name": "Ice Path",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 89,
+    "level_max": 91,
+    "encounter_count": 24
   },
   {
     "slug": "ilex-forest",
@@ -152,7 +187,44 @@
     ],
     "level_min": 85,
     "level_max": 87,
-    "encounter_count": 90
+    "encounter_count": 22
+  },
+  {
+    "slug": "mt-mortar-2",
+    "name": "Mt. Mortar",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 85,
+    "level_max": 87,
+    "encounter_count": 24
+  },
+  {
+    "slug": "mt-mortar-3",
+    "name": "Mt. Mortar",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 85,
+    "level_max": 87,
+    "encounter_count": 22
+  },
+  {
+    "slug": "mt-mortar-4",
+    "name": "Mt. Mortar",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 85,
+    "level_max": 87,
+    "encounter_count": 22
   },
   {
     "slug": "mt-silver",
@@ -573,7 +645,18 @@
     ],
     "level_min": 79,
     "level_max": 81,
-    "encounter_count": 34
+    "encounter_count": 22
+  },
+  {
+    "slug": "ruins-of-alph-2",
+    "name": "Ruins of Alph",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 12
   },
   {
     "slug": "slowpoke-well",
@@ -597,7 +680,18 @@
     ],
     "level_min": 79,
     "level_max": 81,
-    "encounter_count": 24
+    "encounter_count": 12
+  },
+  {
+    "slug": "sprout-tower-2",
+    "name": "Sprout Tower",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 12
   },
   {
     "slug": "tohjo-falls",
@@ -622,8 +716,34 @@
       "Fishing"
     ],
     "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "union-cave-2",
+    "name": "Union Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "union-cave-3",
+    "name": "Union Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 80,
     "level_max": 82,
-    "encounter_count": 66
+    "encounter_count": 22
   },
   {
     "slug": "victory-road-johto",
@@ -634,7 +754,18 @@
     ],
     "level_min": 90,
     "level_max": 92,
-    "encounter_count": 36
+    "encounter_count": 12
+  },
+  {
+    "slug": "victory-road-johto-2",
+    "name": "Victory Road (Johto)",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 90,
+    "level_max": 92,
+    "encounter_count": 24
   },
   {
     "slug": "violet-city",
@@ -658,11 +789,36 @@
       "Fishing"
     ],
     "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "whirl-islands-2",
+    "name": "Whirl Islands",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 80,
     "level_max": 82,
-    "encounter_count": 44
+    "encounter_count": 22
   },
   {
     "slug": "clay-tunnel",
+    "name": "Clay Tunnel",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "clay-tunnel-2",
     "name": "Clay Tunnel",
     "phase": "unova-post-game",
     "encounter_methods": [
@@ -675,7 +831,7 @@
     ],
     "level_min": 74,
     "level_max": 82,
-    "encounter_count": 34
+    "encounter_count": 22
   },
   {
     "slug": "dragonspiral-tower",
@@ -684,7 +840,20 @@
     "encounter_methods": [
       "Grass",
       "Rustling grass, dust clouds, shadows",
+      "Dark grass"
+    ],
+    "level_min": 71,
+    "level_max": 75,
+    "encounter_count": 60
+  },
+  {
+    "slug": "dragonspiral-tower-2",
+    "name": "Dragonspiral Tower",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
       "Dark grass",
+      "Rustling grass, dust clouds, shadows",
       "Surfing",
       "Surfing, rippling water",
       "Fishing",
@@ -692,7 +861,29 @@
     ],
     "level_min": 71,
     "level_max": 75,
-    "encounter_count": 140
+    "encounter_count": 56
+  },
+  {
+    "slug": "dragonspiral-tower-3",
+    "name": "Dragonspiral Tower",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 72,
+    "level_max": 74,
+    "encounter_count": 12
+  },
+  {
+    "slug": "dragonspiral-tower-4",
+    "name": "Dragonspiral Tower",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 73,
+    "level_max": 75,
+    "encounter_count": 12
   },
   {
     "slug": "dreamyard-grounds",
@@ -1397,15 +1588,27 @@
     "phase": "unova-pre-game",
     "encounter_methods": [
       "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 18,
+    "level_max": 21,
+    "encounter_count": 12
+  },
+  {
+    "slug": "relic-passage-2",
+    "name": "Relic Passage",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
       "Rustling grass, dust clouds, shadows",
       "Surfing",
       "Surfing, rippling water",
       "Fishing",
       "Fishing, rippling water"
     ],
-    "level_min": 18,
+    "level_min": 34,
     "level_max": 55,
-    "encounter_count": 34
+    "encounter_count": 22
   },
   {
     "slug": "reversal-mountain-inside",

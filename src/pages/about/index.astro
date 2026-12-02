@@ -1,0 +1,73 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pageTitle } from "../../lib/seo";
+import { meta } from "../../lib/data";
+
+const title = pageTitle("About Boundless Black 2 Guide");
+const description =
+  "What this site is, where its data comes from, how it is generated, and why it is an independent, unofficial reference for the Boundless Black 2 ROM hack.";
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12 prose-invert">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">About</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-4">About this site</h1>
+
+    <div class="space-y-5 text-sm text-dark-muted leading-relaxed">
+      <p>
+        <strong class="text-dark-text">Boundless Black 2 Guide</strong> is an independent, unofficial
+        reference for the Boundless Black 2 ROM hack of Pokémon Black 2. The goal is simple: put every
+        piece of in-game data on its own page so players can answer questions like
+        “<em>where do I catch Absol?</em>”, “<em>what is the level cap after the fourth gym?</em>” or
+        “<em>which Mega Stones are available before Skyla?</em>” in one click instead of scrubbing a
+        single giant document.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Where the data comes from</h2>
+      <p>Everything on this site is derived from two sources, both credited in the footer:</p>
+      <ul class="list-disc pl-5 space-y-1.5">
+        <li>
+          <strong class="text-dark-text">The Boundless Black 2 developer documentation</strong>
+          (version {meta.data_version}) — wild encounters, encounter rates, level ranges, trainer
+          teams, Mega Stone locations, level caps and shop prices. This is the authoritative source
+          for anything hack-specific.
+        </li>
+        <li>
+          <strong class="text-dark-text">PokeAPI CSV dumps</strong> — base stats, types, abilities,
+          evolution chains, Pokédex flavour text and learnsets. These describe the official games;
+          where the hack changes a value, the developer documentation wins.
+        </li>
+      </ul>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">How the site is built</h2>
+      <p>
+        The developer documentation is parsed by a script into structured JSON (regions, encounters,
+        Pokémon, Mega Stones, learnsets), then rendered by a static site generator. That means pages
+        are pre-built, load fast, and contain no tracking scripts or third-party widgets. When the
+        documentation updates, the whole dataset is regenerated and every affected page changes at
+        once — no manual editing, no stale tables.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">What this site is not</h2>
+      <p>
+        We do not host ROM files, patched ROMs, save files or any Nintendo assets. We do not provide
+        download links to copyrighted game data. This is a data reference only. See the
+        <a href="/disclaimer/" class="underline hover:text-dark-text">disclaimer</a> for details.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Accuracy and corrections</h2>
+      <p>
+        The dataset covers every documented encounter, but the documentation itself has gaps: some
+        trainer teams are listed without abilities, and a handful of custom Mega Evolutions do not
+        publish form stats. Where that happens, the page says so instead of guessing. If you spot an
+        error, please <a href="/contact/" class="underline hover:text-dark-text">tell us</a> — a
+        source or screenshot from the game is enough for us to fix it.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

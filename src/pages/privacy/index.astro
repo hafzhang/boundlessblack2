@@ -1,0 +1,69 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pageTitle } from "../../lib/seo";
+
+const title = pageTitle("Privacy Policy");
+const description =
+  "How Boundless Black 2 Guide handles data: no accounts, no advertising trackers, local-only progress storage, and standard server logs from our hosting provider.";
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Privacy</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-2">Privacy Policy</h1>
+    <p class="text-xs text-dark-muted mb-6">Last updated: 2 December 2026</p>
+
+    <div class="space-y-5 text-sm text-dark-muted leading-relaxed">
+      <p>
+        This site is a static data reference. It has no user accounts, no comment system, no
+        newsletter and no advertising network embedded in its pages.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">What we do not collect</h2>
+      <ul class="list-disc pl-5 space-y-1.5">
+        <li>No names, email addresses or passwords (there is nothing to sign up for)</li>
+        <li>No advertising or cross-site tracking cookies</li>
+        <li>No selling or sharing of personal data</li>
+      </ul>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Data stored in your browser</h2>
+      <p>
+        The <a href="/living-dex/" class="underline hover:text-dark-text">Living Dex tracker</a> saves
+        your caught/uncaught progress in your browser's <code class="text-dark-text">localStorage</code>.
+        That data never leaves your device and is not visible to us. Clearing site data or using a
+        different browser will reset it.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Server logs</h2>
+      <p>
+        The site is served by a CDN/hosting provider (Cloudflare in front of Vercel). Like any web
+        server, they may record standard request logs such as IP address, user agent, requested URL and
+        timestamp for security and abuse prevention. We do not combine those logs with any other data
+        and do not use them to build profiles.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Third-party content</h2>
+      <p>
+        Some images (official Pokémon artwork used for social previews) are loaded from the PokeAPI
+        sprites repository on GitHub. Those requests are subject to GitHub's own privacy policy.
+        Outbound links to other sites are governed by those sites' policies.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Children</h2>
+      <p>
+        The site is a game reference intended for general audiences and does not knowingly collect
+        personal information from anyone, including children under 13.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text pt-2">Contact</h2>
+      <p>
+        Questions about this policy: <a href="mailto:contact@boundlessblack2.guide" class="underline hover:text-dark-text">contact@boundlessblack2.guide</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

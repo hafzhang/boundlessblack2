@@ -10,3 +10,5 @@ node_modules/
 
 # Raw downloaded sources (regenerable via scripts/)
 downloads/
+
+data/_unmatched.json

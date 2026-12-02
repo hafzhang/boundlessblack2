@@ -1,53 +1,80 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TypeBadge from "../../components/TypeBadge.astro";
-import { pokemon } from "../../lib/data";
+import { pokemon, GENERATIONS } from "../../lib/data";
 import { pageTitle, pageDescription } from "../../lib/seo";
 
 // Sort alphabetically
 const sorted = [...pokemon].sort((a, b) => a.name.localeCompare(b.name));
-
-// Group by first letter for quick nav
 const letters = [...new Set(sorted.map((p) => p.name[0].toUpperCase()))].sort();
+const inBb2 = pokemon.filter((p: any) => p.in_bb2).length;
 ---
 
 <BaseLayout
   title={pageTitle(`Pokédex — All ${pokemon.length} Pokémon`)}
   description={pageDescription(
-    `Complete Pokédex for Boundless Black 2. All ${pokemon.length} Pokémon with base stats, types, abilities, evolution and locations.`
+    `Complete Pokédex for Boundless Black 2. All ${pokemon.length} Pokémon with base stats, types, abilities, evolution and locations. ${inBb2} are obtainable in the hack.`
   )}
 >
   <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
     <h1 class="text-3xl font-extrabold mb-2">Pokédex</h1>
-    <p class="text-dark-muted mb-4">
-      {sorted.length} Pokémon documented with full stats, evolution and encounter data.
+    <p class="text-dark-muted mb-5">
+      All {sorted.length} Pokémon entries with stats, evolution and encounter data — {inBb2} of them are
+      obtainable in Boundless Black 2.
     </p>
 
-    <!-- Letter nav -->
-    <div class="flex flex-wrap gap-1 mb-6">
-      {letters.map((l) => (
-        <a href={`#letter-${l}`} class="px-2 py-1 rounded bg-dark-card border border-dark-border text-xs font-bold text-dark-muted hover:text-dark-text hover:border-dark-accent/50">
-          {l}
+    <!-- Search + filters -->
+    <div class="bg-dark-card border border-dark-border rounded-xl p-4 mb-5">
+      <input
+        id="dex-search"
+        type="search"
+        placeholder="Search by name… (e.g. Absol, Charizard)"
+        class="w-full px-3 py-2 rounded-lg bg-dark-bg border border-dark-border text-sm outline-none focus:border-dark-accent/60 mb-3"
+      />
+      <div class="flex flex-wrap gap-1.5 items-center">
+        <button class="dex-gen px-2.5 py-1 rounded text-xs font-bold bg-dark-accent text-white" data-gen="all" type="button">All</button>
+        {GENERATIONS.map((g) => (
+          <button class="dex-gen px-2.5 py-1 rounded text-xs font-bold bg-dark-bg border border-dark-border text-dark-muted hover:text-dark-text" data-gen={g.gen} type="button">
+            {g.gen}
+          </button>
+        ))}
+        <span class="mx-1 text-dark-border">|</span>
+        <label class="flex items-center gap-1.5 text-xs text-dark-muted cursor-pointer">
+          <input id="dex-bb2" type="checkbox" class="accent-current" /> Only obtainable in BB2
+        </label>
+        <span id="dex-shown" class="ml-auto text-xs text-dark-muted"></span>
+      </div>
+    </div>
+
+    <!-- Generation pages -->
+    <div class="flex flex-wrap gap-1.5 mb-6">
+      {GENERATIONS.map((g) => (
+        <a href={`/pokedex/gen-${g.gen}/`} class="px-2.5 py-1 rounded bg-dark-card border border-dark-border text-xs font-bold text-dark-muted hover:text-dark-text hover:border-dark-accent/50">
+          Gen {g.gen} · {g.region}
         </a>
       ))}
     </div>
 
-    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+    <div id="dex-grid" class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
       {sorted.map((p, idx) => {
         const nationalId = (p as any).national_id;
         const total = (p as any).base_stats?.total;
+        const gen = (p as any).generation;
         const prevLetter = idx > 0 ? sorted[idx - 1].name[0].toUpperCase() : "";
         const curLetter = p.name[0].toUpperCase();
         return (
           <>
             {curLetter !== prevLetter && (
-              <div id={`letter-${curLetter}`} class="col-span-full pt-3 first:pt-0">
+              <div data-letter={curLetter} class="col-span-full pt-3 first:pt-0">
                 <h2 class="text-lg font-extrabold text-dark-accent border-b border-dark-border pb-1">{curLetter}</h2>
               </div>
             )}
             <a
               href={`/pokedex/${p.slug}/`}
-              class="bg-dark-card rounded-lg border border-dark-border p-3 hover:border-dark-accent/50 transition-colors block"
+              data-name={p.name.toLowerCase()}
+              data-gen={gen ?? ""}
+              data-bb2={(p as any).in_bb2 ? "1" : "0"}
+              class="dex-card bg-dark-card rounded-lg border border-dark-border p-3 hover:border-dark-accent/50 transition-colors block"
             >
               <div class="flex items-center gap-3">
                 <div class="w-11 h-11 shrink-0 bg-dark-bg rounded-lg flex items-center justify-center text-xs font-mono font-bold text-dark-muted">
@@ -71,5 +98,67 @@ const letters = [...new Set(sorted.map((p) => p.name[0].toUpperCase()))].sort();
         );
       })}
     </div>
+    <p id="dex-empty" class="hidden text-center text-dark-muted text-sm py-10">No Pokémon match that filter.</p>
   </section>
 </BaseLayout>
+
+<script is:inline>
+  (function () {
+    const cards = Array.from(document.querySelectorAll(".dex-card"));
+    const heads = Array.from(document.querySelectorAll("[data-letter]"));
+    const search = document.getElementById("dex-search");
+    const bb2 = document.getElementById("dex-bb2");
+    const shown = document.getElementById("dex-shown");
+    const empty = document.getElementById("dex-empty");
+    const genButtons = Array.from(document.querySelectorAll(".dex-gen"));
+    let gen = "all";
+
+    function apply() {
+      const q = (search.value || "").trim().toLowerCase();
+      const onlyBb2 = bb2.checked;
+      let visible = 0;
+      const letterCounts = {};
+      cards.forEach((card) => {
+        const ok = (!q || card.dataset.name.includes(q)) &&
+          (gen === "all" || card.dataset.gen === gen) &&
+          (!onlyBb2 || card.dataset.bb2 === "1");
+        card.style.display = ok ? "" : "none";
+        if (ok) {
+          visible++;
+          const letter = card.dataset.name[0].toUpperCase();
+          letterCounts[letter] = (letterCounts[letter] || 0) + 1;
+        }
+      });
+      heads.forEach((h) => {
+        h.style.display = letterCounts[h.dataset.letter] ? "" : "none";
+      });
+      shown.textContent = visible + " shown";
+      empty.classList.toggle("hidden", visible > 0);
+    }
+
+    search.addEventListener("input", apply);
+    bb2.addEventListener("change", apply);
+    genButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        genButtons.forEach((b) => {
+          b.classList.remove("bg-dark-accent", "text-white");
+          b.classList.add("bg-dark-bg", "border", "border-dark-border", "text-dark-muted");
+        });
+        btn.classList.add("bg-dark-accent", "text-white");
+        btn.classList.remove("bg-dark-bg", "border", "border-dark-border", "text-dark-muted");
+        gen = btn.dataset.gen;
+        apply();
+      });
+    });
+
+    const params = new URLSearchParams(location.search);
+    const q = params.get("q");
+    if (q) {
+      search.value = q;
+      apply();
+      search.scrollIntoView({ block: "center" });
+    } else {
+      apply();
+    }
+  })();
+</script>

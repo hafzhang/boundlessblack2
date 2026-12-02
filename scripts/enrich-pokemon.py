@@ -316,6 +316,7 @@ def strip_accents(s: str) -> str:
 def to_identifier(name: str) -> str:
     """Convert a display name to a PokeAPI identifier."""
     s = name.replace("\u2019", "'").replace("\u2018", "'")
+    s = s.replace("\u2640", "-f").replace("\u2642", "-m")  # Nidoran♀/♂
     if s in EXPLICIT:
         return EXPLICIT[s]
     # regional prefix
@@ -377,6 +378,52 @@ print("\nEnriching pokemon ...")
 with open(os.path.join(DATA_DIR, "pokemon.json"), encoding="utf-8") as f:
     pokemon = json.load(f)
 
+# --------------------------------------------------------------------------
+# Make sure every national-dex species has a page (1,025 total).
+# Regional forms found in the docs stay as extra pages on top of these.
+# --------------------------------------------------------------------------
+def species_slug(text: str) -> str:
+    text = text.replace("\u2640", "-f").replace("\u2642", "-m")
+    text = strip_accents(text).lower()
+    text = re.sub(r"['.]", "", text)
+    text = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+    return text
+
+
+used_slugs = {p["slug"] for p in pokemon if p.get("slug")}
+known_names = {p["name"].lower() for p in pokemon}
+added_species = 0
+for sid in sorted(species_by_id):
+    nm = species_name_en.get(sid)
+    if not nm or nm.lower() in known_names:
+        continue
+    slug = species_slug(nm)
+    if slug in used_slugs:
+        n = 2
+        while f"{slug}-{n}" in used_slugs:
+            n += 1
+        slug = f"{slug}-{n}"
+    used_slugs.add(slug)
+    known_names.add(nm.lower())
+    pokemon.append({
+        "name": nm,
+        "slug": slug,
+        "types": [],
+        "abilities": [],
+        "moves": [],
+        "is_regional_form": False,
+        "seen_in_wild": False,
+        "seen_in_trainers": False,
+        "base_stats": None,
+        "evolution": None,
+        "dex_entries": None,
+        "national_id": sid,
+    })
+    added_species += 1
+
+print(f"  Added {added_species} national-dex species absent from the docs "
+      f"(now {len(pokemon)} entries)")
+
 matched = 0
 unmatched = []
 enriched = []
@@ -422,7 +469,7 @@ for p in pokemon:
         p["abilities"] = [a["name"] for a in ab]
 
     # physical data
-    p["national_id"] = pid if pid <= 1025 else p.get("national_id")
+    p["national_id"] = species_id or p.get("national_id")
     p["pokeapi_id"] = pid
     p["pokeapi_match"] = ident
     try:
@@ -489,6 +536,10 @@ for p in pokemon:
 
     enriched.append(p)
 
+# Mark whether each species is actually obtainable in Boundless Black 2
+for p in enriched:
+    p["in_bb2"] = bool(p.get("seen_in_wild") or p.get("seen_in_trainers"))
+
 print(f"  Matched: {matched} / {len(pokemon)}")
 print(f"  Unmatched: {len(unmatched)}")
 if unmatched:
@@ -535,6 +586,8 @@ print(f"Wrote type-efficacy.json ({len(type_out['efficacy'])} entries)")
 meta_path = os.path.join(DATA_DIR, "meta.json")
 with open(meta_path, encoding="utf-8") as f:
     meta = json.load(f)
+meta["stats"]["total_pokemon"] = len(enriched)
+meta["stats"]["pokemon_in_bb2"] = sum(1 for p in enriched if p.get("in_bb2"))
 meta["stats"]["pokemon_with_base_stats"] = sum(1 for p in enriched if p.get("base_stats"))
 meta["stats"]["pokemon_with_evolution"] = sum(1 for p in enriched if p.get("evolution"))
 meta["stats"]["pokemon_with_dex_entries"] = sum(1 for p in enriched if p.get("dex_entries"))

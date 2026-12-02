@@ -1,0 +1,171 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TypeBadge from "../../components/TypeBadge.astro";
+import { pokemon, artworkUrl } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+const title = pageTitle("Starters — Snivy, Tepig or Oshawott?");
+const description =
+  "Compare the three Boundless Black 2 starters — Snivy, Tepig and Oshawott — with base stats, evolution levels, gym matchups and a recommendation for each difficulty.";
+
+const bySlug = new Map(pokemon.map((p: any) => [p.slug, p]));
+const starters = [
+  {
+    slug: "snivy",
+    name: "Snivy",
+    line: ["snivy", "servine", "serperior"],
+    verdict: "Hardest start",
+    tone: "text-green-400",
+    summary:
+      "Fast but frail, and Grass struggles against the first two gyms. Serperior's Coil + Leaf Blade set becomes excellent later, so pick Snivy if you want a slow, technical run.",
+  },
+  {
+    slug: "tepig",
+    name: "Tepig",
+    line: ["tepig", "pignite", "emboar"],
+    verdict: "Easiest start",
+    tone: "text-red-400",
+    summary:
+      "Fire/Fighting coverage handles Cheren, Roxie and Burgh with little effort. Emboar is slow but hits hard; the early game is the smoothest of the three.",
+  },
+  {
+    slug: "oshawott",
+    name: "Oshawott",
+    line: ["oshawott", "dewott", "samurott"],
+    verdict: "Most balanced",
+    tone: "text-blue-400",
+    summary:
+      "Water hits the early rock and ground encounters and Samurott's mixed stats keep it useful all run. A safe pick if you do not want to plan around gym types.",
+  },
+];
+
+const companions = [
+  { name: "Lillipup", why: "Early Normal-type with Intimidate; covers Snivy's weak opening." },
+  { name: "Riolu", why: "Fighting coverage for the first two gyms on any starter." },
+  { name: "Magnemite", why: "Steel/Electric walls Roxie's Poison moves and Burgh's Bug moves." },
+  { name: "Darumaka", why: "Physical Fire backup if you did not pick Tepig." },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Starters</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-3">Starters</h1>
+    <p class="text-sm text-dark-muted mb-8 leading-relaxed">
+      Boundless Black 2 keeps the three Unova starters. All three evolve at the standard levels
+      (17 and 36), but the hack updates their movepools, so the choice matters more than in vanilla
+      Black 2. Below are their stats, evolution lines and how they handle the first three gyms.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-4 mb-10">
+      {starters.map((s) => {
+        const base = bySlug.get(s.slug) as any;
+        const img = artworkUrl(base?.national_id ?? null);
+        return (
+          <div class="bg-dark-card border border-dark-border rounded-xl p-5 flex flex-col">
+            {img && (
+              <img src={img} alt={s.name} width="96" height="96" loading="lazy"
+                   class="w-24 h-24 mx-auto -mt-2 mb-3 object-contain" />
+            )}
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="text-xl font-extrabold">{s.name}</h2>
+              <span class={`text-[11px] font-bold uppercase tracking-wide ${s.tone}`}>{s.verdict}</span>
+            </div>
+            <div class="flex gap-1.5 mt-2">
+              {base?.types?.map((t: string) => <TypeBadge type={t} />)}
+            </div>
+            <div class="grid grid-cols-3 gap-2 mt-4 text-center">
+              <div class="bg-dark-bg/60 rounded-lg py-1.5">
+                <div class="text-[10px] uppercase text-dark-muted">BST</div>
+                <div class="font-bold font-mono">{base?.base_stats?.total ?? "—"}</div>
+              </div>
+              <div class="bg-dark-bg/60 rounded-lg py-1.5">
+                <div class="text-[10px] uppercase text-dark-muted">Atk</div>
+                <div class="font-bold font-mono">{base?.base_stats?.attack ?? "—"}</div>
+              </div>
+              <div class="bg-dark-bg/60 rounded-lg py-1.5">
+                <div class="text-[10px] uppercase text-dark-muted">Spe</div>
+                <div class="font-bold font-mono">{base?.base_stats?.speed ?? "—"}</div>
+              </div>
+            </div>
+            <p class="text-sm text-dark-muted mt-3 leading-relaxed flex-1">{s.summary}</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              {s.line.map((slug, i) => {
+                const evo = bySlug.get(slug) as any;
+                return (
+                  <a href={`/pokedex/${slug}/`} class="text-xs px-2 py-1 rounded bg-dark-bg border border-dark-border hover:border-dark-accent/50">
+                    {evo?.name ?? slug}{i < s.line.length - 1 ? "" : ""}
+                  </a>
+                );
+              })}
+            </div>
+            <a href={`/pokedex/${s.slug}/`} class="text-xs text-dark-accent hover:underline mt-3">
+              Full {s.name} page →
+            </a>
+          </div>
+        );
+      })}
+    </div>
+
+    <h2 class="text-xl font-bold mb-3">Which starter should you pick?</h2>
+    <div class="overflow-x-auto mb-8">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+            <th class="text-left py-2 pr-4">Gym</th>
+            <th class="text-left py-2 pr-4">Type</th>
+            <th class="text-left py-2">Best starter</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b border-dark-border/50">
+            <td class="py-2 pr-4 font-semibold">Cheren (1)</td>
+            <td class="py-2 pr-4 text-dark-muted">Normal</td>
+            <td class="py-2">Tepig — Fighting coverage after evolution</td>
+          </tr>
+          <tr class="border-b border-dark-border/50">
+            <td class="py-2 pr-4 font-semibold">Roxie (2)</td>
+            <td class="py-2 pr-4 text-dark-muted">Poison</td>
+            <td class="py-2">Tepig / Oshawott — Snivy is resisted</td>
+          </tr>
+          <tr class="border-b border-dark-border/50">
+            <td class="py-2 pr-4 font-semibold">Burgh (3)</td>
+            <td class="py-2 pr-4 text-dark-muted">Bug</td>
+            <td class="py-2">Tepig — Fire is the clean answer</td>
+          </tr>
+          <tr class="border-b border-dark-border/50">
+            <td class="py-2 pr-4 font-semibold">Elesa (4)</td>
+            <td class="py-2 pr-4 text-dark-muted">Electric</td>
+            <td class="py-2">Oshawott — Water resists Electric</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="text-xl font-bold mb-3">Good early companions</h2>
+    <div class="space-y-2 mb-8">
+      {companions.map((c) => (
+        <div class="bg-dark-card border border-dark-border rounded-lg p-3 text-sm">
+          <span class="font-bold">{c.name}</span>
+          <span class="text-dark-muted"> — {c.why}</span>
+        </div>
+      ))}
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-3">
+      <a href="/level-caps/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Level caps →</div>
+        <p class="text-xs text-dark-muted mt-1">Plan your team around 15 → 21 → 28…</p>
+      </a>
+      <a href="/pokedex/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Full Pokédex →</div>
+        <p class="text-xs text-dark-muted mt-1">Stats, learnsets and locations for all 1,025 species.</p>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

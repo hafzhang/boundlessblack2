@@ -1,0 +1,59 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PokemonCard from "../../components/PokemonCard.astro";
+import { pokemon, GENERATIONS, getGenerationName } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+export function getStaticPaths() {
+  return GENERATIONS.map((g) => ({
+    params: { gen: String(g.gen) },
+    props: { g },
+  }));
+}
+
+const { g } = Astro.props;
+const list = [...pokemon]
+  .filter((p: any) => p.generation === g.gen)
+  .sort((a: any, b: any) => (a.national_id || 9999) - (b.national_id || 9999) || a.name.localeCompare(b.name));
+
+const title = pageTitle(`${getGenerationName(g.gen)} Pokédex — ${g.region}`);
+const description = `All ${list.length} Pokémon introduced in ${getGenerationName(g.gen)} (${g.region}) with base stats, types and links to locations in Boundless Black 2.`;
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <a href="/pokedex/" class="hover:text-dark-text">Pokédex</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">{getGenerationName(g.gen)}</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-2">{getGenerationName(g.gen)} Pokédex</h1>
+    <p class="text-dark-muted mb-5">
+      {list.length} species from {g.region} (#{g.range[0]}–#{g.range[1]}). Each links to its full page
+      with stats, learnset, evolution and wild locations.
+    </p>
+
+    <div class="flex flex-wrap gap-1.5 mb-6">
+      {GENERATIONS.map((x) => (
+        <a
+          href={`/pokedex/gen-${x.gen}/`}
+          class:list={[
+            "px-2.5 py-1 rounded border text-xs font-bold",
+            x.gen === g.gen
+              ? "bg-dark-accent text-white border-dark-accent"
+              : "bg-dark-card border-dark-border text-dark-muted hover:text-dark-text hover:border-dark-accent/50",
+          ]}
+        >
+          {x.gen} · {x.region}
+        </a>
+      ))}
+    </div>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+      {list.map((p) => <PokemonCard p={p} />)}
+    </div>
+  </section>
+</BaseLayout>

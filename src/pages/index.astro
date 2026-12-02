@@ -1,20 +1,75 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { pokemon, regions, encounters, meta, phaseLabels } from "../lib/data";
+import { meta, phaseLabels } from "../lib/data";
 import { pageTitle, pageDescription } from "../lib/seo";
 
-const phaseBreakdown = meta.phase_breakdown || {};
-const totalEncounters = meta.stats.encounters;
-const totalRegions = meta.stats.regions;
-const totalPokemon = meta.stats.total_pokemon;
+const phaseBreakdown = (meta as any).phase_breakdown || {};
+const stats = (meta as any).stats;
+const totalEncounters = stats.encounters;
+const totalRegions = stats.regions;
+const totalPokemon = stats.total_pokemon;
+
+const faqs = [
+  {
+    q: "What is Boundless Black 2?",
+    a: "Boundless Black 2 is a large ROM hack of Pokémon Black 2. It rebuilds Unova with modern mechanics (Fairy type, Mega Evolution, updated movepools), adds a full Johto campaign after the main story, and expands the Pokédex to all 1,025 species. This site is an unofficial data reference for it.",
+  },
+  {
+    q: "Do I need a ROM to play it?",
+    a: "Yes. Boundless Black 2 is distributed as a patch, so you must supply your own legally obtained Black 2 or White 2 ROM and apply the patch yourself. This site does not host ROMs, patches or save files.",
+  },
+  {
+    q: "What are the level caps?",
+    a: "The cap starts at 15 and rises after each gym: 21, 28, 34, 38, 45, 53, 58, then 74 for the Champion. After you beat the Champion there is no cap. Difficulty settings change trainer teams, not the caps.",
+  },
+  {
+    q: "How many Pokémon are in Boundless Black 2?",
+    a: "The hack supports all 1,025 species from Generations 1 through 9, plus regional forms and custom Mega Evolutions. This site documents every species, its stats, learnset and — where the developer documentation lists one — its wild location.",
+  },
+  {
+    q: "Does the game include Johto?",
+    a: "Yes. After the Unova main story and the Hall of Fame, the hack adds a Johto campaign with its own routes, gyms and encounters. The routes section separates Unova pre-Hall of Fame, Unova post-Hall of Fame and Johto so you always know which phase a location belongs to.",
+  },
+  {
+    q: "Where do I find Mega Stones?",
+    a: "There are 124 Mega Stones, released in batches tied to gym badges. Our Mega Evolution page lists every stone with its exact location and badge requirement, and each Pokémon page shows the Mega forms it can use.",
+  },
+  {
+    q: "Is this site affiliated with the developers?",
+    a: "No. This is an independent, unofficial fan reference. All hack-specific data is derived from the project's developer documentation; stats, learnsets and evolution data come from PokeAPI. We do not host copyrighted game files.",
+  },
+];
+
+const title = "Boundless Black 2 Guide — Pokédex, Routes & Install";
+const description = pageDescription(
+  `Unofficial Boundless Black 2 guide: all ${totalPokemon} Pokémon with stats and locations, ${totalRegions} routes, ${totalEncounters} wild encounters, 124 Mega Stones, level caps, starters and a four-step install guide.`
+);
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Boundless Black 2 Guide",
+    url: "https://boundlessblack2.guide/",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: "https://boundlessblack2.guide/pokedex/?q={search_term_string}",
+      "query-input": "required name=search_term_string",
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  },
+];
 ---
 
-<BaseLayout
-  title={pageTitle("Complete Guide: All Pokémon, Routes & Updates")}
-  description={pageDescription(
-    `Boundless Black 2 — Unova + Johto rom hack. ${totalPokemon} Pokémon, ${totalRegions} regions, ${totalEncounters} wild encounters. Updated for ${meta.data_version}.`
-  )}
->
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
   <!-- Hero -->
   <section class="max-w-6xl mx-auto px-4 pt-12 pb-8">
     <div class="text-center">
@@ -23,13 +78,17 @@ const totalPokemon = meta.stats.total_pokemon;
         <span class="block text-dark-muted text-xl md:text-2xl font-normal mt-2">Complete Guide</span>
       </h1>
       <p class="text-dark-muted max-w-2xl mx-auto">
-        Every Pokémon, every route, every encounter. The definitive data reference for the
-        Boundless Black 2 rom hack — Unova + Johto, modern mechanics, all
-        <strong class="text-dark-text"> {totalPokemon} Pokémon</strong>.
+        A practical, data-first guide to the Boundless Black 2 ROM hack — every Pokémon, every route,
+        every encounter, plus install steps, level caps and Mega Stones. Unova and Johto, modern
+        mechanics, all <strong class="text-dark-text">{totalPokemon} Pokémon</strong>.
       </p>
       <p class="text-xs text-dark-muted mt-2">
         Data version: {meta.data_version} · Generated {new Date(meta.generated_at).toISOString().slice(0, 10)}
       </p>
+      <div class="flex flex-wrap justify-center gap-2 mt-5">
+        <a href="/install/" class="px-4 py-2 rounded-lg bg-dark-accent text-white text-sm font-bold hover:opacity-90">How to install →</a>
+        <a href="/pokedex/" class="px-4 py-2 rounded-lg bg-dark-card border border-dark-border text-sm font-bold hover:border-dark-accent/60">Browse the Pokédex</a>
+      </div>
     </div>
   </section>
 
@@ -42,67 +101,184 @@ const totalPokemon = meta.stats.total_pokemon;
       </a>
       <a href="/routes/" class="bg-dark-card rounded-xl border border-dark-border p-5 text-center hover:border-dark-accent/50 transition-colors">
         <div class="text-3xl font-extrabold text-dark-accent">{totalRegions}</div>
-        <div class="text-sm text-dark-muted mt-1">Regions</div>
+        <div class="text-sm text-dark-muted mt-1">Registered Areas</div>
       </a>
       <div class="bg-dark-card rounded-xl border border-dark-border p-5 text-center">
         <div class="text-3xl font-extrabold text-dark-accent">{totalEncounters}</div>
         <div class="text-sm text-dark-muted mt-1">Wild Encounters</div>
       </div>
-      <a href="/patch/" class="bg-dark-card rounded-xl border border-dark-border p-5 text-center hover:border-dark-accent/50 transition-colors">
-        <div class="text-3xl font-extrabold text-dark-accent">{meta.data_version}</div>
-        <div class="text-sm text-dark-muted mt-1">Latest Version</div>
+      <a href="/mega-evolution/" class="bg-dark-card rounded-xl border border-dark-border p-5 text-center hover:border-dark-accent/50 transition-colors">
+        <div class="text-3xl font-extrabold text-dark-accent">124</div>
+        <div class="text-sm text-dark-muted mt-1">Mega Stones</div>
       </a>
     </div>
   </section>
 
-  <!-- Phase Breakdown -->
-  <section class="max-w-6xl mx-auto px-4 pb-12">
-    <h2 class="text-xl font-bold mb-4">Regions by Game Stage</h2>
-    <div class="grid md:grid-cols-3 gap-4">
-      {Object.entries(phaseBreakdown).map(([key, data]) => (
-        <div class="bg-dark-card rounded-xl border border-dark-border p-5">
-          <h3 class="font-bold text-dark-text mb-2">{phaseLabels[key] || key}</h3>
-          <div class="text-sm text-dark-muted">
-            <span class="font-bold text-dark-text">{data.regions}</span> regions ·{" "}
-            <span class="font-bold text-dark-text">{data.encounters}</span> encounters
-          </div>
+  <!-- Article body -->
+  <section class="max-w-3xl mx-auto px-4 pb-10">
+    <div class="space-y-8 text-sm text-dark-muted leading-relaxed">
+      <div>
+        <h2 class="text-2xl font-bold text-dark-text mb-3">What is Boundless Black 2?</h2>
+        <p>
+          Boundless Black 2 is one of the most ambitious ROM hacks built on Pokémon Black 2. Instead of
+          replacing the game with a short challenge run, it keeps the original Unova campaign and then
+          expands everything around it: the Pokédex grows to all 1,025 species, the mechanical rules are
+          brought up to modern standards, and a second full region — Johto — opens after the Hall of
+          Fame. The result plays like a director's cut of Black 2 rather than a remix.
+        </p>
+        <p class="mt-3">
+          That scale is exactly why a dedicated guide is useful. The game ships with a 7 MB developer
+          document that lists every wild encounter, trainer party, level cap and Mega Stone location,
+          but it is one long page with no search. This site turns that document into
+          {totalRegions} route pages and {totalPokemon} Pokémon pages, each answering one question
+          without scrolling through thousands of lines.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-dark-text mb-3">How it differs from vanilla Black 2</h2>
+        <ul class="list-disc pl-5 space-y-2">
+          <li>
+            <strong class="text-dark-text">Fairy type and modern movesets.</strong> The type chart uses
+            the modern Fairy rules, and older Pokémon learn moves they could never get in Gen 5 —
+            which is why the learnset tables on this site matter more than usual.
+          </li>
+          <li>
+            <strong class="text-dark-text">Mega Evolution.</strong> 124 Mega Stones are distributed
+            across Unova and unlock in batches tied to gym badges, so your Mega options grow with your
+            badge count.
+          </li>
+          <li>
+            <strong class="text-dark-text">All 1,025 species.</strong> Every species from Kanto to
+            Paldea is obtainable somewhere, including regional forms that keep their modern typings.
+          </li>
+          <li>
+            <strong class="text-dark-text">A Johto campaign.</strong> After the Champion you travel to
+            Johto for a second set of routes and gyms, with its own encounter tables.
+          </li>
+          <li>
+            <strong class="text-dark-text">Level caps instead of level scaling.</strong> The game does
+            not scale enemies to your team; it caps how far you can grow before each gym. That single
+            change makes route order and team planning far more important.
+          </li>
+          <li>
+            <strong class="text-dark-text">Three difficulties.</strong> Easy, Normal and Hard change
+            trainer parties — levels, movesets and items — but not the level caps themselves.
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-dark-text mb-3">Difficulty and level caps</h2>
+        <p>
+          The level cap is the backbone of the whole progression. You start capped at 15 and the cap
+          only rises after each gym leader: 21 after Cheren, 28 after Roxie, 34 after Burgh, 38 after
+          Elesa, 45 after Skyla, 53 after Drayden, 58 after Marlon, and 74 once you reach the Champion.
+          After the Hall of Fame the cap disappears entirely, which is when post-game and Johto content
+          opens up.
+        </p>
+        <p class="mt-3">
+          Over-levelled Pokémon may disobey, so the cap is not a suggestion. Plan each gym around the
+          level you are allowed to reach, not the level you can grind to. The full table, including the
+          exact trigger for every cap, is on the <a href="/level-caps/" class="underline hover:text-dark-text">level caps page</a>.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-dark-text mb-3">Where the data comes from</h2>
+        <p>
+          Every hack-specific number on this site — encounter rates, level ranges, trainer teams, Mega
+          Stone locations, shop prices and level caps — comes from the project's developer
+          documentation, currently version {meta.data_version}. Stats, abilities, typings, evolution
+          chains, flavour text and learnsets come from PokeAPI's public CSV dumps, using the Black 2 /
+          White 2 learnset wherever it exists and the latest learnset for species introduced after
+          Gen 5.
+        </p>
+        <p class="mt-3">
+          The data is parsed by scripts rather than typed by hand, so when the documentation updates,
+          every page regenerates together. Where the documentation is silent — for example a custom
+          Mega Evolution with no published form stats — the page says so instead of inventing a value.
+          See the <a href="/about/" class="underline hover:text-dark-text">about page</a> for the full
+          methodology.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-dark-text mb-3">Regions by game stage</h2>
+        <div class="grid sm:grid-cols-3 gap-3 not-prose">
+          {Object.entries(phaseBreakdown).map(([key, data]: [string, any]) => (
+            <div class="bg-dark-card rounded-xl border border-dark-border p-4">
+              <h3 class="font-bold text-dark-text text-sm mb-1">{phaseLabels[key] || key}</h3>
+              <div class="text-xs text-dark-muted">
+                <span class="font-bold text-dark-text">{data.regions}</span> areas ·{" "}
+                <span class="font-bold text-dark-text">{data.encounters}</span> encounters
+              </div>
+            </div>
+          ))}
         </div>
-      ))}
+      </div>
+
+      <div>
+        <h2 class="text-2xl font-bold text-dark-text mb-3">Start here</h2>
+        <p>
+          New to the hack? Read the <a href="/install/" class="underline hover:text-dark-text">install guide</a>
+          first, then pick a starter and skim the level caps. If you are already playing, jump straight
+          into the <a href="/pokedex/" class="underline hover:text-dark-text">Pokédex</a> or the
+          <a href="/routes/" class="underline hover:text-dark-text"> routes section</a>. For team
+          building, the <a href="/evolutions/" class="underline hover:text-dark-text">evolution chains</a>
+          and <a href="/mega-evolution/" class="underline hover:text-dark-text">Mega Stones</a> pages
+          show what each Pokémon can become and when.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Quick Links -->
   <section class="max-w-6xl mx-auto px-4 pb-12">
-    <h2 class="text-xl font-bold mb-4">Quick Links</h2>
+    <h2 class="text-xl font-bold mb-4">Browse the guide</h2>
     <div class="grid md:grid-cols-3 gap-4">
+      <a href="/install/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">Install</h3>
+        <p class="text-sm text-dark-muted">Four steps from a clean ROM to your first battle, plus fixes for common errors.</p>
+      </a>
       <a href="/pokedex/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">📖 Pokédex</h3>
-        <p class="text-sm text-dark-muted">Browse every Pokémon with stats, types, abilities, moves and where to catch them.</p>
+        <h3 class="font-bold text-lg mb-1">Pokédex</h3>
+        <p class="text-sm text-dark-muted">All 1,025 species with stats, learnsets, evolution and locations.</p>
       </a>
       <a href="/routes/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">🗺️ Routes</h3>
-        <p class="text-sm text-dark-muted">Every route, cave and city with full encounter tables, rates and level ranges.</p>
+        <h3 class="font-bold text-lg mb-1">Routes</h3>
+        <p class="text-sm text-dark-muted">Every route, cave and city with encounter tables, rates and level ranges.</p>
       </a>
       <a href="/mega-evolution/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">💎 Mega Evolution</h3>
-        <p class="text-sm text-dark-muted">All Mega Stones with locations, Mega forms, types and stat boosts.</p>
+        <h3 class="font-bold text-lg mb-1">Mega Evolution</h3>
+        <p class="text-sm text-dark-muted">All 124 Mega Stones with locations, forms and stat boosts.</p>
       </a>
-      <a href="/evolutions/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">🔗 Evolution Chains</h3>
-        <p class="text-sm text-dark-muted">Every evolution line with levels, stones and special conditions.</p>
+      <a href="/level-caps/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">Level Caps</h3>
+        <p class="text-sm text-dark-muted">The full 15 → 74 progression and what each difficulty changes.</p>
       </a>
-      <a href="/legendaries/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">✨ Legendaries</h3>
-        <p class="text-sm text-dark-muted">All Legendary and Mythical Pokémon with stats and locations.</p>
-      </a>
-      <a href="/regional-forms/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">🌍 Regional Forms</h3>
-        <p class="text-sm text-dark-muted">Alolan, Galarian, Hisuian and Paldean variants with their own stats.</p>
-      </a>
-      <a href="/patch/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
-        <h3 class="font-bold text-lg mb-1">📝 Patch Notes</h3>
-        <p class="text-sm text-dark-muted">Version history and what changed in each game update.</p>
+      <a href="/living-dex/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">Living Dex</h3>
+        <p class="text-sm text-dark-muted">Track your caught Pokémon in the browser — no account needed.</p>
       </a>
     </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="max-w-3xl mx-auto px-4 pb-14">
+    <h2 class="text-2xl font-bold mb-4">Frequently asked questions</h2>
+    <div class="space-y-2">
+      {faqs.map((f) => (
+        <details open class="bg-dark-card rounded-xl border border-dark-border p-4">
+          <summary class="font-bold text-sm cursor-pointer select-none">{f.q}</summary>
+          <p class="text-sm text-dark-muted mt-2 leading-relaxed">{f.a}</p>
+        </details>
+      ))}
+    </div>
+    <p class="text-xs text-dark-muted border-t border-dark-border pt-4 mt-8">
+      Boundless Black 2 Guide is an unofficial fan reference. It is not affiliated with Nintendo, GAME
+      FREAK or The Pokémon Company, and it does not host ROMs or patches. See the
+      <a href="/disclaimer/" class="underline hover:text-dark-text">disclaimer</a>.
+    </p>
   </section>
 </BaseLayout>

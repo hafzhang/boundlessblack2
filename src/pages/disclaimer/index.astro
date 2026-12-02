@@ -1,0 +1,62 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pageTitle } from "../../lib/seo";
+
+const title = pageTitle("Disclaimer");
+const description =
+  "Boundless Black 2 Guide is an unofficial fan reference. We do not host ROMs, patches or Nintendo assets, and we are not affiliated with Nintendo, Game Freak or the hack's developers.";
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Disclaimer</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-2">Disclaimer</h1>
+    <p class="text-xs text-dark-muted mb-6">Last updated: 2 December 2026</p>
+
+    <div class="space-y-5 text-sm text-dark-muted leading-relaxed">
+      <h2 class="text-lg font-bold text-dark-text">Unofficial fan site</h2>
+      <p>
+        Boundless Black 2 Guide is an independent, unofficial reference. It is not affiliated with,
+        endorsed by or sponsored by Nintendo, Creatures Inc., GAME FREAK inc., The Pokémon Company, or
+        the developers of the Boundless Black 2 ROM hack. “Pokémon”, “Pokémon Black 2”, “Pokémon White
+        2” and all related names, characters and artwork are trademarks or copyrights of their
+        respective owners.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text">No ROMs, patches or game files</h2>
+      <p>
+        This site does not host, distribute, link to or facilitate the download of ROM files, patched
+        ROMs, patch files, save files, BIOS files or any other copyrighted game data. All gameplay data
+        shown here is presented as factual reference (encounter tables, stats, locations) derived from
+        publicly available documentation. To play the hack you must supply your own legally obtained
+        copy of the base game.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text">Accuracy</h2>
+      <p>
+        Data is generated from the project's developer documentation and PokeAPI dumps. Despite careful
+        parsing, errors and omissions are possible — especially for undocumented trainer teams and
+        custom Mega Evolutions. The site is provided “as is”, without warranty of any kind. Always
+        verify critical decisions against your own game.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text">External links</h2>
+      <p>
+        Links to third-party sites (for example the project's GitHub repository) are provided for
+        convenience. We are not responsible for the content, availability or practices of those sites.
+      </p>
+
+      <h2 class="text-lg font-bold text-dark-text">Copyright and takedowns</h2>
+      <p>
+        If you are a rights holder and believe content on this site infringes your rights, contact
+        <a href="mailto:contact@boundlessblack2.guide" class="underline hover:text-dark-text">contact@boundlessblack2.guide</a>
+        with the URL and a description of the issue. Valid requests are handled promptly.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

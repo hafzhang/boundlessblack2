@@ -1,0 +1,105 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pageTitle } from "../../lib/seo";
+
+const title = pageTitle("Level Caps — Boundless Black 2");
+const description =
+  "Every level cap in Boundless Black 2: 15 at the start, then 21, 28, 34, 38, 45, 53, 58, 74 after each gym, and no cap after the Champion. Difficulty only changes trainer teams.";
+
+const caps = [
+  { stage: "Start", cap: 15, until: "until you beat Cheren" },
+  { stage: "1 badge", cap: 21, until: "until you beat Roxie" },
+  { stage: "2 badges", cap: 28, until: "until you beat Burgh" },
+  { stage: "3 badges", cap: 34, until: "until you beat Elesa" },
+  { stage: "4 badges", cap: 38, until: "until you beat Clay" },
+  { stage: "5 badges", cap: 45, until: "until you beat Skyla" },
+  { stage: "6 badges", cap: 53, until: "until you beat Drayden" },
+  { stage: "7 badges", cap: 58, until: "until you beat Marlon" },
+  { stage: "8 badges", cap: 74, until: "until you beat Iris" },
+  { stage: "After the Champion", cap: null, until: "no cap" },
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://boundlessblack2.guide/" },
+    { "@type": "ListItem", position: 2, name: "Level Caps", item: "https://boundlessblack2.guide/level-caps/" },
+  ],
+};
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Level Caps</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-3">Level Caps</h1>
+    <p class="text-sm text-dark-muted mb-6 leading-relaxed">
+      Boundless Black 2 raises the cap after each gym instead of scaling the whole game to your team.
+      Over-levelled Pokémon may disobey, so the cap effectively defines how strong you can be before
+      each major fight. The table below is taken from the developer documentation.
+    </p>
+
+    <div class="overflow-x-auto mb-8">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+            <th class="text-left py-2 pr-4">Stage</th>
+            <th class="text-right py-2 pr-4">Level cap</th>
+            <th class="text-left py-2">Raised after</th>
+          </tr>
+        </thead>
+        <tbody>
+          {caps.map((c) => (
+            <tr class="border-b border-dark-border/50">
+              <td class="py-2.5 pr-4 font-semibold">{c.stage}</td>
+              <td class="py-2.5 pr-4 text-right font-mono font-bold text-dark-accent">
+                {c.cap ?? "None"}
+              </td>
+              <td class="py-2.5 text-dark-muted">{c.until}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bg-dark-card border border-dark-border rounded-xl p-5 mb-6">
+      <h2 class="font-bold mb-2 text-sm uppercase tracking-wide text-dark-accent">Difficulty settings</h2>
+      <p class="text-sm text-dark-muted leading-relaxed">
+        The three difficulties (Easy, Normal, Hard) do <strong class="text-dark-text">not</strong> change
+        the level caps above. They only change the trainers' teams — party size, levels, movesets and
+        held items. If a fight feels impossible, switching difficulty changes the opponent, not your cap.
+      </p>
+    </div>
+
+    <div class="space-y-3 text-sm text-dark-muted leading-relaxed">
+      <p>
+        <strong class="text-dark-text">Why 74 for the Champion?</strong> The final stretch jumps from 58
+        to 74 because the Elite Four and Iris are fought back to back. Train on the routes around
+        Victory Road and use the higher-level wild encounters documented in the
+        <a href="/routes/" class="underline hover:text-dark-text">routes section</a>; grinding against
+        low-level trainers wastes time.
+      </p>
+      <p>
+        After you beat the Champion the cap is removed. Post-game content, rematches and the Johto
+        section assume unrestricted levels — that is when you can finish evolutions that were gated
+        behind the cap.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-3 mt-8">
+      <a href="/starters/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Starter comparison →</div>
+        <p class="text-xs text-dark-muted mt-1">Which starter handles the early caps best.</p>
+      </a>
+      <a href="/install/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Installation guide →</div>
+        <p class="text-xs text-dark-muted mt-1">Patch your ROM and set up melonDS.</p>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

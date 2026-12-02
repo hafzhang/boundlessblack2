@@ -2239,7 +2239,7 @@
     "encounter_method": "Grass",
     "rate_percent": 20,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": false
   },
@@ -2250,7 +2250,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": true
   },
@@ -2261,7 +2261,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": false
   },
@@ -2283,7 +2283,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": false
   },
@@ -2294,7 +2294,7 @@
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": true
   },
@@ -2316,7 +2316,7 @@
     "encounter_method": "Grass",
     "rate_percent": 4,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": false
   },
@@ -2338,7 +2338,7 @@
     "encounter_method": "Grass",
     "rate_percent": 1,
     "level_min": 18,
-    "level_max": 37,
+    "level_max": 21,
     "phase": "unova-pre-game",
     "new_band": true
   },
@@ -2354,7 +2354,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Boldore",
     "encounter_method": "Grass",
@@ -2365,7 +2365,40 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Woobat",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Drilbur",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Baltoy",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Naclstack",
     "encounter_method": "Grass",
@@ -2376,7 +2409,29 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Galarian Yamask",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Nosepass",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Carkol",
     "encounter_method": "Grass",
@@ -2387,7 +2442,18 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Bronzor",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Marowak",
     "encounter_method": "Grass",
@@ -2398,7 +2464,18 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
+    "region_name": "Relic Passage",
+    "pokemon_name": "Carbink",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 34,
+    "level_max": 37,
+    "phase": "unova-pre-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Excadrill",
     "encounter_method": "Grass",
@@ -2409,7 +2486,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Palpitoad",
     "encounter_method": "Surfing",
@@ -2420,7 +2497,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Basculin",
     "encounter_method": "Surfing",
@@ -2431,7 +2508,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Tirtouga",
     "encounter_method": "Surfing",
@@ -2442,7 +2519,7 @@
     "new_band": true
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Relicanth",
     "encounter_method": "Surfing",
@@ -2453,7 +2530,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Omanyte",
     "encounter_method": "Surfing",
@@ -2464,7 +2541,7 @@
     "new_band": true
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Seismitoad",
     "encounter_method": "Fishing",
@@ -2475,7 +2552,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Basculin",
     "encounter_method": "Fishing",
@@ -2486,7 +2563,7 @@
     "new_band": false
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Carracosta",
     "encounter_method": "Fishing",
@@ -2497,7 +2574,7 @@
     "new_band": true
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Relicanth",
     "encounter_method": "Fishing",
@@ -2508,7 +2585,7 @@
     "new_band": true
   },
   {
-    "region_slug": "relic-passage",
+    "region_slug": "relic-passage-2",
     "region_name": "Relic Passage",
     "pokemon_name": "Omastar",
     "encounter_method": "Fishing",
@@ -17050,7 +17127,139 @@
     "new_band": false
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Durant",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Krookodile",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Klinklang",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Ferrothorn",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Coalossal",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Magnezone",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Diggersby",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Tinkaton",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Copperajah",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Probopass",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Glimmora",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "clay-tunnel-2",
+    "region_name": "Clay Tunnel",
+    "pokemon_name": "Kingambit",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 74,
+    "level_max": 77,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Basculin",
     "encounter_method": "Surfing",
@@ -17061,7 +17270,7 @@
     "new_band": false
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Seismitoad",
     "encounter_method": "Surfing",
@@ -17072,7 +17281,7 @@
     "new_band": false
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Clodsire",
     "encounter_method": "Surfing",
@@ -17083,7 +17292,7 @@
     "new_band": true
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Whiscash",
     "encounter_method": "Surfing",
@@ -17094,7 +17303,7 @@
     "new_band": false
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Barraskewda",
     "encounter_method": "Surfing",
@@ -17105,7 +17314,7 @@
     "new_band": true
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Basculin",
     "encounter_method": "Fishing",
@@ -17116,7 +17325,7 @@
     "new_band": false
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Whiscash",
     "encounter_method": "Fishing",
@@ -17127,7 +17336,7 @@
     "new_band": false
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Seismitoad",
     "encounter_method": "Fishing",
@@ -17138,7 +17347,7 @@
     "new_band": true
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Clodsire",
     "encounter_method": "Fishing",
@@ -17149,7 +17358,7 @@
     "new_band": true
   },
   {
-    "region_slug": "clay-tunnel",
+    "region_slug": "clay-tunnel-2",
     "region_name": "Clay Tunnel",
     "pokemon_name": "Barraskewda",
     "encounter_method": "Fishing",
@@ -18255,7 +18464,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 71,
-    "level_max": 74,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": false
   },
@@ -18288,7 +18497,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": false
   },
@@ -18321,7 +18530,7 @@
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": true
   },
@@ -18332,7 +18541,7 @@
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": false
   },
@@ -18343,7 +18552,7 @@
     "encounter_method": "Grass",
     "rate_percent": 4,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": false
   },
@@ -18354,7 +18563,7 @@
     "encounter_method": "Grass",
     "rate_percent": 4,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": false
   },
@@ -18365,7 +18574,7 @@
     "encounter_method": "Grass",
     "rate_percent": 1,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": true
   },
@@ -18376,7 +18585,7 @@
     "encounter_method": "Grass",
     "rate_percent": 1,
     "level_min": 71,
-    "level_max": 75,
+    "level_max": 73,
     "phase": "unova-post-game",
     "new_band": false
   },
@@ -18590,7 +18799,249 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Mienshao",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Vanilluxe",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Sawsbuck",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Unfezant",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Druddigon",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Beartic",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Braviary",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Abomasnow",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Altaria",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Noivern",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Galarian Mr. Mime",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Haxorus",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Froslass",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Kommo-o",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Arctibax",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Garchomp",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Dragonite",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Baxcalibur",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Hydreigon",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 71,
+    "level_max": 73,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Mienshao",
+    "encounter_method": "Dark grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Vanilluxe",
+    "encounter_method": "Dark grass",
+    "rate_percent": 20,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Sawsbuck",
+    "encounter_method": "Dark grass",
+    "rate_percent": 20,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Unfezant",
     "encounter_method": "Dark grass",
@@ -18601,7 +19052,29 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Druddigon",
+    "encounter_method": "Dark grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Beartic",
+    "encounter_method": "Dark grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Braviary",
     "encounter_method": "Dark grass",
@@ -18612,7 +19085,29 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Abomasnow",
+    "encounter_method": "Dark grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Altaria",
+    "encounter_method": "Dark grass",
+    "rate_percent": 4,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Noivern",
     "encounter_method": "Dark grass",
@@ -18623,7 +19118,18 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Galarian Mr. Mime",
+    "encounter_method": "Dark grass",
+    "rate_percent": 5,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Haxorus",
     "encounter_method": "Dark grass",
@@ -18634,7 +19140,18 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Froslass",
+    "encounter_method": "Dark grass",
+    "rate_percent": 5,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Kommo-o",
     "encounter_method": "Dark grass",
@@ -18645,7 +19162,18 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Arctibax",
+    "encounter_method": "Dark grass",
+    "rate_percent": 4,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Garchomp",
     "encounter_method": "Dark grass",
@@ -18656,7 +19184,29 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Dragonite",
+    "encounter_method": "Dark grass",
+    "rate_percent": 1,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Baxcalibur",
+    "encounter_method": "Dark grass",
+    "rate_percent": 1,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Hydreigon",
     "encounter_method": "Dark grass",
@@ -18667,7 +19217,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Basculin",
     "encounter_method": "Surfing",
@@ -18678,7 +19228,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Dragonair",
     "encounter_method": "Surfing",
@@ -18689,7 +19239,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Blue-Striped Basculin",
     "encounter_method": "Surfing",
@@ -18700,7 +19250,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Milotic",
     "encounter_method": "Surfing",
@@ -18711,7 +19261,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Dragonite",
     "encounter_method": "Surfing",
@@ -18722,7 +19272,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Dragonair",
     "encounter_method": "Fishing",
@@ -18733,7 +19283,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Basculin",
     "encounter_method": "Fishing",
@@ -18744,7 +19294,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Blue-Striped Basculin",
     "encounter_method": "Fishing",
@@ -18755,7 +19305,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Milotic",
     "encounter_method": "Fishing",
@@ -18766,7 +19316,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-2",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Dragonite",
     "encounter_method": "Fishing",
@@ -18777,56 +19327,265 @@
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-3",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Golurk",
     "encounter_method": "Grass",
     "rate_percent": 20,
     "level_min": 72,
-    "level_max": 75,
+    "level_max": 74,
     "phase": "unova-post-game",
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Druddigon",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Mienshao",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Bronzong",
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 72,
-    "level_max": 75,
+    "level_max": 74,
     "phase": "unova-post-game",
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-3",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Claydol",
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 72,
-    "level_max": 75,
+    "level_max": 74,
     "phase": "unova-post-game",
     "new_band": false
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Haxorus",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Dragapult",
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 72,
-    "level_max": 75,
+    "level_max": 74,
     "phase": "unova-post-game",
     "new_band": true
   },
   {
-    "region_slug": "dragonspiral-tower",
+    "region_slug": "dragonspiral-tower-3",
     "region_name": "Dragonspiral Tower",
     "pokemon_name": "Duraludon",
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Kommo-o",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Garchomp",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Hydreigon",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-3",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Dragonite",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 72,
+    "level_max": 74,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Golurk",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Druddigon",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Bronzong",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Claydol",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Dragapult",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Duraludon",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Haxorus",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Noivern",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Garchomp",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Kommo-o",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": false
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Hydreigon",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 73,
+    "level_max": 75,
+    "phase": "unova-post-game",
+    "new_band": true
+  },
+  {
+    "region_slug": "dragonspiral-tower-4",
+    "region_name": "Dragonspiral Tower",
+    "pokemon_name": "Dragonite",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 73,
     "level_max": 75,
     "phase": "unova-post-game",
     "new_band": false
@@ -20768,7 +21527,29 @@
     "new_band": false
   },
   {
-    "region_slug": "burned-tower",
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Raticate",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Weezing",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
     "region_name": "Burned Tower",
     "pokemon_name": "Magmortar",
     "encounter_method": "Grass",
@@ -20779,7 +21560,95 @@
     "new_band": true
   },
   {
-    "region_slug": "burned-tower",
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Hisuian Typhlosion",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Mismagius",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Salazzle",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Drifblim",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Spiritomb",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Houndoom",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Ceruledge",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "burned-tower-2",
+    "region_name": "Burned Tower",
+    "pokemon_name": "Volcarona",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 78,
+    "level_max": 80,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "burned-tower-2",
     "region_name": "Burned Tower",
     "pokemon_name": "Flutter Mane",
     "encounter_method": "Grass",
@@ -21311,7 +22180,7 @@
     "region_name": "Sprout Tower",
     "pokemon_name": "Raticate",
     "encounter_method": "Grass",
-    "rate_percent": 10,
+    "rate_percent": 20,
     "level_min": 79,
     "level_max": 81,
     "phase": "johto",
@@ -21420,6 +22289,138 @@
     "region_slug": "sprout-tower",
     "region_name": "Sprout Tower",
     "pokemon_name": "Tangrowth",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Victreebel",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Gengar",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Noctowl",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Bronzong",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Raticate",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Banette",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Sigilyph",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Chimecho",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Hatterene",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Mr. Mime",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Tangrowth",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "sprout-tower-2",
+    "region_name": "Sprout Tower",
+    "pokemon_name": "Kecleon",
     "encounter_method": "Grass",
     "rate_percent": 1,
     "level_min": 79,
@@ -21564,9 +22565,9 @@
     "region_name": "Dark Cave",
     "pokemon_name": "Golem",
     "encounter_method": "Grass",
-    "rate_percent": 4,
+    "rate_percent": 20,
     "level_min": 79,
-    "level_max": 91,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -21577,7 +22578,7 @@
     "encounter_method": "Grass",
     "rate_percent": 20,
     "level_min": 79,
-    "level_max": 91,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -21698,7 +22699,7 @@
     "encounter_method": "Surfing",
     "rate_percent": 60,
     "level_min": 79,
-    "level_max": 91,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -21753,7 +22754,7 @@
     "encounter_method": "Fishing",
     "rate_percent": 40,
     "level_min": 79,
-    "level_max": 91,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -21764,7 +22765,7 @@
     "encounter_method": "Fishing",
     "rate_percent": 40,
     "level_min": 79,
-    "level_max": 91,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -21802,7 +22803,29 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
+    "region_name": "Dark Cave",
+    "pokemon_name": "Golem",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "dark-cave-2",
+    "region_name": "Dark Cave",
+    "pokemon_name": "Crobat",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Wobbuffet",
     "encounter_method": "Grass",
@@ -21813,7 +22836,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Druddigon",
     "encounter_method": "Grass",
@@ -21824,7 +22847,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Froslass",
     "encounter_method": "Grass",
@@ -21835,7 +22858,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Sneasler",
     "encounter_method": "Grass",
@@ -21846,7 +22869,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Runerigus",
     "encounter_method": "Grass",
@@ -21857,7 +22880,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Gourgeist",
     "encounter_method": "Grass",
@@ -21868,7 +22891,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Cryogonal",
     "encounter_method": "Grass",
@@ -21879,7 +22902,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Dragapult",
     "encounter_method": "Grass",
@@ -21890,7 +22913,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Hydreigon",
     "encounter_method": "Grass",
@@ -21901,7 +22924,18 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
+    "region_name": "Dark Cave",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Surfing",
+    "rate_percent": 60,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Whiscash",
     "encounter_method": "Surfing",
@@ -21912,7 +22946,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Barraskewda",
     "encounter_method": "Surfing",
@@ -21923,7 +22957,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Gastrodon",
     "encounter_method": "Surfing",
@@ -21934,7 +22968,7 @@
     "new_band": false
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Dragalge",
     "encounter_method": "Surfing",
@@ -21945,7 +22979,29 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
+    "region_name": "Dark Cave",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "dark-cave-2",
+    "region_name": "Dark Cave",
+    "pokemon_name": "Whiscash",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Basculegion",
     "encounter_method": "Fishing",
@@ -21956,7 +23012,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Dragalge",
     "encounter_method": "Fishing",
@@ -21967,7 +23023,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Kingdra",
     "encounter_method": "Fishing",
@@ -21978,7 +23034,7 @@
     "new_band": true
   },
   {
-    "region_slug": "dark-cave",
+    "region_slug": "dark-cave-2",
     "region_name": "Dark Cave",
     "pokemon_name": "Iron Jugulis",
     "encounter_method": "Grass",
@@ -22847,7 +23903,7 @@
     "new_band": true
   },
   {
-    "region_slug": "ruins-of-alph",
+    "region_slug": "ruins-of-alph-2",
     "region_name": "Ruins of Alph",
     "pokemon_name": "Unown",
     "encounter_method": "Grass",
@@ -22862,9 +23918,9 @@
     "region_name": "Union Cave",
     "pokemon_name": "Golem",
     "encounter_method": "Grass",
-    "rate_percent": 10,
+    "rate_percent": 20,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -22886,7 +23942,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -22897,7 +23953,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -22994,9 +24050,9 @@
     "region_name": "Union Cave",
     "pokemon_name": "Quagsire",
     "encounter_method": "Surfing",
-    "rate_percent": 30,
+    "rate_percent": 60,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -23100,7 +24156,51 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Golem",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Sandslash",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Steelix",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Crobat",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Swoobat",
     "encounter_method": "Grass",
@@ -23111,7 +24211,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Probopass",
     "encounter_method": "Grass",
@@ -23122,7 +24222,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Aggron",
     "encounter_method": "Grass",
@@ -23133,7 +24233,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Conkeldurr",
     "encounter_method": "Grass",
@@ -23144,7 +24244,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Sableye",
     "encounter_method": "Grass",
@@ -23155,7 +24255,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Dugtrio",
     "encounter_method": "Grass",
@@ -23166,7 +24266,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Aerodactyl",
     "encounter_method": "Grass",
@@ -23177,7 +24277,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
     "region_name": "Union Cave",
     "pokemon_name": "Coalossal",
     "encounter_method": "Grass",
@@ -23188,7 +24288,128 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Quagsire",
+    "encounter_method": "Surfing",
+    "rate_percent": 60,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Gastrodon",
+    "encounter_method": "Surfing",
+    "rate_percent": 30,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Jellicent",
+    "encounter_method": "Surfing",
+    "rate_percent": 5,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Golisopod",
+    "encounter_method": "Surfing",
+    "rate_percent": 4,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Milotic",
+    "encounter_method": "Surfing",
+    "rate_percent": 1,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Gyarados",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Whiscash",
+    "encounter_method": "Fishing",
+    "rate_percent": 15,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Basculin",
+    "encounter_method": "Fishing",
+    "rate_percent": 4,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-2",
+    "region_name": "Union Cave",
+    "pokemon_name": "Alomomola",
+    "encounter_method": "Fishing",
+    "rate_percent": 1,
+    "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-3",
+    "region_name": "Union Cave",
+    "pokemon_name": "Crobat",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Raticate",
     "encounter_method": "Grass",
@@ -23199,7 +24420,29 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
+    "region_name": "Union Cave",
+    "pokemon_name": "Golem",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "union-cave-3",
+    "region_name": "Union Cave",
+    "pokemon_name": "Steelix",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Drapion",
     "encounter_method": "Grass",
@@ -23210,7 +24453,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Claydol",
     "encounter_method": "Grass",
@@ -23221,7 +24464,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Shuckle",
     "encounter_method": "Grass",
@@ -23232,7 +24475,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Magnezone",
     "encounter_method": "Grass",
@@ -23243,7 +24486,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Tinkaton",
     "encounter_method": "Grass",
@@ -23254,7 +24497,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Kingambit",
     "encounter_method": "Grass",
@@ -23265,7 +24508,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Garchomp",
     "encounter_method": "Grass",
@@ -23276,7 +24519,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Tyranitar",
     "encounter_method": "Grass",
@@ -23287,7 +24530,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Tentacruel",
     "encounter_method": "Surfing",
@@ -23298,7 +24541,18 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
+    "region_name": "Union Cave",
+    "pokemon_name": "Quagsire",
+    "encounter_method": "Surfing",
+    "rate_percent": 30,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Omastar",
     "encounter_method": "Surfing",
@@ -23309,7 +24563,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Carracosta",
     "encounter_method": "Surfing",
@@ -23320,7 +24574,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Kabutops",
     "encounter_method": "Surfing",
@@ -23331,7 +24585,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Kingler",
     "encounter_method": "Fishing",
@@ -23342,7 +24596,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Corsola",
     "encounter_method": "Fishing",
@@ -23353,7 +24607,7 @@
     "new_band": false
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Barbaracle",
     "encounter_method": "Fishing",
@@ -23364,7 +24618,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Grapploct",
     "encounter_method": "Fishing",
@@ -23375,7 +24629,7 @@
     "new_band": true
   },
   {
-    "region_slug": "union-cave",
+    "region_slug": "union-cave-3",
     "region_name": "Union Cave",
     "pokemon_name": "Relicanth",
     "encounter_method": "Fishing",
@@ -24864,7 +26118,7 @@
     "region_name": "Mt. Mortar",
     "pokemon_name": "Crobat",
     "encounter_method": "Grass",
-    "rate_percent": 10,
+    "rate_percent": 20,
     "level_min": 85,
     "level_max": 87,
     "phase": "johto",
@@ -24886,7 +26140,7 @@
     "region_name": "Mt. Mortar",
     "pokemon_name": "Golem",
     "encounter_method": "Grass",
-    "rate_percent": 4,
+    "rate_percent": 10,
     "level_min": 85,
     "level_max": 87,
     "phase": "johto",
@@ -25102,7 +26356,29 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Golem",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-2",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Machamp",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Raticate",
     "encounter_method": "Grass",
@@ -25113,7 +26389,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Steelix",
     "encounter_method": "Grass",
@@ -25124,7 +26400,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Probopass",
     "encounter_method": "Grass",
@@ -25135,7 +26411,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Aggron",
     "encounter_method": "Grass",
@@ -25146,7 +26422,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Orthworm",
     "encounter_method": "Grass",
@@ -25157,7 +26433,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Golurk",
     "encounter_method": "Grass",
@@ -25168,7 +26444,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Carbink",
     "encounter_method": "Grass",
@@ -25179,7 +26455,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Duraludon",
     "encounter_method": "Grass",
@@ -25190,7 +26466,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Metagross",
     "encounter_method": "Grass",
@@ -25201,7 +26477,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-2",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Iron Hands",
     "encounter_method": "Grass",
@@ -25212,7 +26488,18 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Machamp",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Barbaracle",
     "encounter_method": "Grass",
@@ -25223,7 +26510,29 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Crobat",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Raticate",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Dracozolt",
     "encounter_method": "Grass",
@@ -25234,7 +26543,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Cradily",
     "encounter_method": "Grass",
@@ -25245,7 +26554,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Kabutops",
     "encounter_method": "Grass",
@@ -25256,7 +26565,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Omastar",
     "encounter_method": "Grass",
@@ -25267,7 +26576,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Armaldo",
     "encounter_method": "Grass",
@@ -25278,7 +26587,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Archeops",
     "encounter_method": "Grass",
@@ -25289,7 +26598,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Tyrantrum",
     "encounter_method": "Grass",
@@ -25300,7 +26609,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Aurorus",
     "encounter_method": "Grass",
@@ -25311,7 +26620,139 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Surfing",
+    "rate_percent": 60,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Golduck",
+    "encounter_method": "Surfing",
+    "rate_percent": 30,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Alomomola",
+    "encounter_method": "Surfing",
+    "rate_percent": 5,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Seismitoad",
+    "encounter_method": "Surfing",
+    "rate_percent": 4,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Milotic",
+    "encounter_method": "Surfing",
+    "rate_percent": 1,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Whiscash",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Basculin",
+    "encounter_method": "Fishing",
+    "rate_percent": 15,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Lanturn",
+    "encounter_method": "Fishing",
+    "rate_percent": 4,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-3",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Relicanth",
+    "encounter_method": "Fishing",
+    "rate_percent": 1,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Crobat",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Raticate",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Hariyama",
     "encounter_method": "Grass",
@@ -25322,7 +26763,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Drapion",
     "encounter_method": "Grass",
@@ -25333,7 +26774,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Galvantula",
     "encounter_method": "Grass",
@@ -25344,7 +26785,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Chandelure",
     "encounter_method": "Grass",
@@ -25355,7 +26796,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Revavroom",
     "encounter_method": "Grass",
@@ -25366,7 +26807,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Krookodile",
     "encounter_method": "Grass",
@@ -25377,7 +26818,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Crustle",
     "encounter_method": "Grass",
@@ -25388,7 +26829,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Mismagius",
     "encounter_method": "Grass",
@@ -25399,7 +26840,7 @@
     "new_band": false
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Hitmontop",
     "encounter_method": "Grass",
@@ -25410,7 +26851,7 @@
     "new_band": true
   },
   {
-    "region_slug": "mt-mortar",
+    "region_slug": "mt-mortar-4",
     "region_name": "Mt. Mortar",
     "pokemon_name": "Spiritomb",
     "encounter_method": "Grass",
@@ -25419,6 +26860,116 @@
     "level_max": 87,
     "phase": "johto",
     "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Surfing",
+    "rate_percent": 60,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Golduck",
+    "encounter_method": "Surfing",
+    "rate_percent": 30,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Alomomola",
+    "encounter_method": "Surfing",
+    "rate_percent": 5,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Seismitoad",
+    "encounter_method": "Surfing",
+    "rate_percent": 4,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Milotic",
+    "encounter_method": "Surfing",
+    "rate_percent": 1,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Seaking",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Whiscash",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Basculin",
+    "encounter_method": "Fishing",
+    "rate_percent": 15,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Lanturn",
+    "encounter_method": "Fishing",
+    "rate_percent": 4,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "mt-mortar-4",
+    "region_name": "Mt. Mortar",
+    "pokemon_name": "Relicanth",
+    "encounter_method": "Fishing",
+    "rate_percent": 1,
+    "level_min": 85,
+    "level_max": 87,
+    "phase": "johto",
+    "new_band": true
   },
   {
     "region_slug": "route-43",
@@ -27339,7 +28890,7 @@
     "region_name": "Victory Road (Johto)",
     "pokemon_name": "Golem",
     "encounter_method": "Grass",
-    "rate_percent": 4,
+    "rate_percent": 20,
     "level_min": 90,
     "level_max": 92,
     "phase": "johto",
@@ -27467,7 +29018,128 @@
     "new_band": false
   },
   {
-    "region_slug": "victory-road-johto",
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Golem",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Crobat",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Donphan",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Steelix",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Rhyperior",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Flygon",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Corviknight",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Ferrothorn",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Stonjourner",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Tyranitar",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "victory-road-johto-2",
+    "region_name": "Victory Road (Johto)",
+    "pokemon_name": "Kingambit",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 90,
+    "level_max": 92,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "victory-road-johto-2",
     "region_name": "Victory Road (Johto)",
     "pokemon_name": "Roaring Moon",
     "encounter_method": "Grass",
@@ -29484,7 +31156,7 @@
     "region_name": "Ice Path",
     "pokemon_name": "Mamoswine",
     "encounter_method": "Grass",
-    "rate_percent": 4,
+    "rate_percent": 20,
     "level_min": 89,
     "level_max": 91,
     "phase": "johto",
@@ -29612,7 +31284,128 @@
     "new_band": false
   },
   {
-    "region_slug": "ice-path",
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Mamoswine",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Beartic",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Jynx",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Delibird",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Arctozolt",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Avalugg",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Vanilluxe",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Frosmoth",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Alolan Sandslash",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Glaceon",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "ice-path-2",
+    "region_name": "Ice Path",
+    "pokemon_name": "Alolan Ninetales",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 89,
+    "level_max": 91,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "ice-path-2",
     "region_name": "Ice Path",
     "pokemon_name": "Iron Bundle",
     "encounter_method": "Grass",
@@ -29629,7 +31422,7 @@
     "encounter_method": "Grass",
     "rate_percent": 20,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29640,7 +31433,7 @@
     "encounter_method": "Grass",
     "rate_percent": 20,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29651,7 +31444,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29662,7 +31455,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29673,7 +31466,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29684,7 +31477,7 @@
     "encounter_method": "Grass",
     "rate_percent": 10,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29695,7 +31488,7 @@
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29706,7 +31499,7 @@
     "encounter_method": "Grass",
     "rate_percent": 5,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29717,7 +31510,7 @@
     "encounter_method": "Grass",
     "rate_percent": 4,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29728,7 +31521,7 @@
     "encounter_method": "Grass",
     "rate_percent": 4,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29739,7 +31532,7 @@
     "encounter_method": "Grass",
     "rate_percent": 1,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29750,7 +31543,7 @@
     "encounter_method": "Grass",
     "rate_percent": 1,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29761,7 +31554,7 @@
     "encounter_method": "Surfing",
     "rate_percent": 60,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29772,7 +31565,7 @@
     "encounter_method": "Surfing",
     "rate_percent": 30,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29783,7 +31576,7 @@
     "encounter_method": "Surfing",
     "rate_percent": 5,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29794,7 +31587,7 @@
     "encounter_method": "Surfing",
     "rate_percent": 4,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29805,7 +31598,7 @@
     "encounter_method": "Surfing",
     "rate_percent": 1,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29816,7 +31609,7 @@
     "encounter_method": "Fishing",
     "rate_percent": 40,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29827,7 +31620,7 @@
     "encounter_method": "Fishing",
     "rate_percent": 40,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": false
   },
@@ -29838,7 +31631,7 @@
     "encounter_method": "Fishing",
     "rate_percent": 15,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29849,7 +31642,7 @@
     "encounter_method": "Fishing",
     "rate_percent": 4,
     "level_min": 79,
-    "level_max": 82,
+    "level_max": 81,
     "phase": "johto",
     "new_band": true
   },
@@ -29860,6 +31653,248 @@
     "encounter_method": "Fishing",
     "rate_percent": 1,
     "level_min": 79,
+    "level_max": 81,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Dewgong",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Barbaracle",
+    "encounter_method": "Grass",
+    "rate_percent": 20,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Carracosta",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Hariyama",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Absol",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Gastrodon",
+    "encounter_method": "Grass",
+    "rate_percent": 10,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Chimecho",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Bronzong",
+    "encounter_method": "Grass",
+    "rate_percent": 5,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Pyukumuku",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Grapploct",
+    "encounter_method": "Grass",
+    "rate_percent": 4,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Golisopod",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Cursola",
+    "encounter_method": "Grass",
+    "rate_percent": 1,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Tentacruel",
+    "encounter_method": "Surfing",
+    "rate_percent": 60,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Seadra",
+    "encounter_method": "Surfing",
+    "rate_percent": 30,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Jellicent",
+    "encounter_method": "Surfing",
+    "rate_percent": 5,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Alomomola",
+    "encounter_method": "Surfing",
+    "rate_percent": 4,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Kingdra",
+    "encounter_method": "Surfing",
+    "rate_percent": 1,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Gyarados",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Overqwil",
+    "encounter_method": "Fishing",
+    "rate_percent": 40,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": false
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Gorebyss",
+    "encounter_method": "Fishing",
+    "rate_percent": 15,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Bruxish",
+    "encounter_method": "Fishing",
+    "rate_percent": 4,
+    "level_min": 80,
+    "level_max": 82,
+    "phase": "johto",
+    "new_band": true
+  },
+  {
+    "region_slug": "whirl-islands-2",
+    "region_name": "Whirl Islands",
+    "pokemon_name": "Dhelmise",
+    "encounter_method": "Fishing",
+    "rate_percent": 1,
+    "level_min": 80,
     "level_max": 82,
     "phase": "johto",
     "new_band": true
