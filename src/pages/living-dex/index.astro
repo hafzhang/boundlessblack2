@@ -18,7 +18,6 @@ const rows = [...pokemon]
   .sort((a, b) => (a.id || 9999) - (b.id || 9999) || a.name.localeCompare(b.name));
 
 const gens = [1, 2, 3, 4, 5, 6, 7, 8, 9];
-const totalSpecies = POKEDEX_STATS.species;
 const totalEntries = POKEDEX_STATS.entries;
 const totalVariants = POKEDEX_STATS.variants;
 ---
@@ -44,7 +43,7 @@ const totalVariants = POKEDEX_STATS.variants;
           <div class="text-xs uppercase tracking-wide text-dark-muted">Caught</div>
           <div class="text-3xl font-extrabold">
             <span id="ld-count" class="text-dark-accent">0</span>
-            <span class="text-dark-muted text-base font-normal">/ {totalSpecies} species</span>
+            <span class="text-dark-muted text-base font-normal">/ {totalEntries} entries</span>
           </div>
         </div>
         <div id="ld-percent" class="text-sm font-bold text-dark-muted">0%</div>
@@ -73,7 +72,7 @@ const totalVariants = POKEDEX_STATS.variants;
       </label>
     </div>
 
-    <div id="ld-grid" data-total-species={totalSpecies} class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2">
+    <div id="ld-grid" data-total-entries={totalEntries} class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2">
       {rows.map((p) => (
         <label
           class="ld-item flex items-center gap-2 bg-dark-card border border-dark-border rounded-lg px-2.5 py-2 cursor-pointer hover:border-dark-accent/40"
@@ -93,8 +92,8 @@ const totalVariants = POKEDEX_STATS.variants;
     </div>
 
     <p class="text-xs text-dark-muted mt-6">
-      Species progress counts each National Pokédex number once and excludes regional forms. All
-      {totalEntries} entries, including {totalVariants} form and variant pages, can still be ticked independently.
+      Progress uses the same {totalEntries} entries shown below: every checkbox counts once, including all
+      {totalVariants} form and variant entries. Ticking every visible entry therefore gives exactly 100%.
     </p>
   </section>
 </BaseLayout>
@@ -103,7 +102,7 @@ const totalVariants = POKEDEX_STATS.variants;
   (function () {
     const KEY = "bb2-living-dex";
     const grid = document.getElementById("ld-grid");
-    const totalSpecies = Number(grid.dataset.totalSpecies);
+    const totalEntries = Number(grid.dataset.totalEntries);
     const boxes = Array.from(document.querySelectorAll(".ld-check"));
     const items = Array.from(document.querySelectorAll(".ld-item"));
     const countEl = document.getElementById("ld-count");
@@ -123,23 +122,10 @@ const totalVariants = POKEDEX_STATS.variants;
       try { localStorage.setItem(KEY, JSON.stringify([...caught])); } catch (e) {}
     }
 
-    function isSpecies(slug) {
-      const box = boxes.find((b) => b.dataset.slug === slug);
-      const item = box && box.closest(".ld-item");
-      return item && item.dataset.form === "0" && Number(item.dataset.id) > 0 && Number(item.dataset.id) <= totalSpecies;
-    }
-
     function updateProgress() {
-      const speciesIds = new Set();
-      caught.forEach((slug) => {
-        if (!isSpecies(slug)) return;
-        const box = boxes.find((b) => b.dataset.slug === slug);
-        const item = box && box.closest(".ld-item");
-        if (item) speciesIds.add(item.dataset.id);
-      });
-      const n = speciesIds.size;
+      const n = boxes.reduce((sum, box) => sum + (caught.has(box.dataset.slug) ? 1 : 0), 0);
       countEl.textContent = n;
-      const pct = Math.round((n / totalSpecies) * 1000) / 10;
+      const pct = n === totalEntries ? 100 : Math.round((n / totalEntries) * 1000) / 10;
       percentEl.textContent = pct + "%";
       barEl.style.width = Math.min(100, pct) + "%";
     }

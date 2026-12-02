@@ -31,8 +31,11 @@ const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
         When the developer documentation releases a new version, the affected pages are regenerated.
       </p>
       <div class="flex flex-wrap gap-3 mt-4 text-sm">
-        <a href="https://github.com/magickappy/boundless-black-2/releases" target="_blank" rel="noopener" class="text-dark-accent hover:underline">
-          View official releases →
+        <a href="https://magickappy.github.io/boundless-black-2/download/" target="_blank" rel="noopener" class="text-dark-accent hover:underline">
+          Official download page →
+        </a>
+        <a href="https://github.com/magickappy/boundless-black-2/commits/main/" target="_blank" rel="noopener" class="text-dark-accent hover:underline">
+          Official version history →
         </a>
         <a href="https://magickappy.github.io/boundless-black-2/docs/" target="_blank" rel="noopener" class="text-dark-accent hover:underline">
           Developer documentation →
@@ -44,8 +47,8 @@ const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
       <h2 id="safe-update" class="text-xl font-bold mb-3">Safe update checklist</h2>
       <ol class="list-decimal pl-5 space-y-2 text-sm text-dark-muted leading-relaxed">
         <li>
-          <strong class="text-dark-text">Read the official release notes first.</strong>
-          Check whether the update changes save compatibility, patching requirements or the supported base game before replacing anything.
+          <strong class="text-dark-text">Read the official version entry first.</strong>
+          Check whether it states save compatibility, patching requirements or the supported base game before replacing anything. If it does not, treat compatibility as unconfirmed rather than guaranteed.
         </li>
         <li>
           <strong class="text-dark-text">Back up your save and current game files.</strong>
@@ -66,18 +69,17 @@ const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
     </section>
 
     <section class="mb-8" aria-labelledby="version-meaning">
-      <h2 id="version-meaning" class="text-xl font-bold mb-3">What the version number means</h2>
+      <h2 id="version-meaning" class="text-xl font-bold mb-3">How this history is sourced</h2>
       <div class="space-y-3 text-sm text-dark-muted leading-relaxed">
         <p>
-          The version shown here identifies the <strong class="text-dark-text">developer documentation snapshot</strong>
-          used to build this website. It tells you which data revision is reflected in the Pokédex, encounters,
-          Mega Stone locations, items and level caps; it is not a separate release published by this site.
+          The official repository currently has <strong class="text-dark-text">no GitHub Release entries or tags</strong>.
+          The entries below therefore transcribe the official version commits and download page, with a direct source
+          on every version. Version numbers that do not have their own official commit are not filled in or guessed.
         </p>
         <p>
-          The source documentation does not currently include a structured changelog, so individual patch entries
-          below may be empty even when a current version is shown. For exact bug fixes, balance changes and save
-          compatibility notices, use the official release notes linked above. When a new documentation snapshot is
-          imported, the relevant pages are regenerated together to avoid mixing data from different versions.
+          “Not officially stated” means exactly that: the source does not say whether an old save is compatible or a
+          new save is required. It is not a claim of compatibility. The version also identifies the documentation
+          snapshot used for this site's Pokédex, encounter, item and level-cap data.
         </p>
         <p>
           This is an unofficial reference site. It does not host ROMs, patches, pre-patched games or other Nintendo
@@ -86,28 +88,43 @@ const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
       </div>
     </section>
 
-    <!-- Tracked patches -->
-    {patches.length > 0 ? (
-      <div class="space-y-4">
-        {patches.map((p: any) => (
-          <div class="bg-dark-card rounded-xl border border-dark-border p-5">
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <h2 class="text-lg font-bold">{p.version}</h2>
-              {p.date && <span class="text-xs text-dark-muted">{p.date}</span>}
-            </div>
-            {p.summary && <p class="text-sm text-dark-text/90 mb-2">{p.summary}</p>}
-            {p.changes?.length > 0 && (
-              <ul class="list-disc list-inside text-sm text-dark-muted space-y-1">
-                {p.changes.map((c: string) => <li>{c}</li>)}
-              </ul>
-            )}
-          </div>
-        ))}
-      </div>
-    ) : (
-      <p class="text-sm text-dark-muted italic border-t border-dark-border pt-4">
-        Detailed changelog entries are being tracked. Check the official releases linked above for the full history.
-      </p>
-    )}
+    <section aria-labelledby="official-versions">
+      <h2 id="official-versions" class="text-2xl font-extrabold mb-4">Official version history</h2>
+      {patches.length > 0 ? (
+        <div class="space-y-4">
+          {patches.map((p: any) => (
+            <article id={p.version} class="bg-dark-card rounded-xl border border-dark-border p-5 scroll-mt-20">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <h3 class="text-lg font-bold">{p.version}</h3>
+                {p.date && <time datetime={p.date} class="text-xs text-dark-muted">{p.date}</time>}
+              </div>
+              {p.summary && <p class="text-sm text-dark-text/90 mb-4 leading-relaxed">{p.summary}</p>}
+
+              <h4 class="text-xs uppercase tracking-wide text-dark-muted font-bold mb-2">What the official source confirms</h4>
+              {p.changes?.length > 0 && (
+                <ul class="list-disc pl-5 text-sm text-dark-muted space-y-1.5 leading-relaxed mb-4">
+                  {p.changes.map((change: string) => <li>{change}</li>)}
+                </ul>
+              )}
+              {p.note && <p class="text-xs text-dark-muted leading-relaxed mb-4">{p.note}</p>}
+
+              <div class="bg-dark-bg/60 border border-dark-border/70 rounded-lg p-3 mb-4">
+                <h4 class="text-sm font-bold">Do you need to start a new save?</h4>
+                <p class="text-sm text-dark-accent font-semibold mt-1">{p.new_save}</p>
+                <p class="text-xs text-dark-muted leading-relaxed mt-1">{p.new_save_detail}</p>
+              </div>
+
+              <a href={p.source_url} target="_blank" rel="noopener" class="text-sm text-dark-accent hover:underline">
+                {p.source_label} →
+              </a>
+            </article>
+          ))}
+        </div>
+      ) : (
+        <p class="text-sm text-dark-muted italic border-t border-dark-border pt-4">
+          No official version entries have been transcribed yet. Check the official version history linked above.
+        </p>
+      )}
+    </section>
   </section>
 </BaseLayout>

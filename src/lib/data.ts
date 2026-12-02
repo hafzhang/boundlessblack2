@@ -35,6 +35,33 @@ export const pokemonBySlug = new Map(pokemon.map((p) => [p.slug, p]));
 export const pokemonByName = new Map(pokemon.map((p) => [p.name, p]));
 export const regionBySlug = new Map(regions.map((r) => [r.slug, r]));
 
+const REGION_SECTION_LABELS: Record<string, string> = {
+  "whirl-islands": "1F",
+  "whirl-islands-2": "B1F",
+};
+
+function formatRegionQualifier(value: string): string {
+  const spaced = value.trim().replace(/\b\w/g, (c) => c.toUpperCase());
+  return spaced.replace(/\b([1-9])F\b/gi, "$1F").replace(/\bB([1-9])F\b/gi, "B$1F");
+}
+
+/** Human-readable, unique labels for separate maps that share a location name. */
+export function regionDisplayName(region: { slug: string; name: string }): string {
+  if (REGION_SECTION_LABELS[region.slug]) {
+    return `${region.name} ${REGION_SECTION_LABELS[region.slug]}`;
+  }
+  const colon = region.name.indexOf(":");
+  if (colon >= 0) {
+    return `${region.name.slice(0, colon)} — ${formatRegionQualifier(region.name.slice(colon + 1))}`;
+  }
+  const sameName = regions.filter((r) => r.name === region.name);
+  if (sameName.length > 1) {
+    const part = sameName.findIndex((r) => r.slug === region.slug) + 1;
+    return `${region.name} — Section ${part}`;
+  }
+  return region.name;
+}
+
 // Phase label
 export const phaseLabels = {
   "unova-pre-game": "Unova — Pre-Hall of Fame",

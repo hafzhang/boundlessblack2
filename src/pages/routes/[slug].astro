@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { getStaticPaths } from "astro";
-import { regions, encounters, phaseLabels, pokemonByName } from "../../lib/data";
+import { regions, encounters, phaseLabels, pokemonByName, regionBySlug, regionDisplayName } from "../../lib/data";
 import { pageTitle } from "../../lib/seo";
 
 export function getStaticPaths() {
@@ -13,9 +12,7 @@ export function getStaticPaths() {
 
 const { region } = Astro.props;
 
-const sameNameRegions = regions.filter((r) => r.name === region.name);
-const partNumber = sameNameRegions.findIndex((r) => r.slug === region.slug) + 1;
-const displayName = partNumber > 1 ? `${region.name} (Part ${partNumber})` : region.name;
+const displayName = regionDisplayName(region);
 const routeTitle = displayName.length > 44 ? displayName : `${displayName} — Encounters`;
 
 // Get all encounters for this region
@@ -50,6 +47,35 @@ function getRarity(rate: number | null): string {
 
 // Unique list of pokemon names here
 const uniquePokemon = [...new Set(regionEncounters.map((e) => e.pokemon_name))].sort();
+
+const methodSummaries = sortedMethods.map((method) => {
+  const list = encountersByMethod.get(method)!;
+  const rated = list.filter((enc) => enc.rate_percent !== null);
+  const byDescendingRate = [...rated].sort((a, b) => b.rate_percent - a.rate_percent);
+  const byAscendingRate = [...rated].sort((a, b) => a.rate_percent - b.rate_percent);
+  const levels = list.flatMap((enc) => [enc.level_min, enc.level_max].filter((level) => level !== null));
+  return {
+    method,
+    count: list.length,
+    common: [...new Set(byDescendingRate.slice(0, 3).map((enc) => enc.pokemon_name))],
+    rare: [...new Set(byAscendingRate.slice(0, 2).map((enc) => enc.pokemon_name))],
+    levelMin: levels.length ? Math.min(...levels) : null,
+    levelMax: levels.length ? Math.max(...levels) : null,
+  };
+});
+
+const trainers = region.trainers ?? [];
+const trainerPartyCount = trainers.reduce((sum, trainer) => sum + trainer.party.length, 0);
+const pickupItems = region.items ?? [];
+const previousRegion = region.previous_slug ? regionBySlug.get(region.previous_slug) : null;
+const nextRegion = region.next_slug ? regionBySlug.get(region.next_slug) : null;
+const relatedRegions = (region.related_slugs ?? [])
+  .map((slug) => regionBySlug.get(slug))
+  .filter((related) => related !== undefined);
+const phaseLabel = phaseLabels[region.phase] || region.phase;
+const levelSummary = region.level_min !== null && region.level_max !== null
+  ? `Levels ${region.level_min}–${region.level_max} are represented in the table.`
+  : "The official table does not provide a complete level range for this section.";
 ---
 
 <BaseLayout
@@ -80,6 +106,116 @@ const uniquePokemon = [...new Set(regionEncounters.map((e) => e.pokemon_name))].
       </div>
     </div>
 
+    <section class="mb-8" aria-labelledby="area-overview">
+      <h2 id="area-overview" class="text-xl font-bold mb-3">Area overview</h2>
+      <div class="space-y-3 text-sm text-dark-muted leading-relaxed">
+        <p>
+          {displayName} is a documented area in the <strong class="text-dark-text">{phaseLabel}</strong> portion
+          of Boundless Black 2. Its official encounter section contains {regionEncounters.length} table rows covering
+          {uniquePokemon.length} distinct Pokémon entries through {sortedMethods.length} encounter
+          method{sortedMethods.length === 1 ? "" : "s"}: {sortedMethods.join(", ")}. {levelSummary}
+          This page preserves the official section as its own location, including when another map shares the same base name.
+        </p>
+        <p>
+          Encounter rates below are the percentages published in the developer documentation. A dash means that no
+          percentage was published for that row. The same Pokémon may appear under multiple methods, so the total row
+          count is not the number of unique species. Use the method and level columns together when deciding where and
+          how to search rather than treating every listed row as an equally available encounter.
+        </p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-3 mt-4">
+        {methodSummaries.map((summary) => (
+          <article class="bg-dark-card border border-dark-border rounded-lg p-4 text-sm">
+            <h3 class="font-bold text-dark-text">{summary.method}</h3>
+            <p class="text-xs text-dark-muted mt-1">
+              {summary.count} encounter row{summary.count === 1 ? "" : "s"}
+              {summary.levelMin !== null && summary.levelMax !== null && ` · Lv ${summary.levelMin}–${summary.levelMax}`}
+            </p>
+            <p class="text-dark-muted leading-relaxed mt-2">
+              {summary.common.length > 0
+                ? `Highest listed rates include ${summary.common.join(", ")}. Lowest listed rates include ${summary.rare.join(", ")}.`
+                : "The official documentation does not assign encounter percentages to this method; consult the level and species rows below."}
+            </p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="mb-8" aria-labelledby="trainer-battles">
+      <h2 id="trainer-battles" class="text-xl font-bold mb-3">Trainer battles</h2>
+      {trainers.length > 0 ? (
+        <>
+          <p class="text-sm text-dark-muted leading-relaxed mb-4">
+            The official trainer table lists {trainers.length} trainer{trainers.length === 1 ? "" : "s"} under
+            <strong class="text-dark-text"> {region.trainer_place_name}</strong>, with {trainerPartyCount} documented
+            party member{trainerPartyCount === 1 ? "" : "s"} across those entries. Parties and levels are shown below
+            so you can prepare for the actual opposition rather than inferring trainer strength from wild levels alone.
+          </p>
+          {region.trainer_scope && (
+            <p class="text-xs text-dark-muted border-l-2 border-dark-accent/60 pl-3 mb-4 leading-relaxed">
+              {region.trainer_scope}
+            </p>
+          )}
+          <div class="space-y-3">
+            {trainers.map((trainer) => (
+              <article class="bg-dark-card border border-dark-border rounded-lg p-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+                  <h3 class="font-bold text-sm">{trainer.label}</h3>
+                  {trainer.stage && <span class="text-xs text-dark-muted">{trainer.stage}</span>}
+                </div>
+                {trainer.party.length > 0 ? (
+                  <ul class="flex flex-wrap gap-x-4 gap-y-1 text-sm text-dark-muted">
+                    {trainer.party.map((member) => {
+                      const slug = pokemonByName.get(member.name)?.slug;
+                      return (
+                        <li>
+                          {slug ? <a href={`/pokedex/${slug}/`} class="text-dark-accent hover:underline">{member.name}</a> : member.name}
+                          <span> Lv {member.level}</span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                ) : (
+                  <p class="text-xs text-dark-muted">Party details are not listed for this trainer entry.</p>
+                )}
+              </article>
+            ))}
+          </div>
+        </>
+      ) : (
+        <p class="text-sm text-dark-muted leading-relaxed">
+          No trainer battle is listed under this exact route section in the official documentation. This only describes
+          the extracted trainer table; it does not rule out a story battle or a trainer assigned to another map section.
+          Check the related and document-order links below before treating the wider location as trainer-free.
+        </p>
+      )}
+    </section>
+
+    <section class="mb-8" aria-labelledby="pickup-items">
+      <h2 id="pickup-items" class="text-xl font-bold mb-3">Pickup items</h2>
+      {pickupItems.length > 0 ? (
+        <>
+          <p class="text-sm text-dark-muted leading-relaxed mb-3">
+            This route section explicitly lists {pickupItems.length} pickup item{pickupItems.length === 1 ? "" : "s"}.
+            The list transcribes the section's item note; it is not a combined inventory of shops, gifts or rewards
+            elsewhere in the wider location.
+          </p>
+          <ul class="grid sm:grid-cols-2 gap-2 text-sm">
+            {pickupItems.map((item) => (
+              <li class="bg-dark-card border border-dark-border rounded-lg px-3 py-2">{item}</li>
+            ))}
+          </ul>
+        </>
+      ) : (
+        <p class="text-sm text-dark-muted leading-relaxed">
+          The official route section does not list route-specific pickup items for {displayName}. That absence applies
+          only to this encounter section; it does not prove that the wider location has no gifts, shop stock, hidden
+          items or battle rewards. Those other sources need their own documentation and are not inferred here.
+        </p>
+      )}
+    </section>
+
+    <h2 class="text-xl font-bold mb-4">Wild Pokémon encounters</h2>
     <!-- Encounter Tables -->
     {sortedMethods.length > 0 ? (
       <div class="space-y-6">
@@ -142,5 +278,59 @@ const uniquePokemon = [...new Set(regionEncounters.map((e) => e.pokemon_name))].
     ) : (
       <p class="text-dark-muted italic">No wild encounter data for this region.</p>
     )}
+
+    <section class="mt-10 pt-6 border-t border-dark-border" aria-labelledby="area-links">
+      <h2 id="area-links" class="text-xl font-bold mb-3">Documented area links</h2>
+      <p class="text-sm text-dark-muted leading-relaxed mb-4">
+        Previous and next links follow the official documentation order within the same progression phase. This order
+        helps with a complete route-by-route sweep, but it is <strong class="text-dark-text">not proof that two maps
+        connect directly in the game</strong>. Use the in-game exits to confirm actual travel between areas.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-3">
+        {previousRegion ? (
+          <a href={`/routes/${previousRegion.slug}/`} class="bg-dark-card border border-dark-border rounded-lg p-4 hover:border-dark-accent/50">
+            <span class="block text-xs uppercase tracking-wide text-dark-muted">Previous documented area</span>
+            <strong class="block mt-1 text-sm">{regionDisplayName(previousRegion)}</strong>
+            <span class="block text-xs text-dark-muted mt-1">{previousRegion.encounter_count} encounter rows · {phaseLabels[previousRegion.phase] || previousRegion.phase}</span>
+          </a>
+        ) : (
+          <div class="bg-dark-card border border-dark-border rounded-lg p-4 text-sm text-dark-muted">
+            This is the first documented area in the {phaseLabel} sequence.
+          </div>
+        )}
+        {nextRegion ? (
+          <a href={`/routes/${nextRegion.slug}/`} class="bg-dark-card border border-dark-border rounded-lg p-4 hover:border-dark-accent/50 sm:text-right">
+            <span class="block text-xs uppercase tracking-wide text-dark-muted">Next documented area</span>
+            <strong class="block mt-1 text-sm">{regionDisplayName(nextRegion)}</strong>
+            <span class="block text-xs text-dark-muted mt-1">{nextRegion.encounter_count} encounter rows · {phaseLabels[nextRegion.phase] || nextRegion.phase}</span>
+          </a>
+        ) : (
+          <div class="bg-dark-card border border-dark-border rounded-lg p-4 text-sm text-dark-muted sm:text-right">
+            This is the last documented area in the {phaseLabel} sequence.
+          </div>
+        )}
+      </div>
+
+      {relatedRegions.length > 0 && (
+        <div class="mt-6">
+          <h3 class="font-bold mb-2">Related map sections</h3>
+          <p class="text-sm text-dark-muted leading-relaxed mb-3">
+            These entries share a location name or belong to the same named complex. They remain separate because the
+            official encounter sections are separate; the qualifiers distinguish the pages without inventing undocumented
+            floor names or direct connections.
+          </p>
+          <div class="grid sm:grid-cols-2 gap-2">
+            {relatedRegions.map((related) => (
+              <a href={`/routes/${related.slug}/`} class="bg-dark-card border border-dark-border rounded-lg px-4 py-3 hover:border-dark-accent/50">
+                <strong class="block text-sm">{regionDisplayName(related)}</strong>
+                <span class="block text-xs text-dark-muted mt-1">
+                  {related.encounter_count} encounter rows · {(related.trainers ?? []).length} listed trainers · {(related.items ?? []).length} pickup items
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
+    </section>
   </section>
 </BaseLayout>

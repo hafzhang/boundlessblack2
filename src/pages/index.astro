@@ -54,7 +54,10 @@ const jsonLd = [
     url: "https://www.boundlessblack2.guide/",
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://www.boundlessblack2.guide/pokedex/?q={search_term_string}",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: "https://www.boundlessblack2.guide/pokedex/?q={search_term_string}",
+      },
       "query-input": "required name=search_term_string",
     },
   },

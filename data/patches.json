@@ -1,4 +1,75 @@
 {
-  "_note": "Patch notes are not present in the developer docs HTML. Version update logs need to be maintained manually or sourced from GitHub releases.",
-  "patches": []
+  "_note": "The official repository has no GitHub Releases or tags. Entries below transcribe only facts visible in official version commits and the official download page; unreported gameplay and save changes are marked as not stated.",
+  "source": "https://github.com/magickappy/boundless-black-2/commits/main/",
+  "patches": [
+    {
+      "version": "v1.0.8",
+      "date": "2026-12-01",
+      "summary": "The official download package and documentation advanced from v1.0.6 to v1.0.8.",
+      "changes": [
+        "The official patch and documentation version is now v1.0.8.",
+        "The required clean base ROM CRC32 remains D4427FD1.",
+        "The published patched ROM SHA-256 is dccaf33cf2cc2585b2a0d097adc0a919725f3e3d8682f2622fe48d2c2b7ab711."
+      ],
+      "new_save": "Not officially stated",
+      "new_save_detail": "The version commit does not say whether a new save is required or whether older saves are compatible. Back up your save and test a copy before replacing your current version.",
+      "source_url": "https://github.com/magickappy/boundless-black-2/commit/9b0e1ab6ce87bff82e5a2ad78eaa3676af79acfd",
+      "source_label": "Official v1.0.8 version commit"
+    },
+    {
+      "version": "v1.0.6",
+      "date": "2026-11-29",
+      "summary": "The official download package and documentation advanced from v1.0.4 to v1.0.6.",
+      "changes": [
+        "The official patch and documentation version advanced from v1.0.4 to v1.0.6.",
+        "The official feature list now says ‘1/512 shiny odds’ instead of ‘Modern shiny odds’."
+      ],
+      "note": "The wording change documents the advertised odds. The commit does not establish that the game mechanic itself changed specifically in v1.0.6.",
+      "new_save": "Not officially stated",
+      "new_save_detail": "The version commit does not include a save-compatibility or new-save instruction. Back up your save and test a copy before replacing your current version.",
+      "source_url": "https://github.com/magickappy/boundless-black-2/commit/14cdcaf49b6f9d81730dacd25b12cf8358316bc0",
+      "source_label": "Official v1.0.6 version commit"
+    },
+    {
+      "version": "v1.0.4",
+      "date": "2026-11-29",
+      "summary": "The official patch download advanced from v1.0.1 to v1.0.4.",
+      "changes": [
+        "The official patch and documentation version advanced from v1.0.1 to v1.0.4.",
+        "The downloadable xdelta patch increased from approximately 66 MB to 75 MB.",
+        "The required clean base ROM CRC32 remained D4427FD1."
+      ],
+      "note": "The version commit does not itemize gameplay changes or explain the version numbers not shown in this history.",
+      "new_save": "Not officially stated",
+      "new_save_detail": "The version commit does not include a save-compatibility or new-save instruction. Back up your save and test a copy before replacing your current version.",
+      "source_url": "https://github.com/magickappy/boundless-black-2/commit/59a87cf6e7b29f72e56cb4bd0b1e9a9e25ab7a5e",
+      "source_label": "Official v1.0.4 version commit"
+    },
+    {
+      "version": "v1.0.1",
+      "date": "2026-11-28",
+      "summary": "The official repository contains a v1.0.1 version commit with no file diff.",
+      "changes": [
+        "The official version commit is labelled v1.0.1.",
+        "The commit has no file diff, so it does not document any gameplay, encounter or save-format change."
+      ],
+      "new_save": "Not officially stated",
+      "new_save_detail": "No save-compatibility or new-save instruction is attached to this version commit.",
+      "source_url": "https://github.com/magickappy/boundless-black-2/commit/f3b86d7b5952ea22957867bd3a79a990a66ffab8",
+      "source_label": "Official v1.0.1 version commit"
+    },
+    {
+      "version": "v1.0",
+      "date": "2026-11-28",
+      "summary": "The official repository's initial v1.0 version commit.",
+      "changes": [
+        "The official version commit labels the download and documentation as v1.0.",
+        "No itemized gameplay changelog is attached to the version commit."
+      ],
+      "new_save": "Not applicable to the initial release",
+      "new_save_detail": "There is no earlier official version in this history to update from.",
+      "source_url": "https://github.com/magickappy/boundless-black-2/commit/c0b0ccdc394a6d14ae6e24da4008fadcfe560da4",
+      "source_label": "Official v1.0 version commit"
+    }
+  ]
 }

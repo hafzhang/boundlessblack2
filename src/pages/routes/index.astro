@@ -1,12 +1,12 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { regions, phaseLabels, meta } from "../../lib/data";
+import { regions, phaseLabels, meta, regionDisplayName } from "../../lib/data";
 import { pageTitle } from "../../lib/seo";
 
 const grouped = new Map();
 for (const phase of ["unova-pre-game", "unova-post-game", "johto"]) {
   const list = regions.filter((r) => r.phase === phase);
-  list.sort((a, b) => a.name.localeCompare(b.name));
+  list.sort((a, b) => regionDisplayName(a).localeCompare(regionDisplayName(b)));
   grouped.set(phase, list);
 }
 ---
@@ -33,7 +33,7 @@ for (const phase of ["unova-pre-game", "unova-post-game", "johto"]) {
               href={`/routes/${r.slug}/`}
               class="bg-dark-card rounded-lg border border-dark-border px-4 py-3 hover:border-dark-accent/50 transition-colors block"
             >
-              <div class="font-bold truncate">{r.name}</div>
+              <div class="font-bold truncate">{regionDisplayName(r)}</div>
               <div class="text-xs text-dark-muted mt-1">
                 {r.encounter_count} encounter{r.encounter_count !== 1 ? "s" : ""}
                 {r.level_min !== null && r.level_max !== null && ` · Lv ${r.level_min}–${r.level_max}`}

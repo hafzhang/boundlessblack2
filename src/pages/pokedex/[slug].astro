@@ -4,7 +4,7 @@ import TypeBadge from "../../components/TypeBadge.astro";
 import StatsTable from "../../components/StatsTable.astro";
 import TypeDefenses from "../../components/TypeDefenses.astro";
 import EvolutionChain from "../../components/EvolutionChain.astro";
-import { pokemon, encounters, megaEvolution, learnsets, artworkUrl } from "../../lib/data";
+import { pokemon, encounters, megaEvolution, learnsets, artworkUrl, regionBySlug, regionDisplayName } from "../../lib/data";
 import { pageTitle, TYPE_COLORS } from "../../lib/seo";
 
 export function getStaticPaths() {
@@ -23,7 +23,7 @@ for (const enc of encs) {
   if (!encountersByRegion.has(enc.region_slug)) {
     encountersByRegion.set(enc.region_slug, {
       region_slug: enc.region_slug,
-      region_name: enc.region_name,
+      region_name: regionDisplayName(regionBySlug.get(enc.region_slug) ?? enc),
       phase: enc.phase,
       methods: [],
     });
@@ -127,16 +127,16 @@ const topStat = baseStats
       .sort((a, b) => (b[1] as number) - (a[1] as number))[0]
   : null;
 
-const catchAnswer = locations.length
-  ? `Yes. ${p.name} appears in ${locations.length} documented location${locations.length === 1 ? "" : "s"} — ${locations
+const catchAnswer = encs.length
+  ? `${p.name} appears in ${encs.length} documented location${encs.length === 1 ? "" : "s"} — ${locations
       .slice(0, 3)
       .map((l: any) => l.region_name)
       .join(", ")}${locations.length > 3 ? " and more" : ""}. Encounter methods include ${[
       ...new Set(locations.flatMap((l: any) => l.methods.map((m: any) => m.method))),
     ]
       .slice(0, 4)
-      .join(", ")}.`
-  : `No. ${p.name} is not available in the wild in Boundless Black 2 according to the developer documentation${
+      .join(", ")}. The location count is the number of rows in the encounter table below.`
+  : `${p.name} has no documented wild-catch locations in Boundless Black 2${
       p.seen_in_trainers ? ", although in-game trainers use it" : ""
     }.`;
 
@@ -190,7 +190,7 @@ const jsonLd = [
 
 <BaseLayout
   title={pageTitle(`${p.name} Pokédex — Stats & Locations`)}
-  description={`${p.name} in Boundless Black 2 — ${p.types.join("/")} type, base stats${baseStats ? ` (total ${baseStats.total})` : ""}, abilities, evolution and ${locations.length} location${locations.length === 1 ? "" : "s"} where you can catch it.`}
+  description={`${p.name} in Boundless Black 2 — ${p.types.join("/")} type, base stats${baseStats ? ` (total ${baseStats.total})` : ""}, abilities, evolution and ${encs.length} documented encounter row${encs.length === 1 ? "" : "s"}.`}
   image={ogImage}
   jsonLd={jsonLd}
 >

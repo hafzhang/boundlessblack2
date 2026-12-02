@@ -15,6 +15,8 @@ Output:
 import json
 import re
 import os
+import subprocess
+import sys
 from html import unescape
 from datetime import datetime, timezone
 from collections import defaultdict
@@ -436,18 +438,22 @@ evolutions = {
 print("  (not available in source HTML)")
 
 # ---------------------------------------------------------------------------
-# 7. Patches (not in this HTML - output empty structure with note)
+# 7. Patches (maintained separately from official version commits)
 # ---------------------------------------------------------------------------
 
 print("\n=== Patch notes ===")
 
-patches = {
-    "_note": "Patch notes are not present in the developer docs HTML. "
-             "Version update logs need to be maintained manually or sourced from GitHub releases.",
-    "patches": [],
-}
-
-print("  (not available in source HTML)")
+patches_path = os.path.join(OUTPUT_DIR, "patches.json")
+if os.path.exists(patches_path):
+    with open(patches_path, "r", encoding="utf-8") as file:
+        patches = json.load(file)
+    print(f"  Preserved {len(patches.get('patches', []))} official version entries")
+else:
+    patches = {
+        "_note": "Patch notes are maintained separately from official version commits.",
+        "patches": [],
+    }
+    print("  No existing patches.json; created an empty structure")
 
 # ---------------------------------------------------------------------------
 # 8. Meta
@@ -507,5 +513,9 @@ for fname, data in outputs.items():
         json.dump(data, f, indent=2, ensure_ascii=False)
     size = os.path.getsize(fpath)
     print(f"  {fname}: {size:,} bytes")
+
+print("\n=== Enriching routes with trainers, items and links ===")
+enrich_script = os.path.join(os.path.dirname(__file__), "enrich-routes.py")
+subprocess.run([sys.executable, enrich_script], check=True)
 
 print("\nDone!")
