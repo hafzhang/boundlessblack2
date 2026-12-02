@@ -1,0 +1,33 @@
+---
+import { meta } from "../lib/data";
+---
+
+<footer class="border-t border-dark-border mt-12">
+  <div class="max-w-6xl mx-auto px-4 py-8 text-sm text-dark-muted grid md:grid-cols-3 gap-6">
+    <div>
+      <p class="font-bold text-dark-text mb-2">Boundless Black 2 Guide</p>
+      <p>Complete data guide for the Boundless Black 2 ROM hack.</p>
+      <p class="mt-2 text-xs">Data source: Developer Documentation {meta.data_version}</p>
+    </div>
+    <div>
+      <p class="font-bold text-dark-text mb-2">Explore</p>
+      <ul class="space-y-1">
+        <li><a href="/pokedex/" class="hover:text-dark-text">Pokédex</a></li>
+        <li><a href="/routes/" class="hover:text-dark-text">Routes</a></li>
+        <li><a href="/patch/" class="hover:text-dark-text">Patch Notes</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-bold text-dark-text mb-2">Data</p>
+      <ul class="space-y-1 text-xs">
+        <li>{meta.stats.total_pokemon} Pokémon</li>
+        <li>{meta.stats.regions} Regions</li>
+        <li>{meta.stats.encounters} Wild encounters</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-4 pb-6 text-xs text-dark-muted/70">
+    This is an unofficial fan site. Pokémon and related content are © Nintendo/Game Freak.
+    Data sourced from <a href="https://github.com/magickappy/boundless-black-2" class="underline hover:text-dark-text" target="_blank" rel="noopener">magickappy/boundless-black-2</a>.
+  </div>
+</footer>

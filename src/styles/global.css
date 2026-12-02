@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-dark-bg text-dark-text font-sans;
+}
+
+/* Type colors (Showdown-style) */
+.type-normal { --type-color: #9fa19f; }
+.type-fire { --type-color: #e62829; }
+.type-water { --type-color: #2980ef; }
+.type-electric { --type-color: #f0c040; }
+.type-grass { --type-color: #389f29; }
+.type-ice { --type-color: #75d0c1; }
+.type-fighting { --type-color: #d56723; }
+.type-poison { --type-color: #b041a9; }
+.type-ground { --type-color: #915121; }
+.type-flying { --type-color: #a890f0; }
+.type-psychic { --type-color: #ef4179; }
+.type-bug { --type-color: #91a119; }
+.type-rock { --type-color: #6f5d4d; }
+.type-ghost { --type-color: #704170; }
+.type-dragon { --type-color: #5060e1; }
+.type-dark { --type-color: #3b3531; }
+.type-steel { --type-color: #60a1b8; }
+.type-fairy { --type-color: #ef70ef; }
+
+.type-badge {
+  @apply inline-block px-2 py-0.5 rounded text-xs font-bold text-white;
+  background-color: var(--type-color);
+}
+
+/* Rarity colors for encounter rates */
+.rarity-common { background-color: var(--rarity-common, #1f3d2c); color: #a8e6bf; }
+.rarity-uncommon { background-color: var(--rarity-uncommon, #34391c); color: #dbe5a0; }
+.rarity-rare { background-color: var(--rarity-rare, #45361a); color: #f0d49a; }
+.rarity-very-rare { background-color: var(--rarity-very-rare, #4a2422); color: #f5bdb3; }
+
+/* Hover tooltips (CSS-only, no JS) */
+.tip {
+  position: relative;
+  cursor: help;
+}
+.tip > .tip-body {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 6px);
+  z-index: 40;
+  width: max-content;
+  max-width: 240px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #0f1116;
+  border: 1px solid #3a4150;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  color: #cfd5e0;
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  white-space: normal;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 0.12s ease, transform 0.12s ease;
+  pointer-events: none;
+}
+.tip:hover > .tip-body,
+.tip:focus-within > .tip-body {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+

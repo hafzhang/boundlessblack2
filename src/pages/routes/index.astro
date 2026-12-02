@@ -1,0 +1,47 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { regions, phaseLabels, meta } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+const grouped = new Map();
+for (const phase of ["unova-pre-game", "unova-post-game", "johto"]) {
+  const list = regions.filter((r) => r.phase === phase);
+  list.sort((a, b) => a.name.localeCompare(b.name));
+  grouped.set(phase, list);
+}
+---
+
+<BaseLayout
+  title={pageTitle(`Routes — All ${meta.stats.regions} Areas`)}
+  description={`Complete route guide for Boundless Black 2 — ${meta.stats.regions} regions across Unova Pre-HoF, Post-HoF and Johto.`}
+>
+  <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
+    <h1 class="text-3xl font-extrabold mb-2">Routes & Locations</h1>
+    <p class="text-dark-muted mb-6">
+      Every route, cave and city in Boundless Black 2 — click any location to see the full encounter table.
+    </p>
+
+    {Array.from(grouped.entries()).map(([phase, list]) => (
+      <div class="mb-8">
+        <h2 class="text-xl font-bold mb-3 pb-2 border-b border-dark-border">
+          {phaseLabels[phase]}
+          <span class="text-dark-muted text-sm font-normal ml-2">{list.length} areas</span>
+        </h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-2">
+          {list.map((r) => (
+            <a
+              href={`/routes/${r.slug}/`}
+              class="bg-dark-card rounded-lg border border-dark-border px-4 py-3 hover:border-dark-accent/50 transition-colors block"
+            >
+              <div class="font-bold truncate">{r.name}</div>
+              <div class="text-xs text-dark-muted mt-1">
+                {r.encounter_count} encounter{r.encounter_count !== 1 ? "s" : ""}
+                {r.level_min !== null && r.level_max !== null && ` · Lv ${r.level_min}–${r.level_max}`}
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    ))}
+  </section>
+</BaseLayout>

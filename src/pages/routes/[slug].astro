@@ -1,0 +1,141 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getStaticPaths } from "astro";
+import { regions, encounters, phaseLabels, pokemonByName } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+export function getStaticPaths() {
+  return regions.map((r) => ({
+    params: { slug: r.slug },
+    props: { region: r },
+  }));
+}
+
+const { region } = Astro.props;
+
+// Get all encounters for this region
+const regionEncounters = encounters.filter((e) => e.region_slug === region.slug);
+
+// Group by encounter method
+const methodsOrder = ["Grass", "Dark grass", "Surfing", "Fishing", "Rustling grass", "Dust clouds", "Shadows", "Cave", "Hidden Grotto"];
+const encountersByMethod = new Map();
+for (const enc of regionEncounters) {
+  if (!encountersByMethod.has(enc.encounter_method)) {
+    encountersByMethod.set(enc.encounter_method, []);
+  }
+  encountersByMethod.get(enc.encounter_method)!.push(enc);
+}
+// Sort methods: custom order first, then alphabetical
+const sortedMethods = Array.from(encountersByMethod.keys()).sort((a, b) => {
+  const ai = methodsOrder.indexOf(a);
+  const bi = methodsOrder.indexOf(b);
+  if (ai >= 0 && bi >= 0) return ai - bi;
+  if (ai >= 0) return -1;
+  if (bi >= 0) return 1;
+  return a.localeCompare(b);
+});
+
+function getRarity(rate: number | null): string {
+  if (rate === null) return "common";
+  if (rate <= 5) return "very-rare";
+  if (rate <= 15) return "rare";
+  if (rate <= 30) return "uncommon";
+  return "common";
+}
+
+// Unique list of pokemon names here
+const uniquePokemon = [...new Set(regionEncounters.map((e) => e.pokemon_name))].sort();
+---
+
+<BaseLayout
+  title={pageTitle(`${region.name} — Where to catch Pokémon`)}
+  description={`All wild Pokémon encounters at ${region.name} in Boundless Black 2 — ${regionEncounters.length} entries across ${sortedMethods.length} method${sortedMethods.length !== 1 ? "s" : ""}.`}
+>
+  <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
+    <!-- Breadcrumb -->
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <a href="/routes/" class="hover:text-dark-text">Routes</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">{region.name}</span>
+    </nav>
+
+    <!-- Header -->
+    <div class="bg-dark-card rounded-xl border border-dark-border p-6 mb-6">
+      <h1 class="text-3xl font-extrabold mb-2">{region.name}</h1>
+      <div class="flex flex-wrap items-center gap-3 text-sm text-dark-muted">
+        <span class="px-2 py-0.5 rounded bg-dark-border text-dark-text font-bold text-xs uppercase tracking-wide">
+          {phaseLabels[region.phase] || region.phase}
+        </span>
+        <span>📋 {uniquePokemon.length} unique Pokémon</span>
+        {region.level_min !== null && region.level_max !== null && (
+          <span>⭐ Lv {region.level_min}–{region.level_max}</span>
+        )}
+      </div>
+    </div>
+
+    <!-- Encounter Tables -->
+    {sortedMethods.length > 0 ? (
+      <div class="space-y-6">
+        {sortedMethods.map((method) => {
+          const list = encountersByMethod.get(method)!;
+          // Sort by rate descending
+          list.sort((a, b) => (b.rate_percent ?? 0) - (a.rate_percent ?? 0));
+          return (
+            <div>
+              <h2 class="text-lg font-bold mb-3 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-dark-accent"></span>
+                {method}
+              </h2>
+              <div class="overflow-x-auto">
+                <table class="w-full text-sm border-collapse">
+                  <thead>
+                    <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+                      <th class="text-left py-2 pr-4">#</th>
+                      <th class="text-left py-2 pr-4">Pokémon</th>
+                      <th class="text-left py-2 pr-4">Rate</th>
+                      <th class="text-left py-2">Level</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {list.map((enc, idx) => (
+                      <tr class="border-b border-dark-border/50 hover:bg-dark-card/50">
+                        <td class="py-2 pr-4 text-dark-muted">{idx + 1}</td>
+                        <td class="py-2 pr-4 font-bold">
+                          {(() => {
+                            const pk = pokemonByName.get(enc.pokemon_name);
+                            const slug = pk?.slug || "";
+                            return slug ? (
+                              <a href={`/pokedex/${slug}/`} class="text-dark-accent hover:underline">
+                                {enc.pokemon_name}
+                              </a>
+                            ) : enc.pokemon_name;
+                          })()}
+                        </td>
+                        <td class="py-2 pr-4">
+                          {enc.rate_percent !== null ? (
+                            <span class={`inline-block px-2 py-0.5 rounded text-xs font-bold rarity-${getRarity(enc.rate_percent)}`}>
+                              {enc.rate_percent}%
+                            </span>
+                          ) : "—"}
+                        </td>
+                        <td class="py-2 text-dark-muted">
+                          {enc.level_min !== null
+                            ? `Lv ${enc.level_min}${enc.level_max !== null && enc.level_max !== enc.level_min ? `–${enc.level_max}` : ""}`
+                            : "—"}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    ) : (
+      <p class="text-dark-muted italic">No wild encounter data for this region.</p>
+    )}
+  </section>
+</BaseLayout>

@@ -1,0 +1,39 @@
+---
+const nav = [
+  { label: "Home", href: "/" },
+  { label: "Pokédex", href: "/pokedex/" },
+  { label: "Routes", href: "/routes/" },
+  { label: "Mega Evolution", href: "/mega-evolution/" },
+  { label: "Evolutions", href: "/evolutions/" },
+  { label: "Legendaries", href: "/legendaries/" },
+  { label: "Regional Forms", href: "/regional-forms/" },
+  { label: "Patch Notes", href: "/patch/" },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="sticky top-0 z-50 bg-dark-bg/95 border-b border-dark-border backdrop-blur">
+  <nav class="max-w-6xl mx-auto px-4 flex items-center gap-2 py-3 flex-wrap">
+    <a href="/" class="font-extrabold text-lg tracking-tight mr-4">
+      <span class="text-dark-accent">Boundless</span> Black 2
+      <span class="text-dark-muted font-normal text-sm ml-1">Guide</span>
+    </a>
+    {nav.map((item) => {
+      const isActive = item.href === "/"
+        ? currentPath === "/"
+        : currentPath.startsWith(item.href);
+      return (
+        <a
+          href={item.href}
+          class:list={[
+            "px-3 py-1.5 rounded-lg text-sm font-medium transition-colors",
+            isActive ? "bg-dark-accent text-white" : "text-dark-muted hover:text-dark-text hover:bg-dark-card",
+          ]}
+        >
+          {item.label}
+        </a>
+      );
+    })}
+  </nav>
+</header>

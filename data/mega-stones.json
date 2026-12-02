@@ -1,0 +1,940 @@
+{
+  "source": "Boundless Black 2 developer docs — Mega Stones section",
+  "source_url": "https://magickappy.github.io/boundless-black-2/docs/",
+  "generated_at": "2026-12-02T06:22:30.930767+00:00",
+  "total_stones": 124,
+  "group_count": 7,
+  "groups": [
+    {
+      "badge": 3,
+      "badge_label": "3 badges",
+      "note": "after Burgh",
+      "declared_count": 18,
+      "count": 18,
+      "stones": [
+        {
+          "name": "Scizorite",
+          "location": "Burgh, after his Gym battle.",
+          "icon": "img/8b9fa033df40b450.png",
+          "mega_pokemon": "Scizor",
+          "species_id": 212
+        },
+        {
+          "name": "Mawilite",
+          "location": "Valerie, after her battle outside Elesa's Gym.",
+          "icon": "img/d8f7737a7e82bb9f.png",
+          "mega_pokemon": "Mawile",
+          "species_id": 303
+        },
+        {
+          "name": "Gengarite",
+          "location": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+          "icon": "img/7e3998790e97df1f.png",
+          "mega_pokemon": "Gengar",
+          "species_id": 94
+        },
+        {
+          "name": "Lopunnite",
+          "location": "Find the Musical Theater boy's lost Buneary in Lostlorn Forest.",
+          "icon": "img/4c807379940f965d.png",
+          "mega_pokemon": "Lopunny",
+          "species_id": 428
+        },
+        {
+          "name": "Pidgeotite",
+          "location": "Castelia's park.",
+          "icon": "img/b20bf60ba26f89c5.png",
+          "mega_pokemon": "Pidgeot",
+          "species_id": 18
+        },
+        {
+          "name": "Sablenite",
+          "location": "Relic Castle.",
+          "icon": "img/ec1136efe904e877.png",
+          "mega_pokemon": "Sableye",
+          "species_id": 302
+        },
+        {
+          "name": "Houndoominite",
+          "location": "Desert Resort.",
+          "icon": "img/275e0427fef5d1e7.png",
+          "mega_pokemon": "Houndoom",
+          "species_id": 229
+        },
+        {
+          "name": "Manectite",
+          "location": "Wattson, after his battle in the Small Court's stands.",
+          "icon": "img/8a7042b241bd948d.png",
+          "mega_pokemon": "Manectric",
+          "species_id": 310
+        },
+        {
+          "name": "Pinsirite",
+          "location": "Lostlorn Forest.",
+          "icon": "img/09123c36a894e0ad.png",
+          "mega_pokemon": "Pinsir",
+          "species_id": 127
+        },
+        {
+          "name": "Butterfreeite G",
+          "location": "Route 5: a passing Butterfree drops it.",
+          "icon": "img/23bd495f8b074355.png",
+          "mega_pokemon": "Butterfree",
+          "species_id": 12
+        },
+        {
+          "name": "Pikachunite G",
+          "location": "Pokéfan Pippa, in Game Freak's office in Castelia.",
+          "icon": "img/87340b8527b1df05.png",
+          "mega_pokemon": "Pikachu",
+          "species_id": 25
+        },
+        {
+          "name": "Meowthite G",
+          "location": "A Rich Boy in Café Sonata, $25,000.",
+          "icon": "img/276d820957bb8e1a.png",
+          "mega_pokemon": "Meowth",
+          "species_id": 52
+        },
+        {
+          "name": "Clefablite",
+          "location": "Castelia's secret Game Corner prize, 10,000 Coins.",
+          "icon": "img/d75fed41b228c06f.png",
+          "mega_pokemon": "Clefable",
+          "species_id": 36
+        },
+        {
+          "name": "Scolipite",
+          "location": "Route 16.",
+          "icon": "img/8624691f0e6d9312.png",
+          "mega_pokemon": "Scolipede",
+          "species_id": 545
+        },
+        {
+          "name": "Pyroarite",
+          "location": "Route 4.",
+          "icon": "img/d7af886f6d6a40e5.png",
+          "mega_pokemon": "Pyroar",
+          "species_id": 668
+        },
+        {
+          "name": "Garbodorite G",
+          "location": "Hidden in a trash can in Nimbasa's amusement park.",
+          "icon": "img/795440a8a8bb495b.png",
+          "mega_pokemon": "Garbodor",
+          "species_id": 569
+        },
+        {
+          "name": "Lucarionite",
+          "location": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+          "icon": "img/cb9a4f23a4dd686e.png",
+          "mega_pokemon": "Lucario",
+          "species_id": 448
+        },
+        {
+          "name": "Garchompite",
+          "location": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+          "icon": "img/40e15e45d08cf2ce.png",
+          "mega_pokemon": "Garchomp",
+          "species_id": 445
+        }
+      ]
+    },
+    {
+      "badge": 4,
+      "badge_label": "4 badges",
+      "note": "after Elesa",
+      "declared_count": 7,
+      "count": 7,
+      "stones": [
+        {
+          "name": "Eelektrossite",
+          "location": "Elesa, after her Gym battle.",
+          "icon": "img/bcb1436d94ae045d.png",
+          "mega_pokemon": "Eelektross",
+          "species_id": 604
+        },
+        {
+          "name": "Kangaskhanite",
+          "location": "Route 6.",
+          "icon": "img/506d3a8660bd6f7d.png",
+          "mega_pokemon": "Kangaskhan",
+          "species_id": 115
+        },
+        {
+          "name": "Meowsticite",
+          "location": "A Pokémon Breeder in Driftveil's market, while an Espurr or Meowstic follows you.",
+          "icon": "img/6754dbfa7cd76bdb.png",
+          "mega_pokemon": "Meowstic",
+          "species_id": 678
+        },
+        {
+          "name": "Delphoxite",
+          "location": "Driftveil City's market, the Kalos Veteran, $50,000.",
+          "icon": "img/5d499df887b6c050.png",
+          "mega_pokemon": "Delphox",
+          "species_id": 655
+        },
+        {
+          "name": "Skarmorite",
+          "location": "Driftveil Drawbridge.",
+          "icon": "img/20e6a8c4acf6655c.png",
+          "mega_pokemon": "Skarmory",
+          "species_id": 227
+        },
+        {
+          "name": "Greninjite",
+          "location": "Driftveil City's market, the Kalos Veteran, $50,000.",
+          "icon": "img/aafcc5f1613caf96.png",
+          "mega_pokemon": "Greninja",
+          "species_id": 658
+        },
+        {
+          "name": "Chesnaughtite",
+          "location": "Driftveil City's market, the Kalos Veteran, $50,000.",
+          "icon": "img/d79a7b36df67a796.png",
+          "mega_pokemon": "Chesnaught",
+          "species_id": 652
+        }
+      ]
+    },
+    {
+      "badge": 5,
+      "badge_label": "5 badges",
+      "note": "after Clay",
+      "declared_count": 16,
+      "count": 16,
+      "stones": [
+        {
+          "name": "Excadrite",
+          "location": "Clay, after his Gym battle.",
+          "icon": "img/78442d3a47047a88.png",
+          "mega_pokemon": "Excadrill",
+          "species_id": 530
+        },
+        {
+          "name": "Chandelurite",
+          "location": "Celestial Tower roof.",
+          "icon": "img/385e5dde24be38d2.png",
+          "mega_pokemon": "Chandelure",
+          "species_id": 609
+        },
+        {
+          "name": "Venusaurite",
+          "location": "Mistralton City.",
+          "icon": "img/084d4001d24af6ec.png",
+          "mega_pokemon": "Venusaur",
+          "species_id": 3
+        },
+        {
+          "name": "Steelixite",
+          "location": "Mistralton Cave, lower floor.",
+          "icon": "img/5a8f0fe8b3a8df85.png",
+          "mega_pokemon": "Steelix",
+          "species_id": 208
+        },
+        {
+          "name": "Ampharosite",
+          "location": "Chargestone Cave.",
+          "icon": "img/c3b4f0886ba0d5ba.png",
+          "mega_pokemon": "Ampharos",
+          "species_id": 181
+        },
+        {
+          "name": "Galladite",
+          "location": "Celestial Tower 3F.",
+          "icon": "img/3f41efc4873e1a04.png",
+          "mega_pokemon": "Gallade",
+          "species_id": 475
+        },
+        {
+          "name": "Medichamite",
+          "location": "World Tournament grounds.",
+          "icon": "img/a7e50c524cdf697e.png",
+          "mega_pokemon": "Medicham",
+          "species_id": 308
+        },
+        {
+          "name": "Blastoisinite",
+          "location": "Route 20, by Surf.",
+          "icon": "img/f9aaf42d612c8d88.png",
+          "mega_pokemon": "Blastoise",
+          "species_id": 9
+        },
+        {
+          "name": "Slowbronite",
+          "location": "World Tournament grounds.",
+          "icon": "img/d8c75d5c3afa8830.png",
+          "mega_pokemon": "Slowbro",
+          "species_id": 80
+        },
+        {
+          "name": "Victreebelite",
+          "location": "Route 6, by Surf.",
+          "icon": "img/268722c7ee82e725.png",
+          "mega_pokemon": "Victreebel",
+          "species_id": 71
+        },
+        {
+          "name": "Absolite",
+          "location": "Route 7.",
+          "icon": "img/4e7fc97971e33042.png",
+          "mega_pokemon": "Absol",
+          "species_id": 359
+        },
+        {
+          "name": "Aggronite",
+          "location": "Relic Passage.",
+          "icon": "img/5e7cafe364069d1b.png",
+          "mega_pokemon": "Aggron",
+          "species_id": 306
+        },
+        {
+          "name": "Staraptite",
+          "location": "Mistralton City.",
+          "icon": "img/a38a8eb37592419f.png",
+          "mega_pokemon": "Staraptor",
+          "species_id": 398
+        },
+        {
+          "name": "Sandacondite G",
+          "location": "Relic Castle depths (from Relic Passage).",
+          "icon": "img/13d4a4f43341ff8d.png",
+          "mega_pokemon": "Sandaconda",
+          "species_id": 844
+        },
+        {
+          "name": "Sceptilite",
+          "location": "Route 6, by Surf.",
+          "icon": "img/135f3a1f41fb1209.png",
+          "mega_pokemon": "Sceptile",
+          "species_id": 254
+        },
+        {
+          "name": "Glimmoranite",
+          "location": "Chargestone Cave B2F.",
+          "icon": "img/3f4dd269cb37fec7.png",
+          "mega_pokemon": "Glimmora",
+          "species_id": 970
+        }
+      ]
+    },
+    {
+      "badge": 6,
+      "badge_label": "6 badges",
+      "note": "after Skyla",
+      "declared_count": 46,
+      "count": 46,
+      "stones": [
+        {
+          "name": "Altarianite",
+          "location": "Skyla, after her Gym battle.",
+          "icon": "img/0f86c744e82f2a72.png",
+          "mega_pokemon": "Altaria",
+          "species_id": 334
+        },
+        {
+          "name": "Barbaracite",
+          "location": "Gentleman Stonewall on Village Bridge, after you break his 999-win streak.",
+          "icon": "img/a4460afba1067d8d.png",
+          "mega_pokemon": "Barbaracle",
+          "species_id": 689
+        },
+        {
+          "name": "Banettite",
+          "location": "Strange House, Psychic Lynette's room.",
+          "icon": "img/34c3ab77b026d9d6.png",
+          "mega_pokemon": "Banette",
+          "species_id": 354
+        },
+        {
+          "name": "Abomasite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/ece6f08cf4a2d64f.png",
+          "mega_pokemon": "Abomasnow",
+          "species_id": 460
+        },
+        {
+          "name": "Kinglerite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/d0f70e80f4804ca5.png",
+          "mega_pokemon": "Kingler",
+          "species_id": 99
+        },
+        {
+          "name": "Glalitite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/49dc1a0662cf80c9.png",
+          "mega_pokemon": "Glalie",
+          "species_id": 362
+        },
+        {
+          "name": "Cameruptite",
+          "location": "Reversal Mountain.",
+          "icon": "img/8e0b65b63de40beb.png",
+          "mega_pokemon": "Camerupt",
+          "species_id": 323
+        },
+        {
+          "name": "Drednawite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/32a96b6e33a50411.png",
+          "mega_pokemon": "Drednaw",
+          "species_id": 834
+        },
+        {
+          "name": "Charizardite X",
+          "location": "Route 13.",
+          "icon": "img/c58756dadd7031b9.png",
+          "mega_pokemon": "Charizard",
+          "species_id": 6
+        },
+        {
+          "name": "Charizardite Y",
+          "location": "Route 13.",
+          "icon": "img/e75e028e58e07cd6.png",
+          "mega_pokemon": "Charizard",
+          "species_id": 6
+        },
+        {
+          "name": "Alakazite",
+          "location": "Strange House, the Psychic's side room.",
+          "icon": "img/9e4d2a5bb8de85b2.png",
+          "mega_pokemon": "Alakazam",
+          "species_id": 65
+        },
+        {
+          "name": "Gardevoirite",
+          "location": "Diantha, after her battle in Shopping Mall Nine.",
+          "icon": "img/542b35481abc332f.png",
+          "mega_pokemon": "Gardevoir",
+          "species_id": 282
+        },
+        {
+          "name": "Golurkite",
+          "location": "Lacunosa Town.",
+          "icon": "img/7e2c34eeda28c11d.png",
+          "mega_pokemon": "Golurk",
+          "species_id": 623
+        },
+        {
+          "name": "Hawluchanite",
+          "location": "Route 14.",
+          "icon": "img/2a3750daf5329d8a.png",
+          "mega_pokemon": "Hawlucha",
+          "species_id": 701
+        },
+        {
+          "name": "Froslassite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/a3780cf51f1e90b1.png",
+          "mega_pokemon": "Froslass",
+          "species_id": 478
+        },
+        {
+          "name": "Coalossalite G",
+          "location": "Undella Town.",
+          "icon": "img/d30e7c4436912a09.png",
+          "mega_pokemon": "Coalossal",
+          "species_id": 839
+        },
+        {
+          "name": "Blazikenite",
+          "location": "Route 10.",
+          "icon": "img/00e9f073fa00a2bf.png",
+          "mega_pokemon": "Blaziken",
+          "species_id": 257
+        },
+        {
+          "name": "Swampertite",
+          "location": "Undella Bay, by Surf.",
+          "icon": "img/977cd646530335a2.png",
+          "mega_pokemon": "Swampert",
+          "species_id": 260
+        },
+        {
+          "name": "Dragalgite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/c0c4156f480710be.png",
+          "mega_pokemon": "Dragalge",
+          "species_id": 691
+        },
+        {
+          "name": "Falinksite",
+          "location": "Route 10.",
+          "icon": "img/5a6df641a276563b.png",
+          "mega_pokemon": "Falinks",
+          "species_id": 870
+        },
+        {
+          "name": "Laprasite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/62f0407aa81118a6.png",
+          "mega_pokemon": "Lapras",
+          "species_id": 131
+        },
+        {
+          "name": "Orbeetlite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/9333582e9ea2871d.png",
+          "mega_pokemon": "Orbeetle",
+          "species_id": 826
+        },
+        {
+          "name": "Hatterenite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/565242765014559d.png",
+          "mega_pokemon": "Hatterene",
+          "species_id": 858
+        },
+        {
+          "name": "Gyaradosite",
+          "location": "Misty, after her battle on Undella Town's beach.",
+          "icon": "img/7299fe33434f40a9.png",
+          "mega_pokemon": "Gyarados",
+          "species_id": 130
+        },
+        {
+          "name": "Golisopite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/4660bf2cf0465525.png",
+          "mega_pokemon": "Golisopod",
+          "species_id": 768
+        },
+        {
+          "name": "Scovillainite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/8797dd833437c30e.png",
+          "mega_pokemon": "Scovillain",
+          "species_id": 952
+        },
+        {
+          "name": "Tatsugirinite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/1081241d18058399.png",
+          "mega_pokemon": "Tatsugiri",
+          "species_id": 978
+        },
+        {
+          "name": "Raichunite X",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/fdc443f46b134bd7.png",
+          "mega_pokemon": "Raichu",
+          "species_id": 26
+        },
+        {
+          "name": "Raichunite Y",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/bdef3bb3674db7f4.png",
+          "mega_pokemon": "Raichu",
+          "species_id": 26
+        },
+        {
+          "name": "Audinite",
+          "location": "Shopping Mall Nine, $50,000.",
+          "icon": "img/2849d0204d255dd0.png",
+          "mega_pokemon": "Audino",
+          "species_id": 531
+        },
+        {
+          "name": "Rillaboomite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/50b124ebf4835027.png",
+          "mega_pokemon": "Rillaboom",
+          "species_id": 812
+        },
+        {
+          "name": "Cinderacite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/d1845b9360e62f3c.png",
+          "mega_pokemon": "Cinderace",
+          "species_id": 815
+        },
+        {
+          "name": "Inteleonite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/1384bcbbd8bad61c.png",
+          "mega_pokemon": "Inteleon",
+          "species_id": 818
+        },
+        {
+          "name": "Duraludonite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/3bd23e4efb50751a.png",
+          "mega_pokemon": "Duraludon",
+          "species_id": 884
+        },
+        {
+          "name": "Beedrillite",
+          "location": "Route 12.",
+          "icon": "img/6b1770d970cc7617.png",
+          "mega_pokemon": "Beedrill",
+          "species_id": 15
+        },
+        {
+          "name": "Venusaurite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/b68b26fa7b0adf9b.png",
+          "mega_pokemon": "Venusaur",
+          "species_id": 3
+        },
+        {
+          "name": "Gengarite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/ea629aa1584ad864.png",
+          "mega_pokemon": "Gengar",
+          "species_id": 94
+        },
+        {
+          "name": "Snorlaxite G",
+          "location": "Reversal Mountain: beat the Snorlax that Ethan wakes (Lv 50).",
+          "icon": "img/e9c8e66a7fec1650.png",
+          "mega_pokemon": "Snorlax",
+          "species_id": 143
+        },
+        {
+          "name": "Eeveeite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/c20fddb45e0dcbae.png",
+          "mega_pokemon": "Eevee",
+          "species_id": 133
+        },
+        {
+          "name": "Melmetalite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/bd6617ab003564da.png",
+          "mega_pokemon": "Melmetal",
+          "species_id": 809
+        },
+        {
+          "name": "Centiskorchite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/72bb97fcf85424e3.png",
+          "mega_pokemon": "Centiskorch",
+          "species_id": 851
+        },
+        {
+          "name": "Grimmsnarlite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/17be93705143344b.png",
+          "mega_pokemon": "Grimmsnarl",
+          "species_id": 861
+        },
+        {
+          "name": "Copperajite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/b9d15bd52e5cd27b.png",
+          "mega_pokemon": "Copperajah",
+          "species_id": 879
+        },
+        {
+          "name": "Toxtricite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/f0602cf58960dc31.png",
+          "mega_pokemon": "Toxtricity",
+          "species_id": 849
+        },
+        {
+          "name": "Urshifite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/20c11131b7b4250c.png",
+          "mega_pokemon": "Urshifu",
+          "species_id": 892
+        },
+        {
+          "name": "Alcremite G",
+          "location": "Sonia, in Shopping Mall Nine, $50,000.",
+          "icon": "img/5bb04b0d918522ff.png",
+          "mega_pokemon": "Alcremie",
+          "species_id": 869
+        }
+      ]
+    },
+    {
+      "badge": 7,
+      "badge_label": "7 badges",
+      "note": "after Drayden",
+      "declared_count": 6,
+      "count": 6,
+      "stones": [
+        {
+          "name": "Drampanite",
+          "location": "Drayden, after his Gym battle.",
+          "icon": "img/3d8661375e0da48b.png",
+          "mega_pokemon": "Drampa",
+          "species_id": 780
+        },
+        {
+          "name": "Sharpedonite",
+          "location": "Route 21, by Surf.",
+          "icon": "img/3ffa740a084b5e95.png",
+          "mega_pokemon": "Sharpedo",
+          "species_id": 319
+        },
+        {
+          "name": "Emboarite",
+          "location": "Route 22.",
+          "icon": "img/6aa65961dfc02f0a.png",
+          "mega_pokemon": "Emboar",
+          "species_id": 500
+        },
+        {
+          "name": "Meganiumite",
+          "location": "Route 22.",
+          "icon": "img/fc6adff2577f3fd8.png",
+          "mega_pokemon": "Meganium",
+          "species_id": 154
+        },
+        {
+          "name": "Feraligite",
+          "location": "Humilau City.",
+          "icon": "img/2a33ccbc3ad91ad0.png",
+          "mega_pokemon": "Feraligatr",
+          "species_id": 160
+        },
+        {
+          "name": "Blastoisinite G",
+          "location": "Nessa, after her battle in Humilau City.",
+          "icon": "img/ca10a8624e6e7c09.png",
+          "mega_pokemon": "Blastoise",
+          "species_id": 9
+        }
+      ]
+    },
+    {
+      "badge": 8,
+      "badge_label": "8 badges",
+      "note": "after Marlon",
+      "declared_count": 13,
+      "count": 13,
+      "stones": [
+        {
+          "name": "Starminite",
+          "location": "Marlon, after his Gym battle.",
+          "icon": "img/b0ed5cda31d7fe20.png",
+          "mega_pokemon": "Starmie",
+          "species_id": 121
+        },
+        {
+          "name": "Metagrossite",
+          "location": "Colress, after his battle on the Plasma Frigate.",
+          "icon": "img/734c4f282463b094.png",
+          "mega_pokemon": "Metagross",
+          "species_id": 376
+        },
+        {
+          "name": "Malamarite",
+          "location": "The Shadow Triad, after Ghetsis's battle in Giant Chasm.",
+          "icon": "img/af5a172e5e5083c1.png",
+          "mega_pokemon": "Malamar",
+          "species_id": 687
+        },
+        {
+          "name": "Heracronite",
+          "location": "Veteran Murphy, after his battle in Lostlorn Forest (Surf and Waterfall).",
+          "icon": "img/339172e79016fc50.png",
+          "mega_pokemon": "Heracross",
+          "species_id": 214
+        },
+        {
+          "name": "Chimechite",
+          "location": "Victory Road.",
+          "icon": "img/13dac5969ff79365.png",
+          "mega_pokemon": "Chimecho",
+          "species_id": 358
+        },
+        {
+          "name": "Corviknightite G",
+          "location": "Route 23.",
+          "icon": "img/800106d2125cb74b.png",
+          "mega_pokemon": "Corviknight",
+          "species_id": 823
+        },
+        {
+          "name": "Scraftinite",
+          "location": "Hugh, after your battle in Victory Road.",
+          "icon": "img/1c16ce7faaf27570.png",
+          "mega_pokemon": "Scrafty",
+          "species_id": 560
+        },
+        {
+          "name": "Machampite G",
+          "location": "Victory Road's ruins.",
+          "icon": "img/27c26fcb1385d947.png",
+          "mega_pokemon": "Machamp",
+          "species_id": 68
+        },
+        {
+          "name": "Charizardite G",
+          "location": "Leon, after his battle in Opelucid City, once it thaws.",
+          "icon": "img/6a0b0d4b031c1722.png",
+          "mega_pokemon": "Charizard",
+          "species_id": 6
+        },
+        {
+          "name": "Salamencite",
+          "location": "Victory Road.",
+          "icon": "img/4a200a40598f8144.png",
+          "mega_pokemon": "Salamence",
+          "species_id": 373
+        },
+        {
+          "name": "Dragoninite",
+          "location": "Route 11, by Waterfall.",
+          "icon": "img/c252594af36725cf.png",
+          "mega_pokemon": "Dragonite",
+          "species_id": 149
+        },
+        {
+          "name": "Lucarionite Z",
+          "location": "Victory Road.",
+          "icon": "img/6dc02cf830159314.png",
+          "mega_pokemon": "Lucario",
+          "species_id": 448
+        },
+        {
+          "name": "Absolite Z",
+          "location": "Victory Road.",
+          "icon": "img/def2c2ac9ca04770.png",
+          "mega_pokemon": "Absol",
+          "species_id": 359
+        }
+      ]
+    },
+    {
+      "badge": null,
+      "badge_label": "After the Champion",
+      "note": "",
+      "declared_count": 18,
+      "count": 18,
+      "stones": [
+        {
+          "name": "Aerodactylite",
+          "location": "Nacrene City's museum.",
+          "icon": "img/33d076c504040e3f.png",
+          "mega_pokemon": "Aerodactyl",
+          "species_id": 142
+        },
+        {
+          "name": "Crabominite",
+          "location": "Brycen, after his battle in the old Icirrus Gym.",
+          "icon": "img/31ab635db24369bb.png",
+          "mega_pokemon": "Crabominable",
+          "species_id": 740
+        },
+        {
+          "name": "Tyranitarite",
+          "location": "Mt. Silver 1F, behind a shiny Tyranitar.",
+          "icon": "img/7ee453f41519e643.png",
+          "mega_pokemon": "Tyranitar",
+          "species_id": 248
+        },
+        {
+          "name": "Baxcalibrite",
+          "location": "Mt. Silver.",
+          "icon": "img/7e947eb64303e534.png",
+          "mega_pokemon": "Baxcalibur",
+          "species_id": 998
+        },
+        {
+          "name": "Garchompite Z",
+          "location": "Cynthia, after your first battle at her villa in Undella Town.",
+          "icon": "img/e13f52e5b136144e.png",
+          "mega_pokemon": "Garchomp",
+          "species_id": 445
+        },
+        {
+          "name": "Floettite",
+          "location": "AZ in Ecruteak City, after his battle (with Ho-Oh following you).",
+          "icon": "img/babb86c88d970c7a.png",
+          "mega_pokemon": "Floette",
+          "species_id": 670
+        },
+        {
+          "name": "Mewtwonite X",
+          "location": "Wellspring Cave, lower floor.",
+          "icon": "img/218573c38dfe4f0b.png",
+          "mega_pokemon": "Mewtwo",
+          "species_id": 150
+        },
+        {
+          "name": "Mewtwonite Y",
+          "location": "Wellspring Cave, lower floor.",
+          "icon": "img/79a2b7e0d74d4616.png",
+          "mega_pokemon": "Mewtwo",
+          "species_id": 150
+        },
+        {
+          "name": "Latiasite",
+          "location": "Steven, in Nacrene's museum, while Latias follows you.",
+          "icon": "img/8c1c00ea6715bd11.png",
+          "mega_pokemon": "Latias",
+          "species_id": 380
+        },
+        {
+          "name": "Latiosite",
+          "location": "Steven, in Nacrene's museum, while Latios follows you.",
+          "icon": "img/0bca4f004d3797e5.png",
+          "mega_pokemon": "Latios",
+          "species_id": 381
+        },
+        {
+          "name": "Heatranite",
+          "location": "Reversal Mountain, beside Heatran.",
+          "icon": "img/54d46f2ff3fb360b.png",
+          "mega_pokemon": "Heatran",
+          "species_id": 485
+        },
+        {
+          "name": "Zygardite",
+          "location": "Dragon's Den, beside Zygarde.",
+          "icon": "img/c17f088124b6b52c.png",
+          "mega_pokemon": "Zygarde",
+          "species_id": 718
+        },
+        {
+          "name": "Diancite",
+          "location": "Victory Road, beside Diancie.",
+          "icon": "img/3e5926c6a3e6baac.png",
+          "mega_pokemon": "Diancie",
+          "species_id": 719
+        },
+        {
+          "name": "Zeraorite",
+          "location": "Pinwheel Forest, beside Zeraora.",
+          "icon": "img/458db1aa50533d32.png",
+          "mega_pokemon": "Zeraora",
+          "species_id": 807
+        },
+        {
+          "name": "Darkranite",
+          "location": "Strange House, the Lunar Wing's room.",
+          "icon": "img/02e87fe03eb22baf.png",
+          "mega_pokemon": "Darkrai",
+          "species_id": 491
+        },
+        {
+          "name": "Magearnite",
+          "location": "Plasma Frigate, beside Magearna.",
+          "icon": "img/c406293fff0f5213.png",
+          "mega_pokemon": "Magearna",
+          "species_id": 801
+        },
+        {
+          "name": "Terapagosite",
+          "location": "Mt. Silver 1F's side chamber, where Terapagos slept, once it's caught.",
+          "icon": "img/cd6025a968e6db16.png",
+          "mega_pokemon": "Terapagos",
+          "species_id": 1024
+        },
+        {
+          "name": "Ultranecrozium Z",
+          "location": "Lillie, in Juniper's lab, with Dusk Mane or Dawn Wings Necrozma following you.",
+          "icon": "img/8b2b8ef48720b104.png",
+          "mega_pokemon": "Necrozma",
+          "species_id": 800
+        }
+      ]
+    }
+  ]
+}

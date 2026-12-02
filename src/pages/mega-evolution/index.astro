@@ -1,0 +1,156 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TypeBadge from "../../components/TypeBadge.astro";
+import { megaEvolution, pokemonByName } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+const entries = (megaEvolution as any).entries as any[];
+const total = (megaEvolution as any).total;
+const withForm = (megaEvolution as any).with_form_data;
+
+// group by badge progression, preserving sorted order
+const groups: { label: string; note: string; items: any[] }[] = [];
+const index = new Map<string, number>();
+for (const e of entries) {
+  const key = e.badge_label || "Other";
+  if (!index.has(key)) {
+    index.set(key, groups.length);
+    groups.push({ label: key, note: e.obtain_note || "", items: [] });
+  }
+  groups[index.get(key)!].items.push(e);
+}
+
+function iconSrc(icon: string | null): string | null {
+  if (!icon) return null;
+  return `/img/mega/${icon.split("/").pop()}`;
+}
+
+function dexSlug(e: any): string | null {
+  return e.base_pokemon_slug || pokemonByName.get(e.species)?.slug || null;
+}
+---
+
+<BaseLayout
+  title={pageTitle(`Mega Evolution — ${total} Mega Stones & Locations`)}
+  description={`Every Mega Stone in Boundless Black 2 — ${total} stones with locations, Mega forms, types and stat boosts, ordered by badge progression.`}
+>
+  <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
+    <h1 class="text-3xl font-extrabold mb-2">Mega Evolution</h1>
+    <p class="text-dark-muted mb-4">
+      {total} Mega Stones in Boundless Black 2, ordered by when you can obtain them.
+      {withForm} have full Mega form data (types, stats, abilities).
+    </p>
+
+    <div class="flex flex-wrap gap-2 mb-8 text-xs">
+      {groups.map((g) => (
+        <a href={`#badge-${g.label.replace(/\s+/g, "-").toLowerCase()}`} class="px-2.5 py-1 rounded-md bg-dark-card border border-dark-border hover:border-dark-accent/60">
+          {g.label} <span class="text-dark-muted">({g.items.length})</span>
+        </a>
+      ))}
+    </div>
+
+    {groups.map((g) => (
+      <div class="mb-10 scroll-mt-20" id={`badge-${g.label.replace(/\s+/g, "-").toLowerCase()}`}>
+        <div class="flex items-baseline gap-3 mb-3 pb-2 border-b border-dark-border">
+          <h2 class="text-xl font-bold">{g.label}</h2>
+          {g.note && <span class="text-sm text-dark-muted">{g.note}</span>}
+          <span class="text-sm text-dark-muted ml-auto">{g.items.length} stones</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {g.items.map((e) => {
+            const src = iconSrc(e.icon);
+            const slug = dexSlug(e);
+            const mega = e.mega_form;
+            return (
+              <div class="bg-dark-card rounded-xl border border-dark-border p-3 flex gap-3">
+                {src && (
+                  <img
+                    src={src}
+                    alt={e.stone}
+                    width="40"
+                    height="40"
+                    loading="lazy"
+                    class="w-10 h-10 shrink-0 rounded bg-dark-bg"
+                    style="image-rendering: pixelated;"
+                  />
+                )}
+                <div class="min-w-0 flex-1">
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-sm truncate">{e.stone}</span>
+                    {e.is_custom && (
+                      <span class="tip text-[10px] px-1.5 py-0.5 rounded bg-dark-bg border border-dark-border text-dark-muted shrink-0">
+                        custom
+                        <span class="tip-body">
+                          Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer documentation.
+                        </span>
+                      </span>
+                    )}
+                  </div>
+
+                  {mega ? (
+                    <div class="tip text-xs font-semibold text-dark-accent">
+                      <span class="block truncate">{mega.display_name}</span>
+                      <span class="tip-body">
+                        <span class="block font-semibold text-dark-text mb-0.5">
+                          {mega.types.join(" / ")}
+                        </span>
+                        {mega.abilities?.length > 0 && (
+                          <span class="block">Ability: {mega.abilities.map((a: any) => a.name).join(", ")}</span>
+                        )}
+                        {mega.base_stats?.total != null && (
+                          <span class="block">
+                            BST: {e.base_form?.base_stats?.total ?? "—"} → {mega.base_stats.total}
+                            {e.stat_delta?.total != null ? ` (+${e.stat_delta.total})` : ""}
+                          </span>
+                        )}
+                        <span class="block">Height {mega.height_m} m · Weight {mega.weight_kg} kg</span>
+                      </span>
+                    </div>
+                  ) : (
+                    <div class="text-xs text-dark-muted truncate">Mega {e.species}</div>
+                  )}
+
+                  <div class="tip text-xs text-dark-muted mt-1">
+                    <span class="block line-clamp-2">{e.location}</span>
+                    <span class="tip-body">
+                      <span class="block font-semibold text-dark-text mb-0.5">{e.stone}</span>
+                      {e.location}
+                      {e.badge_label ? ` · ${e.badge_label}` : ""}
+                    </span>
+                  </div>
+
+                  <div class="flex items-center gap-1 mt-1.5 flex-wrap">
+                    {mega?.types?.map((t: string) => <TypeBadge type={t} />)}
+                    {e.stat_delta?.total != null && (
+                      <span class="tip text-[10px] text-dark-muted self-center">
+                        BST +{e.stat_delta.total}
+                        <span class="tip-body">
+                          Total base stats: {e.base_form?.base_stats?.total ?? "—"} → {mega.base_stats?.total ?? "—"} (+{e.stat_delta.total})
+                        </span>
+                      </span>
+                    )}
+                    {!mega && (
+                      <span class="tip text-[10px] text-dark-muted">
+                        stats not published
+                        <span class="tip-body">
+                          This is a custom Boundless Black 2 Mega. The docs list its stone location but not the form's stats.
+                        </span>
+                      </span>
+                    )}
+                  </div>
+
+                  {slug && (
+                    <a href={`/pokedex/${slug}/`} class="text-[11px] text-dark-accent hover:underline mt-1 inline-block">
+                      {e.species} Pokédex →
+                    </a>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    ))}
+  </section>
+</BaseLayout>

@@ -1,0 +1,94 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { evolutions, pokemonByName } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+const chains = (evolutions as any).chains as Record<string, any>;
+type Step = { species_id: number; name: string; method: string | null };
+
+function buildPaths(startId: number): Step[][] {
+  const paths: Step[][] = [];
+  const node = chains[String(startId)];
+  if (!node) return paths;
+  function dfs(id: number, acc: Step[]) {
+    const n = chains[String(id)];
+    if (!n) return;
+    const kids = n.evolves_to || [];
+    if (kids.length === 0) {
+      paths.push(acc);
+      return;
+    }
+    for (const k of kids) {
+      dfs(k.species_id, [...acc, { species_id: k.species_id, name: k.name, method: k.method }]);
+    }
+  }
+  dfs(startId, [{ species_id: startId, name: node.name, method: null }]);
+  return paths;
+}
+
+const nodes = Object.values(chains) as any[];
+const roots = nodes.filter((n) => !n.evolves_from && (n.evolves_to?.length ?? 0) > 0);
+
+const entries = roots
+  .map((r) => ({ root: r, paths: buildPaths(r.species_id) }))
+  // keep only chains relevant to Boundless Black 2 (at least one member documented)
+  .filter((e) => e.paths.some((path) => path.some((s) => pokemonByName.has(s.name))))
+  .sort((a, b) => a.root.name.localeCompare(b.root.name));
+
+function slugFor(name: string): string | null {
+  return pokemonByName.get(name)?.slug ?? null;
+}
+---
+
+<BaseLayout
+  title={pageTitle(`Evolution Chains — ${entries.length} Lines`)}
+  description={`All ${entries.length} evolution chains for Pokémon in Boundless Black 2, including branching evolutions and their conditions.`}
+>
+  <section class="max-w-5xl mx-auto px-4 pt-8 pb-12">
+    <h1 class="text-3xl font-extrabold mb-2">Evolution Chains</h1>
+    <p class="text-dark-muted mb-6">
+      {entries.length} evolution lines with level requirements, items and special conditions.
+    </p>
+
+    <div class="space-y-3">
+      {entries.map((e) => (
+        <div class="bg-dark-card rounded-xl border border-dark-border p-4">
+          <div class="space-y-2">
+            {e.paths.map((path) => (
+              <div class="flex flex-wrap items-center gap-1.5">
+                {path.map((step, i) => {
+                  const slug = slugFor(step.name);
+                  return (
+                    <>
+                      {step.method && (
+                        <div class="flex flex-col items-center text-[10px] text-dark-muted px-1 leading-tight">
+                          <span>→</span>
+                          <span class="whitespace-nowrap">{step.method}</span>
+                        </div>
+                      )}
+                      {slug ? (
+                        <a
+                          href={`/pokedex/${slug}/`}
+                          class="px-2.5 py-1.5 rounded-md border border-dark-border bg-dark-bg text-sm font-bold hover:border-dark-accent/60"
+                        >
+                          {step.name}
+                        </a>
+                      ) : (
+                        <span
+                          class="px-2.5 py-1.5 rounded-md border border-dark-border/50 text-sm font-bold text-dark-muted"
+                          title="Not documented in Boundless Black 2"
+                        >
+                          {step.name}
+                        </span>
+                      )}
+                    </>
+                  );
+                })}
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

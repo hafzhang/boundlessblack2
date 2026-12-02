@@ -1,0 +1,12 @@
+# Astro build output
+dist/
+.astro/
+
+# Dependencies
+node_modules/
+
+# Data (generated, committed but ignore build artifacts)
+# Keep data/*.json in repo
+
+# Raw downloaded sources (regenerable via scripts/)
+downloads/

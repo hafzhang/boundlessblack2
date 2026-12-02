@@ -1,0 +1,40 @@
+{
+  "source": "magickappy.github.io/boundless-black-2/docs/",
+  "source_html": "github.com/magickappy/boundless-black-2/blob/main/docs/index.html",
+  "data_version": "v1.0.8",
+  "generated_at": "2026-12-02T05:12:32.180193+00:00",
+  "stats": {
+    "total_pokemon": 887,
+    "pokemon_with_types": 887,
+    "pokemon_with_abilities": 887,
+    "regional_forms": 54,
+    "regions": 144,
+    "encounters": 2715,
+    "encounters_by_phase": {},
+    "regions_by_phase": {},
+    "pokemon_with_base_stats": 887,
+    "pokemon_with_evolution": 887,
+    "pokemon_with_dex_entries": 887,
+    "pokemon_matched_pokeapi": 887,
+    "pokemon_unmatched_pokeapi": 0
+  },
+  "phase_counts": {},
+  "phase_breakdown": {
+    "unova-pre-game": {
+      "name": "Unova (Pre-Hall of Fame)",
+      "regions": 62,
+      "encounters": 1182
+    },
+    "unova-post-game": {
+      "name": "Unova (Post-Hall of Fame)",
+      "regions": 28,
+      "encounters": 598
+    },
+    "johto": {
+      "name": "Johto",
+      "regions": 54,
+      "encounters": 935
+    }
+  },
+  "enriched_from": "PokeAPI CSV dumps (data/v2/csv)"
+}

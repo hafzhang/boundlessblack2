@@ -1,0 +1,99 @@
+---
+import { evolutions, pokemonByName } from "../lib/data";
+
+export interface Props {
+  speciesId: number;
+}
+
+const { speciesId } = Astro.props;
+const chains = (evolutions as any).chains as Record<string, any>;
+
+// Walk up to the root species
+let rootId = speciesId;
+const guard = new Set<number>();
+while (chains[String(rootId)]?.evolves_from && !guard.has(rootId)) {
+  guard.add(rootId);
+  rootId = chains[String(rootId)].evolves_from;
+}
+
+type Step = { species_id: number; name: string; method: string | null };
+
+function buildPaths(startId: number): Step[][] {
+  const paths: Step[][] = [];
+  const node = chains[String(startId)];
+  if (!node) return paths;
+  function dfs(id: number, acc: Step[]) {
+    const n = chains[String(id)];
+    if (!n) return;
+    const kids = n.evolves_to || [];
+    if (kids.length === 0) {
+      paths.push(acc);
+      return;
+    }
+    for (const k of kids) {
+      dfs(k.species_id, [...acc, { species_id: k.species_id, name: k.name, method: k.method }]);
+    }
+  }
+  dfs(startId, [{ species_id: startId, name: node.name, method: null }]);
+  return paths;
+}
+
+const paths = buildPaths(rootId);
+// If this species is off the main chain path, ensure its own path is shown
+const hasOnlyItself = paths.length === 0 || paths.every((p) => p.length <= 1);
+
+function slugFor(name: string): string | null {
+  return pokemonByName.get(name)?.slug ?? null;
+}
+---
+
+{!hasOnlyItself && paths.length > 0 ? (
+  <div class="space-y-3">
+    {paths.map((path) => (
+      <div class="flex flex-wrap items-center gap-2">
+        {path.map((step, i) => {
+          const slug = slugFor(step.name);
+          const isCurrent = step.species_id === speciesId;
+          return (
+            <>
+              {step.method && (
+                <div class="flex flex-col items-center text-[10px] text-dark-muted px-1">
+                  <span>→</span>
+                  <span class="whitespace-nowrap">{step.method}</span>
+                </div>
+              )}
+              {slug ? (
+                <a
+                  href={`/pokedex/${slug}/`}
+                  class:list={[
+                    "px-3 py-2 rounded-lg border text-sm font-bold transition-colors",
+                    isCurrent
+                      ? "bg-dark-accent text-white border-dark-accent"
+                      : "bg-dark-card border-dark-border hover:border-dark-accent/60",
+                  ]}
+                >
+                  {step.name}
+                </a>
+              ) : (
+                <span
+                  class:list={[
+                    "px-3 py-2 rounded-lg border text-sm font-bold",
+                    isCurrent
+                      ? "bg-dark-accent text-white border-dark-accent"
+                      : "bg-dark-card border-dark-border text-dark-muted",
+                  ]}
+                  title="Not documented in Boundless Black 2"
+                >
+                  {step.name}
+                </span>
+              )}
+              {i < path.length - 1 && !path[i + 1].method && <span class="text-dark-muted">→</span>}
+            </>
+          );
+        })}
+      </div>
+    ))}
+  </div>
+) : (
+  <p class="text-dark-muted text-sm italic">This Pokémon does not evolve (or is a final form).</p>
+)}

@@ -1,0 +1,1914 @@
+[
+  {
+    "slug": "bell-tower",
+    "name": "Bell Tower",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 86,
+    "level_max": 88,
+    "encounter_count": 12
+  },
+  {
+    "slug": "blackthorn-city",
+    "name": "Blackthorn City",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 89,
+    "level_max": 91,
+    "encounter_count": 10
+  },
+  {
+    "slug": "burned-tower",
+    "name": "Burned Tower",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 48
+  },
+  {
+    "slug": "cianwood-city",
+    "name": "Cianwood City",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 10
+  },
+  {
+    "slug": "cliff-cave",
+    "name": "Cliff Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 12
+  },
+  {
+    "slug": "cliff-edge-gate",
+    "name": "Cliff Edge Gate",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 10
+  },
+  {
+    "slug": "dark-cave",
+    "name": "Dark Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 91,
+    "encounter_count": 56
+  },
+  {
+    "slug": "dragons-den",
+    "name": "Dragon's Den",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 89,
+    "level_max": 91,
+    "encounter_count": 10
+  },
+  {
+    "slug": "ecruteak-city",
+    "name": "Ecruteak City",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 10
+  },
+  {
+    "slug": "ice-path",
+    "name": "Ice Path",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 89,
+    "level_max": 91,
+    "encounter_count": 36
+  },
+  {
+    "slug": "ilex-forest",
+    "name": "Ilex Forest",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 82,
+    "level_max": 84,
+    "encounter_count": 34
+  },
+  {
+    "slug": "lake-of-rage",
+    "name": "Lake of Rage",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 87,
+    "level_max": 89,
+    "encounter_count": 10
+  },
+  {
+    "slug": "mt-mortar",
+    "name": "Mt. Mortar",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 85,
+    "level_max": 87,
+    "encounter_count": 90
+  },
+  {
+    "slug": "mt-silver",
+    "name": "Mt. Silver",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 91,
+    "level_max": 93,
+    "encounter_count": 22
+  },
+  {
+    "slug": "mt-silver-1f",
+    "name": "Mt. Silver 1F",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 92,
+    "level_max": 94,
+    "encounter_count": 22
+  },
+  {
+    "slug": "mt-silver-3f",
+    "name": "Mt. Silver 3F",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 93,
+    "level_max": 95,
+    "encounter_count": 12
+  },
+  {
+    "slug": "mt-silver-cave",
+    "name": "Mt. Silver Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 95,
+    "level_max": 97,
+    "encounter_count": 12
+  },
+  {
+    "slug": "mt-silver-chamber-a",
+    "name": "Mt. Silver Chamber A",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 92,
+    "level_max": 94,
+    "encounter_count": 12
+  },
+  {
+    "slug": "mt-silver-chamber-b",
+    "name": "Mt. Silver Chamber B",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 92,
+    "level_max": 94,
+    "encounter_count": 12
+  },
+  {
+    "slug": "mt-silver-foothills",
+    "name": "Mt. Silver Foothills",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 92,
+    "level_max": 94,
+    "encounter_count": 12
+  },
+  {
+    "slug": "mt-silver-slopes",
+    "name": "Mt. Silver Slopes",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 94,
+    "level_max": 96,
+    "encounter_count": 12
+  },
+  {
+    "slug": "national-park",
+    "name": "National Park",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 84,
+    "level_max": 86,
+    "encounter_count": 24
+  },
+  {
+    "slug": "olivine-city",
+    "name": "Olivine City",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 77,
+    "level_max": 79,
+    "encounter_count": 10
+  },
+  {
+    "slug": "route-26",
+    "name": "Route 26",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 90,
+    "level_max": 92,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-27",
+    "name": "Route 27",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 90,
+    "level_max": 92,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-28",
+    "name": "Route 28",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 90,
+    "level_max": 92,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-29",
+    "name": "Route 29",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-30",
+    "name": "Route 30",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-31",
+    "name": "Route 31",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-32",
+    "name": "Route 32",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-33",
+    "name": "Route 33",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 81,
+    "level_max": 83,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-34",
+    "name": "Route 34",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 83,
+    "level_max": 85,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-35",
+    "name": "Route 35",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 84,
+    "level_max": 86,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-36",
+    "name": "Route 36",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 84,
+    "level_max": 86,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-37",
+    "name": "Route 37",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-38",
+    "name": "Route 38",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-39",
+    "name": "Route 39",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 76,
+    "level_max": 78,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-40",
+    "name": "Route 40",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 10
+  },
+  {
+    "slug": "route-41",
+    "name": "Route 41",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 10
+  },
+  {
+    "slug": "route-42",
+    "name": "Route 42",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 85,
+    "level_max": 87,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-43",
+    "name": "Route 43",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 86,
+    "level_max": 88,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-44",
+    "name": "Route 44",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 88,
+    "level_max": 90,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-45",
+    "name": "Route 45",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 89,
+    "level_max": 91,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-46",
+    "name": "Route 46",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-47",
+    "name": "Route 47",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-48",
+    "name": "Route 48",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 80,
+    "level_max": 82,
+    "encounter_count": 22
+  },
+  {
+    "slug": "ruins-of-alph",
+    "name": "Ruins of Alph",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 34
+  },
+  {
+    "slug": "slowpoke-well",
+    "name": "Slowpoke Well",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 22
+  },
+  {
+    "slug": "sprout-tower",
+    "name": "Sprout Tower",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 24
+  },
+  {
+    "slug": "tohjo-falls",
+    "name": "Tohjo Falls",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 90,
+    "level_max": 92,
+    "encounter_count": 34
+  },
+  {
+    "slug": "union-cave",
+    "name": "Union Cave",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 82,
+    "encounter_count": 66
+  },
+  {
+    "slug": "victory-road-johto",
+    "name": "Victory Road (Johto)",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 90,
+    "level_max": 92,
+    "encounter_count": 36
+  },
+  {
+    "slug": "violet-city",
+    "name": "Violet City",
+    "phase": "johto",
+    "encounter_methods": [
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 81,
+    "encounter_count": 10
+  },
+  {
+    "slug": "whirl-islands",
+    "name": "Whirl Islands",
+    "phase": "johto",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Fishing"
+    ],
+    "level_min": 79,
+    "level_max": 82,
+    "encounter_count": 44
+  },
+  {
+    "slug": "clay-tunnel",
+    "name": "Clay Tunnel",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 74,
+    "level_max": 82,
+    "encounter_count": 34
+  },
+  {
+    "slug": "dragonspiral-tower",
+    "name": "Dragonspiral Tower",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Dark grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 71,
+    "level_max": 75,
+    "encounter_count": 140
+  },
+  {
+    "slug": "dreamyard-grounds",
+    "name": "Dreamyard: grounds",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 73,
+    "level_max": 78,
+    "encounter_count": 24
+  },
+  {
+    "slug": "dreamyard-ruined-lab",
+    "name": "Dreamyard: ruined lab",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Dark grass"
+    ],
+    "level_min": 75,
+    "level_max": 78,
+    "encounter_count": 12
+  },
+  {
+    "slug": "faraway-island",
+    "name": "Faraway Island",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 92,
+    "level_max": 94,
+    "encounter_count": 22
+  },
+  {
+    "slug": "flower-paradise",
+    "name": "Flower Paradise",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "iceberg-chamber",
+    "name": "Iceberg Chamber",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "icirrus-city",
+    "name": "Icirrus City",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 68,
+    "level_max": 71,
+    "encounter_count": 76
+  },
+  {
+    "slug": "iron-chamber",
+    "name": "Iron Chamber",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "marvelous-bridge",
+    "name": "Marvelous Bridge",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 54,
+    "level_max": 57,
+    "encounter_count": 12
+  },
+  {
+    "slug": "moor-of-icirrus",
+    "name": "Moor of Icirrus",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 71,
+    "level_max": 73,
+    "encounter_count": 76
+  },
+  {
+    "slug": "nature-preserve",
+    "name": "Nature Preserve",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 80,
+    "level_max": 83,
+    "encounter_count": 34
+  },
+  {
+    "slug": "p2-laboratory",
+    "name": "P2 Laboratory",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 78,
+    "level_max": 80,
+    "encounter_count": 22
+  },
+  {
+    "slug": "pinwheel-forest-inner-forest",
+    "name": "Pinwheel Forest: inner forest",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 68,
+    "level_max": 73,
+    "encounter_count": 34
+  },
+  {
+    "slug": "pinwheel-forest-outer-forest-the-fighters-marsh",
+    "name": "Pinwheel Forest: outer forest (the fighters' marsh)",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 68,
+    "level_max": 73,
+    "encounter_count": 24
+  },
+  {
+    "slug": "rock-peak-chamber",
+    "name": "Rock Peak Chamber",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-1",
+    "name": "Route 1",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 75,
+    "level_max": 78,
+    "encounter_count": 44
+  },
+  {
+    "slug": "route-15",
+    "name": "Route 15",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 68,
+    "level_max": 73,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-17",
+    "name": "Route 17",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 77,
+    "level_max": 79,
+    "encounter_count": 10
+  },
+  {
+    "slug": "route-18",
+    "name": "Route 18",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 77,
+    "level_max": 80,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-2",
+    "name": "Route 2",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 76,
+    "encounter_count": 12
+  },
+  {
+    "slug": "route-3",
+    "name": "Route 3",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 71,
+    "level_max": 75,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-8",
+    "name": "Route 8",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 68,
+    "level_max": 71,
+    "encounter_count": 76
+  },
+  {
+    "slug": "striaton-city",
+    "name": "Striaton City",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 74,
+    "level_max": 76,
+    "encounter_count": 10
+  },
+  {
+    "slug": "twist-mountain",
+    "name": "Twist Mountain",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 68,
+    "level_max": 71,
+    "encounter_count": 22
+  },
+  {
+    "slug": "underground-ruins",
+    "name": "Underground Ruins",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "wellspring-cave-1f",
+    "name": "Wellspring Cave: 1F",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 71,
+    "level_max": 74,
+    "encounter_count": 22
+  },
+  {
+    "slug": "wellspring-cave-b1f",
+    "name": "Wellspring Cave: B1F",
+    "phase": "unova-post-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 72,
+    "level_max": 75,
+    "encounter_count": 22
+  },
+  {
+    "slug": "abundant-shrine",
+    "name": "Abundant Shrine",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 63,
+    "level_max": 73,
+    "encounter_count": 34
+  },
+  {
+    "slug": "aspertia-city",
+    "name": "Aspertia City",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 36,
+    "level_max": 55,
+    "encounter_count": 10
+  },
+  {
+    "slug": "castelia-park",
+    "name": "Castelia Park",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 17,
+    "level_max": 22,
+    "encounter_count": 24
+  },
+  {
+    "slug": "castelia-sewers",
+    "name": "Castelia Sewers",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 5,
+    "level_max": 55,
+    "encounter_count": 22
+  },
+  {
+    "slug": "celestial-tower-2f",
+    "name": "Celestial Tower: 2F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 37,
+    "level_max": 39,
+    "encounter_count": 12
+  },
+  {
+    "slug": "celestial-tower-3f",
+    "name": "Celestial Tower: 3F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 37,
+    "level_max": 40,
+    "encounter_count": 12
+  },
+  {
+    "slug": "celestial-tower-4f",
+    "name": "Celestial Tower: 4F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 38,
+    "level_max": 40,
+    "encounter_count": 12
+  },
+  {
+    "slug": "celestial-tower-5f",
+    "name": "Celestial Tower: 5F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 38,
+    "level_max": 41,
+    "encounter_count": 12
+  },
+  {
+    "slug": "chargestone-cave-1f",
+    "name": "Chargestone Cave: 1F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 31,
+    "level_max": 34,
+    "encounter_count": 12
+  },
+  {
+    "slug": "chargestone-cave-b1f",
+    "name": "Chargestone Cave: B1F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 34,
+    "level_max": 37,
+    "encounter_count": 12
+  },
+  {
+    "slug": "desert-resort-inner",
+    "name": "Desert Resort: inner",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 24,
+    "level_max": 27,
+    "encounter_count": 12
+  },
+  {
+    "slug": "desert-resort-outer",
+    "name": "Desert Resort: outer",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 23,
+    "level_max": 26,
+    "encounter_count": 12
+  },
+  {
+    "slug": "driftveil-drawbridge",
+    "name": "Driftveil Drawbridge",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 29,
+    "level_max": 32,
+    "encounter_count": 12
+  },
+  {
+    "slug": "floccesy-ranch",
+    "name": "Floccesy Ranch",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 4,
+    "level_max": 55,
+    "encounter_count": 22
+  },
+  {
+    "slug": "giant-chasm-cave",
+    "name": "Giant Chasm: cave",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 55,
+    "level_max": 65,
+    "encounter_count": 22
+  },
+  {
+    "slug": "giant-chasm-crater-forest",
+    "name": "Giant Chasm: crater forest",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 56,
+    "level_max": 61,
+    "encounter_count": 24
+  },
+  {
+    "slug": "giant-chasm-entrance",
+    "name": "Giant Chasm: entrance",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 54,
+    "level_max": 59,
+    "encounter_count": 24
+  },
+  {
+    "slug": "guidance-chamber",
+    "name": "Guidance Chamber",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 37,
+    "level_max": 40,
+    "encounter_count": 12
+  },
+  {
+    "slug": "humilau-city",
+    "name": "Humilau City",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 49,
+    "level_max": 60,
+    "encounter_count": 10
+  },
+  {
+    "slug": "lostlorn-forest",
+    "name": "Lostlorn Forest",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 26,
+    "level_max": 55,
+    "encounter_count": 34
+  },
+  {
+    "slug": "mistralton-cave-1f",
+    "name": "Mistralton Cave: 1F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 35,
+    "level_max": 38,
+    "encounter_count": 12
+  },
+  {
+    "slug": "mistralton-cave-2f",
+    "name": "Mistralton Cave: 2F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 36,
+    "level_max": 39,
+    "encounter_count": 12
+  },
+  {
+    "slug": "pledge-grove",
+    "name": "Pledge Grove",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 4,
+    "level_max": 6,
+    "encounter_count": 12
+  },
+  {
+    "slug": "relic-castle-deepest-rooms",
+    "name": "Relic Castle: deepest rooms",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 35,
+    "level_max": 38,
+    "encounter_count": 12
+  },
+  {
+    "slug": "relic-castle-depths-from-relic-passage",
+    "name": "Relic Castle: depths (from Relic Passage)",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 34,
+    "level_max": 37,
+    "encounter_count": 12
+  },
+  {
+    "slug": "relic-castle-entrance-from-the-desert-resort",
+    "name": "Relic Castle: entrance (from the Desert Resort)",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 24,
+    "level_max": 27,
+    "encounter_count": 12
+  },
+  {
+    "slug": "relic-passage",
+    "name": "Relic Passage",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 18,
+    "level_max": 55,
+    "encounter_count": 34
+  },
+  {
+    "slug": "reversal-mountain-inside",
+    "name": "Reversal Mountain: inside",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 41,
+    "level_max": 44,
+    "encounter_count": 12
+  },
+  {
+    "slug": "reversal-mountain-outside",
+    "name": "Reversal Mountain: outside",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 40,
+    "level_max": 45,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-10",
+    "name": "Route 10",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 47,
+    "level_max": 52,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-11",
+    "name": "Route 11",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 46,
+    "level_max": 63,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-12",
+    "name": "Route 12",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 44,
+    "level_max": 49,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-13",
+    "name": "Route 13",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 43,
+    "level_max": 61,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-14",
+    "name": "Route 14",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 42,
+    "level_max": 60,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-16",
+    "name": "Route 16",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 26,
+    "level_max": 31,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-19",
+    "name": "Route 19",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 2,
+    "level_max": 55,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-20",
+    "name": "Route 20",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 3,
+    "level_max": 55,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-21",
+    "name": "Route 21",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 50,
+    "level_max": 60,
+    "encounter_count": 10
+  },
+  {
+    "slug": "route-22",
+    "name": "Route 22",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 51,
+    "level_max": 60,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-23",
+    "name": "Route 23",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 58,
+    "level_max": 68,
+    "encounter_count": 34
+  },
+  {
+    "slug": "route-4",
+    "name": "Route 4",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 19,
+    "level_max": 55,
+    "encounter_count": 22
+  },
+  {
+    "slug": "route-5",
+    "name": "Route 5",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 26,
+    "level_max": 31,
+    "encounter_count": 24
+  },
+  {
+    "slug": "route-6",
+    "name": "Route 6",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 30,
+    "level_max": 55,
+    "encounter_count": 44
+  },
+  {
+    "slug": "route-7",
+    "name": "Route 7",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 36,
+    "level_max": 41,
+    "encounter_count": 26
+  },
+  {
+    "slug": "route-9",
+    "name": "Route 9",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 48,
+    "level_max": 53,
+    "encounter_count": 24
+  },
+  {
+    "slug": "seaside-cave-1f",
+    "name": "Seaside Cave: 1F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 43,
+    "level_max": 61,
+    "encounter_count": 22
+  },
+  {
+    "slug": "seaside-cave-b1f",
+    "name": "Seaside Cave: B1F",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 50,
+    "level_max": 53,
+    "encounter_count": 12
+  },
+  {
+    "slug": "strange-house",
+    "name": "Strange House",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass"
+    ],
+    "level_min": 41,
+    "level_max": 44,
+    "encounter_count": 12
+  },
+  {
+    "slug": "undella-bay",
+    "name": "Undella Bay",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 41,
+    "level_max": 60,
+    "encounter_count": 12
+  },
+  {
+    "slug": "undella-town",
+    "name": "Undella Town",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 41,
+    "level_max": 60,
+    "encounter_count": 10
+  },
+  {
+    "slug": "victory-road-golurks-cave-with-water",
+    "name": "Victory Road: Golurk's cave, with water",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 64,
+    "level_max": 72,
+    "encounter_count": 22
+  },
+  {
+    "slug": "victory-road-cave-with-water",
+    "name": "Victory Road: cave, with water",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 64,
+    "level_max": 72,
+    "encounter_count": 22
+  },
+  {
+    "slug": "victory-road-dragons-cave",
+    "name": "Victory Road: dragons' cave",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 74,
+    "level_max": 77,
+    "encounter_count": 12
+  },
+  {
+    "slug": "victory-road-fighters-slope",
+    "name": "Victory Road: fighters' slope",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 64,
+    "level_max": 69,
+    "encounter_count": 24
+  },
+  {
+    "slug": "victory-road-first-cave",
+    "name": "Victory Road: first cave",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 62,
+    "level_max": 65,
+    "encounter_count": 12
+  },
+  {
+    "slug": "victory-road-flower-meadow",
+    "name": "Victory Road: flower meadow",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 64,
+    "level_max": 69,
+    "encounter_count": 24
+  },
+  {
+    "slug": "victory-road-last-cave-hugh",
+    "name": "Victory Road: last cave (Hugh)",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 66,
+    "level_max": 69,
+    "encounter_count": 12
+  },
+  {
+    "slug": "victory-road-outside-with-water",
+    "name": "Victory Road: outside, with water",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 64,
+    "level_max": 72,
+    "encounter_count": 34
+  },
+  {
+    "slug": "village-bridge",
+    "name": "Village Bridge",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 45,
+    "level_max": 62,
+    "encounter_count": 34
+  },
+  {
+    "slug": "virbank-city",
+    "name": "Virbank City",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 36,
+    "level_max": 55,
+    "encounter_count": 10
+  },
+  {
+    "slug": "virbank-complex-inner",
+    "name": "Virbank Complex: inner",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Dark grass",
+      "Rustling grass, dust clouds, shadows"
+    ],
+    "level_min": 10,
+    "level_max": 15,
+    "encounter_count": 24
+  },
+  {
+    "slug": "virbank-complex-outer",
+    "name": "Virbank Complex: outer",
+    "phase": "unova-pre-game",
+    "encounter_methods": [
+      "Grass",
+      "Rustling grass, dust clouds, shadows",
+      "Surfing",
+      "Surfing, rippling water",
+      "Fishing",
+      "Fishing, rippling water"
+    ],
+    "level_min": 5,
+    "level_max": 55,
+    "encounter_count": 22
+  }
+]

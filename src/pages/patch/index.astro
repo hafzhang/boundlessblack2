@@ -1,0 +1,67 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { meta } from "../../lib/data";
+import patchesData from "../../../data/patches.json";
+import { pageTitle } from "../../lib/seo";
+
+const patches = (patchesData as any).patches ?? [];
+const currentVersion = meta.data_version;
+const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
+---
+
+<BaseLayout
+  title={pageTitle(`Patch Notes — ${currentVersion}`)}
+  description={`Boundless Black 2 version updates and patch notes. Currently tracking data version ${currentVersion}.`}
+>
+  <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
+    <h1 class="text-3xl font-extrabold mb-2">Patch Notes</h1>
+    <p class="text-dark-muted mb-6">
+      Version history for Boundless Black 2. This site's data is currently built from documentation
+      <strong class="text-dark-text">{currentVersion}</strong> (snapshot {generated}).
+    </p>
+
+    <!-- Current version card -->
+    <div class="bg-dark-card rounded-xl border border-dark-accent/40 p-5 mb-8">
+      <div class="flex items-center gap-3 mb-2">
+        <span class="px-2 py-0.5 rounded bg-dark-accent text-white text-xs font-bold uppercase tracking-wide">Current</span>
+        <h2 class="text-xl font-extrabold">{currentVersion}</h2>
+      </div>
+      <p class="text-sm text-dark-muted">
+        All Pokédex, route and encounter data on this site reflects version {currentVersion}.
+        When the developer documentation releases a new version, the affected pages are regenerated.
+      </p>
+      <div class="flex flex-wrap gap-3 mt-4 text-sm">
+        <a href="https://github.com/magickappy/boundless-black-2/releases" target="_blank" rel="noopener" class="text-dark-accent hover:underline">
+          View official releases →
+        </a>
+        <a href="https://magickappy.github.io/boundless-black-2/docs/" target="_blank" rel="noopener" class="text-dark-accent hover:underline">
+          Developer documentation →
+        </a>
+      </div>
+    </div>
+
+    <!-- Tracked patches -->
+    {patches.length > 0 ? (
+      <div class="space-y-4">
+        {patches.map((p: any) => (
+          <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <h2 class="text-lg font-bold">{p.version}</h2>
+              {p.date && <span class="text-xs text-dark-muted">{p.date}</span>}
+            </div>
+            {p.summary && <p class="text-sm text-dark-text/90 mb-2">{p.summary}</p>}
+            {p.changes?.length > 0 && (
+              <ul class="list-disc list-inside text-sm text-dark-muted space-y-1">
+                {p.changes.map((c: string) => <li>{c}</li>)}
+              </ul>
+            )}
+          </div>
+        ))}
+      </div>
+    ) : (
+      <p class="text-sm text-dark-muted italic border-t border-dark-border pt-4">
+        Detailed changelog entries are being tracked. Check the official releases linked above for the full history.
+      </p>
+    )}
+  </section>
+</BaseLayout>

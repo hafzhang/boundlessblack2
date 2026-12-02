@@ -1,0 +1,42 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PokemonCard from "../../components/PokemonCard.astro";
+import { pokemon } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+const forms = pokemon
+  .filter((p: any) => p.is_regional_form)
+  .sort((a: any, b: any) => a.name.localeCompare(b.name));
+
+// Group by regional prefix
+const groups: Record<string, any[]> = {};
+for (const p of forms) {
+  const key = ["Alolan", "Galarian", "Hisuian", "Paldean"].find((k) => p.name.startsWith(k + " ")) || "Other Forms";
+  (groups[key] ||= []).push(p);
+}
+const groupOrder = ["Alolan", "Galarian", "Hisuian", "Paldean", "Other Forms"];
+---
+
+<BaseLayout
+  title={pageTitle(`Regional Forms — ${forms.length} Variants`)}
+  description={`All ${forms.length} regional variant Pokémon in Boundless Black 2 — Alolan, Galarian, Hisuian and Paldean forms with types, stats and locations.`}
+>
+  <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
+    <h1 class="text-3xl font-extrabold mb-2">Regional Forms</h1>
+    <p class="text-dark-muted mb-6">
+      {forms.length} regional variant Pokémon — each with its own typing, stats and evolution.
+    </p>
+
+    {groupOrder.filter((g) => groups[g]?.length).map((g) => (
+      <div class="mb-8">
+        <h2 class="text-xl font-bold mb-3 pb-2 border-b border-dark-border">
+          {g === "Other Forms" ? g : `${g} Forms`}
+          <span class="text-dark-muted text-sm font-normal ml-2">{groups[g].length}</span>
+        </h2>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+          {groups[g].map((p: any) => <PokemonCard p={p} />)}
+        </div>
+      </div>
+    ))}
+  </section>
+</BaseLayout>

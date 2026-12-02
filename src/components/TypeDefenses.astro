@@ -1,0 +1,49 @@
+---
+export interface Props {
+  defenses: Record<string, number>;
+}
+
+const { defenses } = Astro.props;
+
+const TYPE_COLORS: Record<string, string> = {
+  Normal: "#9fa19f", Fire: "#e62829", Water: "#2980ef", Electric: "#f0c040",
+  Grass: "#389f29", Ice: "#75d0c1", Fighting: "#d56723", Poison: "#b041a9",
+  Ground: "#915121", Flying: "#a890f0", Psychic: "#ef4179", Bug: "#91a119",
+  Rock: "#6f5d4d", Ghost: "#704170", Dragon: "#5060e1", Dark: "#3b3531",
+  Steel: "#60a1b8", Fairy: "#ef70ef",
+};
+
+const order = Object.keys(TYPE_COLORS);
+
+function label(m: number): string {
+  if (m === 0) return "0";
+  if (m === 0.25) return "¼";
+  if (m === 0.5) return "½";
+  return String(m);
+}
+
+function cellClass(m: number): string {
+  if (m === 0) return "opacity-40";
+  if (m > 1) return "ring-2 ring-inset ring-red-400";
+  if (m < 1) return "ring-2 ring-inset ring-green-400";
+  return "opacity-70";
+}
+
+// Only show non-neutral types prominently, but render all for completeness
+---
+
+<div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
+  {order.map((t) => {
+    const m = defenses[t] ?? 1;
+    return (
+      <div
+        class={`rounded-md px-2 py-1.5 text-center text-white ${cellClass(m)}`}
+        style={`background-color:${TYPE_COLORS[t]}`}
+        title={`${t}: ${m}×`}
+      >
+        <div class="text-[10px] font-bold uppercase tracking-wide opacity-90">{t}</div>
+        <div class="text-sm font-extrabold leading-tight">{label(m)}×</div>
+      </div>
+    );
+  })}
+</div>

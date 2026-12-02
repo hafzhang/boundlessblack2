@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TypeBadge from "../../components/TypeBadge.astro";
+import { pokemon } from "../../lib/data";
+import { pageTitle, pageDescription } from "../../lib/seo";
+
+// Sort alphabetically
+const sorted = [...pokemon].sort((a, b) => a.name.localeCompare(b.name));
+
+// Group by first letter for quick nav
+const letters = [...new Set(sorted.map((p) => p.name[0].toUpperCase()))].sort();
+---
+
+<BaseLayout
+  title={pageTitle(`Pokédex — All ${pokemon.length} Pokémon`)}
+  description={pageDescription(
+    `Complete Pokédex for Boundless Black 2. All ${pokemon.length} Pokémon with base stats, types, abilities, evolution and locations.`
+  )}
+>
+  <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
+    <h1 class="text-3xl font-extrabold mb-2">Pokédex</h1>
+    <p class="text-dark-muted mb-4">
+      {sorted.length} Pokémon documented with full stats, evolution and encounter data.
+    </p>
+
+    <!-- Letter nav -->
+    <div class="flex flex-wrap gap-1 mb-6">
+      {letters.map((l) => (
+        <a href={`#letter-${l}`} class="px-2 py-1 rounded bg-dark-card border border-dark-border text-xs font-bold text-dark-muted hover:text-dark-text hover:border-dark-accent/50">
+          {l}
+        </a>
+      ))}
+    </div>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+      {sorted.map((p, idx) => {
+        const nationalId = (p as any).national_id;
+        const total = (p as any).base_stats?.total;
+        const prevLetter = idx > 0 ? sorted[idx - 1].name[0].toUpperCase() : "";
+        const curLetter = p.name[0].toUpperCase();
+        return (
+          <>
+            {curLetter !== prevLetter && (
+              <div id={`letter-${curLetter}`} class="col-span-full pt-3 first:pt-0">
+                <h2 class="text-lg font-extrabold text-dark-accent border-b border-dark-border pb-1">{curLetter}</h2>
+              </div>
+            )}
+            <a
+              href={`/pokedex/${p.slug}/`}
+              class="bg-dark-card rounded-lg border border-dark-border p-3 hover:border-dark-accent/50 transition-colors block"
+            >
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 shrink-0 bg-dark-bg rounded-lg flex items-center justify-center text-xs font-mono font-bold text-dark-muted">
+                  {nationalId ? `#${String(nationalId).padStart(4, "0")}` : p.name.slice(0, 2)}
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="font-bold truncate text-sm">{p.name}</div>
+                  <div class="flex gap-1 mt-1 flex-wrap">
+                    {p.types.map((t) => <TypeBadge type={t} />)}
+                  </div>
+                </div>
+                {total !== undefined && (
+                  <div class="shrink-0 text-right">
+                    <div class="text-[10px] uppercase text-dark-muted">BST</div>
+                    <div class="text-sm font-bold font-mono">{total}</div>
+                  </div>
+                )}
+              </div>
+            </a>
+          </>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

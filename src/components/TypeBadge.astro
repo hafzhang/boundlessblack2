@@ -1,0 +1,18 @@
+---
+export interface Props {
+  type: string;
+}
+const { type } = Astro.props;
+const colorMap: Record<string, string> = {
+  Normal: "#9fa19f", Fire: "#e62829", Water: "#2980ef", Electric: "#f0c040",
+  Grass: "#389f29", Ice: "#75d0c1", Fighting: "#d56723", Poison: "#b041a9",
+  Ground: "#915121", Flying: "#a890f0", Psychic: "#ef4179", Bug: "#91a119",
+  Rock: "#6f5d4d", Ghost: "#704170", Dragon: "#5060e1", Dark: "#3b3531",
+  Steel: "#60a1b8", Fairy: "#ef70ef",
+};
+const bg = colorMap[type] || "#666";
+---
+
+<span class="inline-block px-2 py-0.5 rounded text-[11px] font-bold text-white uppercase tracking-wide" style={`background-color: ${bg}`}>
+  {type}
+</span>

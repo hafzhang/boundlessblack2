@@ -1,0 +1,48 @@
+---
+export interface Props {
+  stats: {
+    hp: number;
+    attack: number;
+    defense: number;
+    sp_atk: number;
+    sp_def: number;
+    speed: number;
+    total: number;
+  };
+}
+
+const { stats } = Astro.props;
+
+const rows = [
+  { label: "HP", key: "hp", color: "#e04848" },
+  { label: "Attack", key: "attack", color: "#f0a030" },
+  { label: "Defense", key: "defense", color: "#e8d040" },
+  { label: "Sp. Atk", key: "sp_atk", color: "#48a0e0" },
+  { label: "Sp. Def", key: "sp_def", color: "#48c48c" },
+  { label: "Speed", key: "speed", color: "#e060b0" },
+];
+
+// Max base stat reference used for bar scaling
+const MAX = 255;
+---
+
+<div class="space-y-2">
+  {rows.map((r) => {
+    const val = (stats as any)[r.key] ?? 0;
+    const pct = Math.min(100, Math.round((val / MAX) * 100));
+    return (
+      <div class="flex items-center gap-3 text-sm">
+        <span class="w-16 shrink-0 text-dark-muted">{r.label}</span>
+        <span class="w-10 shrink-0 text-right font-mono font-bold">{val}</span>
+        <div class="flex-1 h-2.5 bg-dark-border rounded-full overflow-hidden">
+          <div class="h-full rounded-full" style={`width:${pct}%; background-color:${r.color}`}></div>
+        </div>
+      </div>
+    );
+  })}
+  <div class="flex items-center gap-3 text-sm pt-2 border-t border-dark-border">
+    <span class="w-16 shrink-0 font-bold">Total</span>
+    <span class="w-10 shrink-0 text-right font-mono font-extrabold text-dark-accent">{stats.total}</span>
+    <div class="flex-1"></div>
+  </div>
+</div>

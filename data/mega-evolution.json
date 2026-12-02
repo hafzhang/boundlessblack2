@@ -1,0 +1,8053 @@
+{
+  "source": "Boundless Black 2 developer docs (Mega Stones) + PokeAPI",
+  "source_url": "https://magickappy.github.io/boundless-black-2/docs/",
+  "generated_at": "2026-12-02T06:26:42.244609+00:00",
+  "total": 124,
+  "with_form_data": 96,
+  "custom_megas": 28,
+  "entries": [
+    {
+      "stone": "Butterfreeite G",
+      "location": "Route 5: a passing Butterfree drops it.",
+      "icon": "img/23bd495f8b074355.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Butterfree",
+      "species_id": 12,
+      "base_pokemon_slug": "butterfree",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Clefablite",
+      "location": "Castelia's secret Game Corner prize, 10,000 Coins.",
+      "icon": "img/d75fed41b228c06f.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Clefable",
+      "species_id": 36,
+      "base_pokemon_slug": "clefable",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 20,
+        "sp_atk": 40,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 36,
+        "identifier": "clefable",
+        "types": [
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Cute Charm",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Magic Guard",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Unaware",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 70,
+          "defense": 73,
+          "sp_atk": 95,
+          "sp_def": 90,
+          "speed": 60,
+          "total": 483
+        },
+        "height_m": 1.3,
+        "weight_kg": 40.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10278,
+        "identifier": "clefable-mega",
+        "types": [
+          "Fairy",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Magic Bounce",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 80,
+          "defense": 93,
+          "sp_atk": 135,
+          "sp_def": 110,
+          "speed": 70,
+          "total": 583
+        },
+        "height_m": 1.7,
+        "weight_kg": 42.3,
+        "display_name": "Mega Clefable"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Garbodorite G",
+      "location": "Hidden in a trash can in Nimbasa's amusement park.",
+      "icon": "img/795440a8a8bb495b.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Garbodor",
+      "species_id": 569,
+      "base_pokemon_slug": "garbodor",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Garchompite",
+      "location": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+      "icon": "img/40e15e45d08cf2ce.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Garchomp",
+      "species_id": 445,
+      "base_pokemon_slug": "garchomp",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 20,
+        "sp_atk": 40,
+        "sp_def": 10,
+        "speed": -10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 445,
+        "identifier": "garchomp",
+        "types": [
+          "Dragon",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Veil",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Rough Skin",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 108,
+          "attack": 130,
+          "defense": 95,
+          "sp_atk": 80,
+          "sp_def": 85,
+          "speed": 102,
+          "total": 600
+        },
+        "height_m": 1.9,
+        "weight_kg": 95.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10058,
+        "identifier": "garchomp-mega",
+        "types": [
+          "Dragon",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Force",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 108,
+          "attack": 170,
+          "defense": 115,
+          "sp_atk": 120,
+          "sp_def": 95,
+          "speed": 92,
+          "total": 700
+        },
+        "height_m": 1.9,
+        "weight_kg": 95.0,
+        "display_name": "Mega Garchomp"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Gengarite",
+      "location": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+      "icon": "img/7e3998790e97df1f.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Gengar",
+      "species_id": 94,
+      "base_pokemon_slug": "gengar",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 20,
+        "sp_atk": 40,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 94,
+        "identifier": "gengar",
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Cursed Body",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 65,
+          "defense": 60,
+          "sp_atk": 130,
+          "sp_def": 75,
+          "speed": 110,
+          "total": 500
+        },
+        "height_m": 1.5,
+        "weight_kg": 40.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10038,
+        "identifier": "gengar-mega",
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Shadow Tag",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 65,
+          "defense": 80,
+          "sp_atk": 170,
+          "sp_def": 95,
+          "speed": 130,
+          "total": 600
+        },
+        "height_m": 1.4,
+        "weight_kg": 40.5,
+        "display_name": "Mega Gengar"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Houndoominite",
+      "location": "Desert Resort.",
+      "icon": "img/275e0427fef5d1e7.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Houndoom",
+      "species_id": 229,
+      "base_pokemon_slug": "houndoom",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 40,
+        "sp_atk": 30,
+        "sp_def": 10,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 229,
+        "identifier": "houndoom",
+        "types": [
+          "Dark",
+          "Fire"
+        ],
+        "abilities": [
+          {
+            "name": "Early Bird",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Flash Fire",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Unnerve",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 90,
+          "defense": 50,
+          "sp_atk": 110,
+          "sp_def": 80,
+          "speed": 95,
+          "total": 500
+        },
+        "height_m": 1.4,
+        "weight_kg": 35.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10048,
+        "identifier": "houndoom-mega",
+        "types": [
+          "Dark",
+          "Fire"
+        ],
+        "abilities": [
+          {
+            "name": "Solar Power",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 90,
+          "defense": 90,
+          "sp_atk": 140,
+          "sp_def": 90,
+          "speed": 115,
+          "total": 600
+        },
+        "height_m": 1.9,
+        "weight_kg": 49.5,
+        "display_name": "Mega Houndoom"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Lopunnite",
+      "location": "Find the Musical Theater boy's lost Buneary in Lostlorn Forest.",
+      "icon": "img/4c807379940f965d.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Lopunny",
+      "species_id": 428,
+      "base_pokemon_slug": "lopunny",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 60,
+        "defense": 10,
+        "sp_atk": 0,
+        "sp_def": 0,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 428,
+        "identifier": "lopunny",
+        "types": [
+          "Normal"
+        ],
+        "abilities": [
+          {
+            "name": "Cute Charm",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Klutz",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Limber",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 76,
+          "defense": 84,
+          "sp_atk": 54,
+          "sp_def": 96,
+          "speed": 105,
+          "total": 480
+        },
+        "height_m": 1.2,
+        "weight_kg": 33.3
+      },
+      "mega_form": {
+        "pokeapi_id": 10088,
+        "identifier": "lopunny-mega",
+        "types": [
+          "Normal",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Scrappy",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 136,
+          "defense": 94,
+          "sp_atk": 54,
+          "sp_def": 96,
+          "speed": 135,
+          "total": 580
+        },
+        "height_m": 1.3,
+        "weight_kg": 28.3,
+        "display_name": "Mega Lopunny"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Lucarionite",
+      "location": "BP exchange, 64 BP (World Tournament lobby or Battle Subway).",
+      "icon": "img/cb9a4f23a4dd686e.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Lucario",
+      "species_id": 448,
+      "base_pokemon_slug": "lucario",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 35,
+        "defense": 18,
+        "sp_atk": 25,
+        "sp_def": 0,
+        "speed": 22,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 448,
+        "identifier": "lucario",
+        "types": [
+          "Fighting",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Steadfast",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Inner Focus",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Justified",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 110,
+          "defense": 70,
+          "sp_atk": 115,
+          "sp_def": 70,
+          "speed": 90,
+          "total": 525
+        },
+        "height_m": 1.2,
+        "weight_kg": 54.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10059,
+        "identifier": "lucario-mega",
+        "types": [
+          "Fighting",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Adaptability",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 145,
+          "defense": 88,
+          "sp_atk": 140,
+          "sp_def": 70,
+          "speed": 112,
+          "total": 625
+        },
+        "height_m": 1.3,
+        "weight_kg": 57.5,
+        "display_name": "Mega Lucario"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Manectite",
+      "location": "Wattson, after his battle in the Small Court's stands.",
+      "icon": "img/8a7042b241bd948d.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Manectric",
+      "species_id": 310,
+      "base_pokemon_slug": "manectric",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 20,
+        "sp_atk": 30,
+        "sp_def": 20,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 310,
+        "identifier": "manectric",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Static",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Lightning Rod",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Minus",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 75,
+          "defense": 60,
+          "sp_atk": 105,
+          "sp_def": 60,
+          "speed": 105,
+          "total": 475
+        },
+        "height_m": 1.5,
+        "weight_kg": 40.2
+      },
+      "mega_form": {
+        "pokeapi_id": 10055,
+        "identifier": "manectric-mega",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Intimidate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 75,
+          "defense": 80,
+          "sp_atk": 135,
+          "sp_def": 80,
+          "speed": 135,
+          "total": 575
+        },
+        "height_m": 1.8,
+        "weight_kg": 44.0,
+        "display_name": "Mega Manectric"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Mawilite",
+      "location": "Valerie, after her battle outside Elesa's Gym.",
+      "icon": "img/d8f7737a7e82bb9f.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Mawile",
+      "species_id": 303,
+      "base_pokemon_slug": "mawile",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 40,
+        "sp_atk": 0,
+        "sp_def": 40,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 303,
+        "identifier": "mawile",
+        "types": [
+          "Steel",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Hyper Cutter",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Intimidate",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Sheer Force",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 50,
+          "attack": 85,
+          "defense": 85,
+          "sp_atk": 55,
+          "sp_def": 55,
+          "speed": 50,
+          "total": 380
+        },
+        "height_m": 0.6,
+        "weight_kg": 11.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10052,
+        "identifier": "mawile-mega",
+        "types": [
+          "Steel",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Huge Power",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 50,
+          "attack": 105,
+          "defense": 125,
+          "sp_atk": 55,
+          "sp_def": 95,
+          "speed": 50,
+          "total": 480
+        },
+        "height_m": 1.0,
+        "weight_kg": 23.5,
+        "display_name": "Mega Mawile"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Meowthite G",
+      "location": "A Rich Boy in Café Sonata, $25,000.",
+      "icon": "img/276d820957bb8e1a.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Meowth",
+      "species_id": 52,
+      "base_pokemon_slug": "meowth",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Pidgeotite",
+      "location": "Castelia's park.",
+      "icon": "img/b20bf60ba26f89c5.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Pidgeot",
+      "species_id": 18,
+      "base_pokemon_slug": "pidgeot",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 5,
+        "sp_atk": 65,
+        "sp_def": 10,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 18,
+        "identifier": "pidgeot",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Keen Eye",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Tangled Feet",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Big Pecks",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 83,
+          "attack": 80,
+          "defense": 75,
+          "sp_atk": 70,
+          "sp_def": 70,
+          "speed": 101,
+          "total": 479
+        },
+        "height_m": 1.5,
+        "weight_kg": 39.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10073,
+        "identifier": "pidgeot-mega",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "No Guard",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 83,
+          "attack": 80,
+          "defense": 80,
+          "sp_atk": 135,
+          "sp_def": 80,
+          "speed": 121,
+          "total": 579
+        },
+        "height_m": 2.2,
+        "weight_kg": 50.5,
+        "display_name": "Mega Pidgeot"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Pikachunite G",
+      "location": "Pokéfan Pippa, in Game Freak's office in Castelia.",
+      "icon": "img/87340b8527b1df05.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Pikachu",
+      "species_id": 25,
+      "base_pokemon_slug": "pikachu",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Pinsirite",
+      "location": "Lostlorn Forest.",
+      "icon": "img/09123c36a894e0ad.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Pinsir",
+      "species_id": 127,
+      "base_pokemon_slug": "pinsir",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 20,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 127,
+        "identifier": "pinsir",
+        "types": [
+          "Bug"
+        ],
+        "abilities": [
+          {
+            "name": "Hyper Cutter",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Mold Breaker",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Moxie",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 125,
+          "defense": 100,
+          "sp_atk": 55,
+          "sp_def": 70,
+          "speed": 85,
+          "total": 500
+        },
+        "height_m": 1.5,
+        "weight_kg": 55.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10040,
+        "identifier": "pinsir-mega",
+        "types": [
+          "Bug",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Aerilate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 155,
+          "defense": 120,
+          "sp_atk": 65,
+          "sp_def": 90,
+          "speed": 105,
+          "total": 600
+        },
+        "height_m": 1.7,
+        "weight_kg": 59.0,
+        "display_name": "Mega Pinsir"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Pyroarite",
+      "location": "Route 4.",
+      "icon": "img/d7af886f6d6a40e5.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Pyroar",
+      "species_id": 668,
+      "base_pokemon_slug": "pyroar",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 20,
+        "sp_atk": 20,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 668,
+        "identifier": "pyroar-male",
+        "types": [
+          "Fire",
+          "Normal"
+        ],
+        "abilities": [
+          {
+            "name": "Rivalry",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Unnerve",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Moxie",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 86,
+          "attack": 68,
+          "defense": 72,
+          "sp_atk": 109,
+          "sp_def": 66,
+          "speed": 106,
+          "total": 507
+        },
+        "height_m": 1.5,
+        "weight_kg": 81.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10295,
+        "identifier": "pyroar-mega",
+        "types": [
+          "Fire",
+          "Normal"
+        ],
+        "abilities": [
+          {
+            "name": "Fire Mane",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 86,
+          "attack": 88,
+          "defense": 92,
+          "sp_atk": 129,
+          "sp_def": 86,
+          "speed": 126,
+          "total": 607
+        },
+        "height_m": 1.5,
+        "weight_kg": 93.3,
+        "display_name": "Mega Pyroar"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Sablenite",
+      "location": "Relic Castle.",
+      "icon": "img/ec1136efe904e877.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Sableye",
+      "species_id": 302,
+      "base_pokemon_slug": "sableye",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 50,
+        "sp_atk": 20,
+        "sp_def": 50,
+        "speed": -30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 302,
+        "identifier": "sableye",
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Keen Eye",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Stall",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Prankster",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 50,
+          "attack": 75,
+          "defense": 75,
+          "sp_atk": 65,
+          "sp_def": 65,
+          "speed": 50,
+          "total": 380
+        },
+        "height_m": 0.5,
+        "weight_kg": 11.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10066,
+        "identifier": "sableye-mega",
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Magic Bounce",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 50,
+          "attack": 85,
+          "defense": 125,
+          "sp_atk": 85,
+          "sp_def": 115,
+          "speed": 20,
+          "total": 480
+        },
+        "height_m": 0.5,
+        "weight_kg": 161.0,
+        "display_name": "Mega Sableye"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Scizorite",
+      "location": "Burgh, after his Gym battle.",
+      "icon": "img/8b9fa033df40b450.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Scizor",
+      "species_id": 212,
+      "base_pokemon_slug": "scizor",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 40,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 212,
+        "identifier": "scizor",
+        "types": [
+          "Bug",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Swarm",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Technician",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Light Metal",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 130,
+          "defense": 100,
+          "sp_atk": 55,
+          "sp_def": 80,
+          "speed": 65,
+          "total": 500
+        },
+        "height_m": 1.8,
+        "weight_kg": 118.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10046,
+        "identifier": "scizor-mega",
+        "types": [
+          "Bug",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Technician",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 150,
+          "defense": 140,
+          "sp_atk": 65,
+          "sp_def": 100,
+          "speed": 75,
+          "total": 600
+        },
+        "height_m": 2.0,
+        "weight_kg": 125.0,
+        "display_name": "Mega Scizor"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Scolipite",
+      "location": "Route 16.",
+      "icon": "img/8624691f0e6d9312.png",
+      "badge": 3,
+      "badge_label": "3 badges",
+      "obtain_note": "after Burgh",
+      "species": "Scolipede",
+      "species_id": 545,
+      "base_pokemon_slug": "scolipede",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 60,
+        "sp_atk": 20,
+        "sp_def": 30,
+        "speed": -50,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 545,
+        "identifier": "scolipede",
+        "types": [
+          "Bug",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Poison Point",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Swarm",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Speed Boost",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 100,
+          "defense": 89,
+          "sp_atk": 55,
+          "sp_def": 69,
+          "speed": 112,
+          "total": 485
+        },
+        "height_m": 2.5,
+        "weight_kg": 200.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10288,
+        "identifier": "scolipede-mega",
+        "types": [
+          "Bug",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Shell Armor",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 140,
+          "defense": 149,
+          "sp_atk": 75,
+          "sp_def": 99,
+          "speed": 62,
+          "total": 585
+        },
+        "height_m": 3.2,
+        "weight_kg": 230.5,
+        "display_name": "Mega Scolipede"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Chesnaughtite",
+      "location": "Driftveil City's market, the Kalos Veteran, $50,000.",
+      "icon": "img/d79a7b36df67a796.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Chesnaught",
+      "species_id": 652,
+      "base_pokemon_slug": null,
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 50,
+        "sp_atk": 0,
+        "sp_def": 40,
+        "speed": -20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 652,
+        "identifier": "chesnaught",
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Overgrow",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Bulletproof",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 88,
+          "attack": 107,
+          "defense": 122,
+          "sp_atk": 74,
+          "sp_def": 75,
+          "speed": 64,
+          "total": 530
+        },
+        "height_m": 1.6,
+        "weight_kg": 90.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10292,
+        "identifier": "chesnaught-mega",
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Bulletproof",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 88,
+          "attack": 137,
+          "defense": 172,
+          "sp_atk": 74,
+          "sp_def": 115,
+          "speed": 44,
+          "total": 630
+        },
+        "height_m": 1.6,
+        "weight_kg": 90.0,
+        "display_name": "Mega Chesnaught"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Delphoxite",
+      "location": "Driftveil City's market, the Kalos Veteran, $50,000.",
+      "icon": "img/5d499df887b6c050.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Delphox",
+      "species_id": 655,
+      "base_pokemon_slug": "delphox",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0,
+        "sp_atk": 45,
+        "sp_def": 25,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 655,
+        "identifier": "delphox",
+        "types": [
+          "Fire",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Blaze",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Magician",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 69,
+          "defense": 72,
+          "sp_atk": 114,
+          "sp_def": 100,
+          "speed": 104,
+          "total": 534
+        },
+        "height_m": 1.5,
+        "weight_kg": 39.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10293,
+        "identifier": "delphox-mega",
+        "types": [
+          "Fire",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 69,
+          "defense": 72,
+          "sp_atk": 159,
+          "sp_def": 125,
+          "speed": 134,
+          "total": 634
+        },
+        "height_m": 1.5,
+        "weight_kg": 39.0,
+        "display_name": "Mega Delphox"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Eelektrossite",
+      "location": "Elesa, after her Gym battle.",
+      "icon": "img/bcb1436d94ae045d.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Eelektross",
+      "species_id": 604,
+      "base_pokemon_slug": "eelektross",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 0,
+        "sp_atk": 30,
+        "sp_def": 10,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 604,
+        "identifier": "eelektross",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 85,
+          "attack": 115,
+          "defense": 80,
+          "sp_atk": 105,
+          "sp_def": 80,
+          "speed": 50,
+          "total": 515
+        },
+        "height_m": 2.1,
+        "weight_kg": 80.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10290,
+        "identifier": "eelektross-mega",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Eelevate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 85,
+          "attack": 145,
+          "defense": 80,
+          "sp_atk": 135,
+          "sp_def": 90,
+          "speed": 80,
+          "total": 615
+        },
+        "height_m": 3.0,
+        "weight_kg": 180.0,
+        "display_name": "Mega Eelektross"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Greninjite",
+      "location": "Driftveil City's market, the Kalos Veteran, $50,000.",
+      "icon": "img/aafcc5f1613caf96.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Greninja",
+      "species_id": 658,
+      "base_pokemon_slug": "greninja",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 10,
+        "sp_atk": 30,
+        "sp_def": 10,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 658,
+        "identifier": "greninja",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Torrent",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Protean",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 72,
+          "attack": 95,
+          "defense": 67,
+          "sp_atk": 103,
+          "sp_def": 71,
+          "speed": 122,
+          "total": 530
+        },
+        "height_m": 1.5,
+        "weight_kg": 40.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10294,
+        "identifier": "greninja-mega",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Protean",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 72,
+          "attack": 125,
+          "defense": 77,
+          "sp_atk": 133,
+          "sp_def": 81,
+          "speed": 142,
+          "total": 630
+        },
+        "height_m": 1.5,
+        "weight_kg": 40.0,
+        "display_name": "Mega Greninja"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Kangaskhanite",
+      "location": "Route 6.",
+      "icon": "img/506d3a8660bd6f7d.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Kangaskhan",
+      "species_id": 115,
+      "base_pokemon_slug": "kangaskhan",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 20,
+        "sp_atk": 20,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 115,
+        "identifier": "kangaskhan",
+        "types": [
+          "Normal"
+        ],
+        "abilities": [
+          {
+            "name": "Early Bird",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Scrappy",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Inner Focus",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 105,
+          "attack": 95,
+          "defense": 80,
+          "sp_atk": 40,
+          "sp_def": 80,
+          "speed": 90,
+          "total": 490
+        },
+        "height_m": 2.2,
+        "weight_kg": 80.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10039,
+        "identifier": "kangaskhan-mega",
+        "types": [
+          "Normal"
+        ],
+        "abilities": [
+          {
+            "name": "Parental Bond",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 105,
+          "attack": 125,
+          "defense": 100,
+          "sp_atk": 60,
+          "sp_def": 100,
+          "speed": 100,
+          "total": 590
+        },
+        "height_m": 2.2,
+        "weight_kg": 100.0,
+        "display_name": "Mega Kangaskhan"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Meowsticite",
+      "location": "A Pokémon Breeder in Driftveil's market, while an Espurr or Meowstic follows you.",
+      "icon": "img/6754dbfa7cd76bdb.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Meowstic",
+      "species_id": 678,
+      "base_pokemon_slug": "meowstic",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0,
+        "sp_atk": 60,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 678,
+        "identifier": "meowstic-male",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Keen Eye",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Infiltrator",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Prankster",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 74,
+          "attack": 48,
+          "defense": 76,
+          "sp_atk": 83,
+          "sp_def": 81,
+          "speed": 104,
+          "total": 466
+        },
+        "height_m": 0.6,
+        "weight_kg": 8.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10314,
+        "identifier": "meowstic-male-mega",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Trace",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 74,
+          "attack": 48,
+          "defense": 76,
+          "sp_atk": 143,
+          "sp_def": 101,
+          "speed": 124,
+          "total": 566
+        },
+        "height_m": 0.8,
+        "weight_kg": 10.1,
+        "display_name": "Mega Meowstic"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Skarmorite",
+      "location": "Driftveil Drawbridge.",
+      "icon": "img/20e6a8c4acf6655c.png",
+      "badge": 4,
+      "badge_label": "4 badges",
+      "obtain_note": "after Elesa",
+      "species": "Skarmory",
+      "species_id": 227,
+      "base_pokemon_slug": "skarmory",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 60,
+        "defense": -30,
+        "sp_atk": 0,
+        "sp_def": 30,
+        "speed": 40,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 227,
+        "identifier": "skarmory",
+        "types": [
+          "Steel",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Keen Eye",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sturdy",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Weak Armor",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 80,
+          "defense": 140,
+          "sp_atk": 40,
+          "sp_def": 70,
+          "speed": 70,
+          "total": 465
+        },
+        "height_m": 1.7,
+        "weight_kg": 50.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10284,
+        "identifier": "skarmory-mega",
+        "types": [
+          "Steel",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Stalwart",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 140,
+          "defense": 110,
+          "sp_atk": 40,
+          "sp_def": 100,
+          "speed": 110,
+          "total": 565
+        },
+        "height_m": 1.7,
+        "weight_kg": 40.4,
+        "display_name": "Mega Skarmory"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Absolite",
+      "location": "Route 7.",
+      "icon": "img/4e7fc97971e33042.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Absol",
+      "species_id": 359,
+      "base_pokemon_slug": "absol",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 0,
+        "sp_atk": 40,
+        "sp_def": 0,
+        "speed": 40,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 359,
+        "identifier": "absol",
+        "types": [
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Pressure",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Super Luck",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Justified",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 130,
+          "defense": 60,
+          "sp_atk": 75,
+          "sp_def": 60,
+          "speed": 75,
+          "total": 465
+        },
+        "height_m": 1.2,
+        "weight_kg": 47.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10057,
+        "identifier": "absol-mega",
+        "types": [
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Magic Bounce",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 150,
+          "defense": 60,
+          "sp_atk": 115,
+          "sp_def": 60,
+          "speed": 115,
+          "total": 565
+        },
+        "height_m": 1.2,
+        "weight_kg": 49.0,
+        "display_name": "Mega Absol"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Aggronite",
+      "location": "Relic Passage.",
+      "icon": "img/5e7cafe364069d1b.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Aggron",
+      "species_id": 306,
+      "base_pokemon_slug": "aggron",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 50,
+        "sp_atk": 0,
+        "sp_def": 20,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 306,
+        "identifier": "aggron",
+        "types": [
+          "Steel",
+          "Rock"
+        ],
+        "abilities": [
+          {
+            "name": "Sturdy",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Rock Head",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Heavy Metal",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 110,
+          "defense": 180,
+          "sp_atk": 60,
+          "sp_def": 60,
+          "speed": 50,
+          "total": 530
+        },
+        "height_m": 2.1,
+        "weight_kg": 360.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10053,
+        "identifier": "aggron-mega",
+        "types": [
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Filter",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 140,
+          "defense": 230,
+          "sp_atk": 60,
+          "sp_def": 80,
+          "speed": 50,
+          "total": 630
+        },
+        "height_m": 2.2,
+        "weight_kg": 395.0,
+        "display_name": "Mega Aggron"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Ampharosite",
+      "location": "Chargestone Cave.",
+      "icon": "img/c3b4f0886ba0d5ba.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Ampharos",
+      "species_id": 181,
+      "base_pokemon_slug": "ampharos",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 20,
+        "sp_atk": 50,
+        "sp_def": 20,
+        "speed": -10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 181,
+        "identifier": "ampharos",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Static",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Plus",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 90,
+          "attack": 75,
+          "defense": 85,
+          "sp_atk": 115,
+          "sp_def": 90,
+          "speed": 55,
+          "total": 510
+        },
+        "height_m": 1.4,
+        "weight_kg": 61.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10045,
+        "identifier": "ampharos-mega",
+        "types": [
+          "Electric",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Mold Breaker",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 90,
+          "attack": 95,
+          "defense": 105,
+          "sp_atk": 165,
+          "sp_def": 110,
+          "speed": 45,
+          "total": 610
+        },
+        "height_m": 1.4,
+        "weight_kg": 61.5,
+        "display_name": "Mega Ampharos"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Blastoisinite",
+      "location": "Route 20, by Surf.",
+      "icon": "img/f9aaf42d612c8d88.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Blastoise",
+      "species_id": 9,
+      "base_pokemon_slug": "blastoise",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 20,
+        "sp_atk": 50,
+        "sp_def": 10,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 9,
+        "identifier": "blastoise",
+        "types": [
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Torrent",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Rain Dish",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 79,
+          "attack": 83,
+          "defense": 100,
+          "sp_atk": 85,
+          "sp_def": 105,
+          "speed": 78,
+          "total": 530
+        },
+        "height_m": 1.6,
+        "weight_kg": 85.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10036,
+        "identifier": "blastoise-mega",
+        "types": [
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Mega Launcher",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 79,
+          "attack": 103,
+          "defense": 120,
+          "sp_atk": 135,
+          "sp_def": 115,
+          "speed": 78,
+          "total": 630
+        },
+        "height_m": 1.6,
+        "weight_kg": 101.1,
+        "display_name": "Mega Blastoise"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Chandelurite",
+      "location": "Celestial Tower roof.",
+      "icon": "img/385e5dde24be38d2.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Chandelure",
+      "species_id": 609,
+      "base_pokemon_slug": "chandelure",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 20,
+        "sp_atk": 30,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 609,
+        "identifier": "chandelure",
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "abilities": [
+          {
+            "name": "Flash Fire",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Flame Body",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Infiltrator",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 55,
+          "defense": 90,
+          "sp_atk": 145,
+          "sp_def": 90,
+          "speed": 80,
+          "total": 520
+        },
+        "height_m": 1.0,
+        "weight_kg": 34.3
+      },
+      "mega_form": {
+        "pokeapi_id": 10291,
+        "identifier": "chandelure-mega",
+        "types": [
+          "Ghost",
+          "Fire"
+        ],
+        "abilities": [
+          {
+            "name": "Infiltrator",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 75,
+          "defense": 110,
+          "sp_atk": 175,
+          "sp_def": 110,
+          "speed": 90,
+          "total": 620
+        },
+        "height_m": 2.5,
+        "weight_kg": 69.6,
+        "display_name": "Mega Chandelure"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Excadrite",
+      "location": "Clay, after his Gym battle.",
+      "icon": "img/78442d3a47047a88.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Excadrill",
+      "species_id": 530,
+      "base_pokemon_slug": "excadrill",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 40,
+        "sp_atk": 15,
+        "sp_def": 0,
+        "speed": 15,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 530,
+        "identifier": "excadrill",
+        "types": [
+          "Ground",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Rush",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sand Force",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Mold Breaker",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 110,
+          "attack": 135,
+          "defense": 60,
+          "sp_atk": 50,
+          "sp_def": 65,
+          "speed": 88,
+          "total": 508
+        },
+        "height_m": 0.7,
+        "weight_kg": 40.4
+      },
+      "mega_form": {
+        "pokeapi_id": 10287,
+        "identifier": "excadrill-mega",
+        "types": [
+          "Ground",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Piercing Drill",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 110,
+          "attack": 165,
+          "defense": 100,
+          "sp_atk": 65,
+          "sp_def": 65,
+          "speed": 103,
+          "total": 608
+        },
+        "height_m": 0.9,
+        "weight_kg": 60.0,
+        "display_name": "Mega Excadrill"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Galladite",
+      "location": "Celestial Tower 3F.",
+      "icon": "img/3f41efc4873e1a04.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Gallade",
+      "species_id": 475,
+      "base_pokemon_slug": "gallade",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 30,
+        "sp_atk": 0,
+        "sp_def": 0,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 475,
+        "identifier": "gallade",
+        "types": [
+          "Psychic",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Steadfast",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sharpness",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Justified",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 68,
+          "attack": 125,
+          "defense": 65,
+          "sp_atk": 65,
+          "sp_def": 115,
+          "speed": 80,
+          "total": 518
+        },
+        "height_m": 1.6,
+        "weight_kg": 52.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10068,
+        "identifier": "gallade-mega",
+        "types": [
+          "Psychic",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Inner Focus",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 68,
+          "attack": 165,
+          "defense": 95,
+          "sp_atk": 65,
+          "sp_def": 115,
+          "speed": 110,
+          "total": 618
+        },
+        "height_m": 1.6,
+        "weight_kg": 56.4,
+        "display_name": "Mega Gallade"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Glimmoranite",
+      "location": "Chargestone Cave B2F.",
+      "icon": "img/3f4dd269cb37fec7.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Glimmora",
+      "species_id": 970,
+      "base_pokemon_slug": "glimmora",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 35,
+        "defense": 15,
+        "sp_atk": 20,
+        "sp_def": 15,
+        "speed": 15,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 970,
+        "identifier": "glimmora",
+        "types": [
+          "Rock",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Toxic Debris",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Corrosion",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 83,
+          "attack": 55,
+          "defense": 90,
+          "sp_atk": 130,
+          "sp_def": 81,
+          "speed": 86,
+          "total": 525
+        },
+        "height_m": 1.5,
+        "weight_kg": 45.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10321,
+        "identifier": "glimmora-mega",
+        "types": [
+          "Rock",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Adaptability",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 83,
+          "attack": 90,
+          "defense": 105,
+          "sp_atk": 150,
+          "sp_def": 96,
+          "speed": 101,
+          "total": 625
+        },
+        "height_m": 2.8,
+        "weight_kg": 77.0,
+        "display_name": "Mega Glimmora"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Medichamite",
+      "location": "World Tournament grounds.",
+      "icon": "img/a7e50c524cdf697e.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Medicham",
+      "species_id": 308,
+      "base_pokemon_slug": "medicham",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 10,
+        "sp_atk": 20,
+        "sp_def": 10,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 308,
+        "identifier": "medicham",
+        "types": [
+          "Fighting",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Pure Power",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Telepathy",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 60,
+          "defense": 75,
+          "sp_atk": 60,
+          "sp_def": 75,
+          "speed": 80,
+          "total": 410
+        },
+        "height_m": 1.3,
+        "weight_kg": 31.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10054,
+        "identifier": "medicham-mega",
+        "types": [
+          "Fighting",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Pure Power",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 100,
+          "defense": 85,
+          "sp_atk": 80,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 510
+        },
+        "height_m": 1.3,
+        "weight_kg": 31.5,
+        "display_name": "Mega Medicham"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Sandacondite G",
+      "location": "Relic Castle depths (from Relic Passage).",
+      "icon": "img/13d4a4f43341ff8d.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Sandaconda",
+      "species_id": 844,
+      "base_pokemon_slug": "sandaconda",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Sceptilite",
+      "location": "Route 6, by Surf.",
+      "icon": "img/135f3a1f41fb1209.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Sceptile",
+      "species_id": 254,
+      "base_pokemon_slug": "sceptile",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 25,
+        "defense": 10,
+        "sp_atk": 40,
+        "sp_def": 0,
+        "speed": 25,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 254,
+        "identifier": "sceptile",
+        "types": [
+          "Grass"
+        ],
+        "abilities": [
+          {
+            "name": "Overgrow",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Unburden",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 85,
+          "defense": 65,
+          "sp_atk": 105,
+          "sp_def": 85,
+          "speed": 120,
+          "total": 530
+        },
+        "height_m": 1.7,
+        "weight_kg": 52.2
+      },
+      "mega_form": {
+        "pokeapi_id": 10065,
+        "identifier": "sceptile-mega",
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Lightning Rod",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 110,
+          "defense": 75,
+          "sp_atk": 145,
+          "sp_def": 85,
+          "speed": 145,
+          "total": 630
+        },
+        "height_m": 1.9,
+        "weight_kg": 55.2,
+        "display_name": "Mega Sceptile"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Slowbronite",
+      "location": "World Tournament grounds.",
+      "icon": "img/d8c75d5c3afa8830.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Slowbro",
+      "species_id": 80,
+      "base_pokemon_slug": "slowbro",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 70,
+        "sp_atk": 30,
+        "sp_def": 0,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 80,
+        "identifier": "slowbro",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Oblivious",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Own Tempo",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Regenerator",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 75,
+          "defense": 110,
+          "sp_atk": 100,
+          "sp_def": 80,
+          "speed": 30,
+          "total": 490
+        },
+        "height_m": 1.6,
+        "weight_kg": 78.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10071,
+        "identifier": "slowbro-mega",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Shell Armor",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 75,
+          "defense": 180,
+          "sp_atk": 130,
+          "sp_def": 80,
+          "speed": 30,
+          "total": 590
+        },
+        "height_m": 2.0,
+        "weight_kg": 120.0,
+        "display_name": "Mega Slowbro"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Staraptite",
+      "location": "Mistralton City.",
+      "icon": "img/a38a8eb37592419f.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Staraptor",
+      "species_id": 398,
+      "base_pokemon_slug": "staraptor",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 30,
+        "sp_atk": 10,
+        "sp_def": 30,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 398,
+        "identifier": "staraptor",
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Intimidate",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Reckless",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 85,
+          "attack": 120,
+          "defense": 70,
+          "sp_atk": 50,
+          "sp_def": 60,
+          "speed": 100,
+          "total": 485
+        },
+        "height_m": 1.2,
+        "weight_kg": 24.9
+      },
+      "mega_form": {
+        "pokeapi_id": 10308,
+        "identifier": "staraptor-mega",
+        "types": [
+          "Fighting",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Contrary",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 85,
+          "attack": 140,
+          "defense": 100,
+          "sp_atk": 60,
+          "sp_def": 90,
+          "speed": 110,
+          "total": 585
+        },
+        "height_m": 1.9,
+        "weight_kg": 50.0,
+        "display_name": "Mega Staraptor"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Steelixite",
+      "location": "Mistralton Cave, lower floor.",
+      "icon": "img/5a8f0fe8b3a8df85.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Steelix",
+      "species_id": 208,
+      "base_pokemon_slug": "steelix",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 30,
+        "sp_atk": 0,
+        "sp_def": 30,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 208,
+        "identifier": "steelix",
+        "types": [
+          "Steel",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Rock Head",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sturdy",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Sheer Force",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 85,
+          "defense": 200,
+          "sp_atk": 55,
+          "sp_def": 65,
+          "speed": 30,
+          "total": 510
+        },
+        "height_m": 9.2,
+        "weight_kg": 400.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10072,
+        "identifier": "steelix-mega",
+        "types": [
+          "Steel",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Force",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 125,
+          "defense": 230,
+          "sp_atk": 55,
+          "sp_def": 95,
+          "speed": 30,
+          "total": 610
+        },
+        "height_m": 10.5,
+        "weight_kg": 740.0,
+        "display_name": "Mega Steelix"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Venusaurite",
+      "location": "Mistralton City.",
+      "icon": "img/084d4001d24af6ec.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Venusaur",
+      "species_id": 3,
+      "base_pokemon_slug": "venusaur",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 18,
+        "defense": 40,
+        "sp_atk": 22,
+        "sp_def": 20,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 3,
+        "identifier": "venusaur",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Overgrow",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Chlorophyll",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 82,
+          "defense": 83,
+          "sp_atk": 100,
+          "sp_def": 100,
+          "speed": 80,
+          "total": 525
+        },
+        "height_m": 2.0,
+        "weight_kg": 100.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10033,
+        "identifier": "venusaur-mega",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Thick Fat",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 123,
+          "sp_atk": 122,
+          "sp_def": 120,
+          "speed": 80,
+          "total": 625
+        },
+        "height_m": 2.4,
+        "weight_kg": 155.5,
+        "display_name": "Mega Venusaur"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Victreebelite",
+      "location": "Route 6, by Surf.",
+      "icon": "img/268722c7ee82e725.png",
+      "badge": 5,
+      "badge_label": "5 badges",
+      "obtain_note": "after Clay",
+      "species": "Victreebel",
+      "species_id": 71,
+      "base_pokemon_slug": "victreebel",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 20,
+        "sp_atk": 35,
+        "sp_def": 25,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 71,
+        "identifier": "victreebel",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Chlorophyll",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Gluttony",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 105,
+          "defense": 65,
+          "sp_atk": 100,
+          "sp_def": 70,
+          "speed": 70,
+          "total": 490
+        },
+        "height_m": 1.7,
+        "weight_kg": 15.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10279,
+        "identifier": "victreebel-mega",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Innards Out",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 125,
+          "defense": 85,
+          "sp_atk": 135,
+          "sp_def": 95,
+          "speed": 70,
+          "total": 590
+        },
+        "height_m": 4.5,
+        "weight_kg": 125.5,
+        "display_name": "Mega Victreebel"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Abomasite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/ece6f08cf4a2d64f.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Abomasnow",
+      "species_id": 460,
+      "base_pokemon_slug": "abomasnow",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 30,
+        "sp_atk": 40,
+        "sp_def": 20,
+        "speed": -30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 460,
+        "identifier": "abomasnow",
+        "types": [
+          "Grass",
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Snow Warning",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Soundproof",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 90,
+          "attack": 92,
+          "defense": 75,
+          "sp_atk": 92,
+          "sp_def": 85,
+          "speed": 60,
+          "total": 494
+        },
+        "height_m": 2.2,
+        "weight_kg": 135.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10060,
+        "identifier": "abomasnow-mega",
+        "types": [
+          "Grass",
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Snow Warning",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 90,
+          "attack": 132,
+          "defense": 105,
+          "sp_atk": 132,
+          "sp_def": 105,
+          "speed": 30,
+          "total": 594
+        },
+        "height_m": 2.7,
+        "weight_kg": 185.0,
+        "display_name": "Mega Abomasnow"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Alakazite",
+      "location": "Strange House, the Psychic's side room.",
+      "icon": "img/9e4d2a5bb8de85b2.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Alakazam",
+      "species_id": 65,
+      "base_pokemon_slug": "alakazam",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 20,
+        "sp_atk": 40,
+        "sp_def": 10,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 65,
+        "identifier": "alakazam",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Synchronize",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Inner Focus",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Magic Guard",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 55,
+          "attack": 50,
+          "defense": 45,
+          "sp_atk": 135,
+          "sp_def": 95,
+          "speed": 120,
+          "total": 500
+        },
+        "height_m": 1.5,
+        "weight_kg": 48.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10037,
+        "identifier": "alakazam-mega",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Trace",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 55,
+          "attack": 50,
+          "defense": 65,
+          "sp_atk": 175,
+          "sp_def": 105,
+          "speed": 150,
+          "total": 600
+        },
+        "height_m": 1.2,
+        "weight_kg": 48.0,
+        "display_name": "Mega Alakazam"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Alcremite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/5bb04b0d918522ff.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Alcremie",
+      "species_id": 869,
+      "base_pokemon_slug": "alcremie",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Altarianite",
+      "location": "Skyla, after her Gym battle.",
+      "icon": "img/0f86c744e82f2a72.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Altaria",
+      "species_id": 334,
+      "base_pokemon_slug": "altaria",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 20,
+        "sp_atk": 40,
+        "sp_def": 0,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 334,
+        "identifier": "altaria",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Natural Cure",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Cloud Nine",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 70,
+          "defense": 90,
+          "sp_atk": 70,
+          "sp_def": 105,
+          "speed": 80,
+          "total": 490
+        },
+        "height_m": 1.1,
+        "weight_kg": 20.6
+      },
+      "mega_form": {
+        "pokeapi_id": 10067,
+        "identifier": "altaria-mega",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Pixilate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 110,
+          "defense": 110,
+          "sp_atk": 110,
+          "sp_def": 105,
+          "speed": 80,
+          "total": 590
+        },
+        "height_m": 1.5,
+        "weight_kg": 20.6,
+        "display_name": "Mega Altaria"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Audinite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/2849d0204d255dd0.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Audino",
+      "species_id": 531,
+      "base_pokemon_slug": "audino",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 40,
+        "sp_atk": 20,
+        "sp_def": 40,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 531,
+        "identifier": "audino",
+        "types": [
+          "Normal"
+        ],
+        "abilities": [
+          {
+            "name": "Healer",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Regenerator",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Klutz",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 103,
+          "attack": 60,
+          "defense": 86,
+          "sp_atk": 60,
+          "sp_def": 86,
+          "speed": 50,
+          "total": 445
+        },
+        "height_m": 1.1,
+        "weight_kg": 31.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10069,
+        "identifier": "audino-mega",
+        "types": [
+          "Normal",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Healer",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 103,
+          "attack": 60,
+          "defense": 126,
+          "sp_atk": 80,
+          "sp_def": 126,
+          "speed": 50,
+          "total": 545
+        },
+        "height_m": 1.5,
+        "weight_kg": 32.0,
+        "display_name": "Mega Audino"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Banettite",
+      "location": "Strange House, Psychic Lynette's room.",
+      "icon": "img/34c3ab77b026d9d6.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Banette",
+      "species_id": 354,
+      "base_pokemon_slug": "banette",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 50,
+        "defense": 10,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 354,
+        "identifier": "banette",
+        "types": [
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Insomnia",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Frisk",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Cursed Body",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 64,
+          "attack": 115,
+          "defense": 65,
+          "sp_atk": 83,
+          "sp_def": 63,
+          "speed": 65,
+          "total": 455
+        },
+        "height_m": 1.1,
+        "weight_kg": 12.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10056,
+        "identifier": "banette-mega",
+        "types": [
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Prankster",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 64,
+          "attack": 165,
+          "defense": 75,
+          "sp_atk": 93,
+          "sp_def": 83,
+          "speed": 75,
+          "total": 555
+        },
+        "height_m": 1.2,
+        "weight_kg": 13.0,
+        "display_name": "Mega Banette"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Barbaracite",
+      "location": "Gentleman Stonewall on Village Bridge, after you break his 999-win streak.",
+      "icon": "img/a4460afba1067d8d.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Barbaracle",
+      "species_id": 689,
+      "base_pokemon_slug": "barbaracle",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 35,
+        "defense": 15,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 689,
+        "identifier": "barbaracle",
+        "types": [
+          "Rock",
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sniper",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Pickpocket",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 72,
+          "attack": 105,
+          "defense": 115,
+          "sp_atk": 54,
+          "sp_def": 86,
+          "speed": 68,
+          "total": 500
+        },
+        "height_m": 1.3,
+        "weight_kg": 96.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10298,
+        "identifier": "barbaracle-mega",
+        "types": [
+          "Rock",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 72,
+          "attack": 140,
+          "defense": 130,
+          "sp_atk": 64,
+          "sp_def": 106,
+          "speed": 88,
+          "total": 600
+        },
+        "height_m": 2.2,
+        "weight_kg": 100.0,
+        "display_name": "Mega Barbaracle"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Beedrillite",
+      "location": "Route 12.",
+      "icon": "img/6b1770d970cc7617.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Beedrill",
+      "species_id": 15,
+      "base_pokemon_slug": "beedrill",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 60,
+        "defense": 0,
+        "sp_atk": -30,
+        "sp_def": 0,
+        "speed": 70,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 15,
+        "identifier": "beedrill",
+        "types": [
+          "Bug",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Swarm",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sniper",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 90,
+          "defense": 40,
+          "sp_atk": 45,
+          "sp_def": 80,
+          "speed": 75,
+          "total": 395
+        },
+        "height_m": 1.0,
+        "weight_kg": 29.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10090,
+        "identifier": "beedrill-mega",
+        "types": [
+          "Bug",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Adaptability",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 150,
+          "defense": 40,
+          "sp_atk": 15,
+          "sp_def": 80,
+          "speed": 145,
+          "total": 495
+        },
+        "height_m": 1.4,
+        "weight_kg": 40.5,
+        "display_name": "Mega Beedrill"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Blazikenite",
+      "location": "Route 10.",
+      "icon": "img/00e9f073fa00a2bf.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Blaziken",
+      "species_id": 257,
+      "base_pokemon_slug": null,
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 10,
+        "sp_atk": 20,
+        "sp_def": 10,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 257,
+        "identifier": "blaziken",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Blaze",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Speed Boost",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 120,
+          "defense": 70,
+          "sp_atk": 110,
+          "sp_def": 70,
+          "speed": 80,
+          "total": 530
+        },
+        "height_m": 1.9,
+        "weight_kg": 52.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10050,
+        "identifier": "blaziken-mega",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Speed Boost",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 160,
+          "defense": 80,
+          "sp_atk": 130,
+          "sp_def": 80,
+          "speed": 100,
+          "total": 630
+        },
+        "height_m": 1.9,
+        "weight_kg": 52.0,
+        "display_name": "Mega Blaziken"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Cameruptite",
+      "location": "Reversal Mountain.",
+      "icon": "img/8e0b65b63de40beb.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Camerupt",
+      "species_id": 323,
+      "base_pokemon_slug": "camerupt",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 30,
+        "sp_atk": 40,
+        "sp_def": 30,
+        "speed": -20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 323,
+        "identifier": "camerupt",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Magma Armor",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Solid Rock",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Anger Point",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 100,
+          "defense": 70,
+          "sp_atk": 105,
+          "sp_def": 75,
+          "speed": 40,
+          "total": 460
+        },
+        "height_m": 1.9,
+        "weight_kg": 220.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10087,
+        "identifier": "camerupt-mega",
+        "types": [
+          "Fire",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Sheer Force",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 120,
+          "defense": 100,
+          "sp_atk": 145,
+          "sp_def": 105,
+          "speed": 20,
+          "total": 560
+        },
+        "height_m": 2.5,
+        "weight_kg": 320.5,
+        "display_name": "Mega Camerupt"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Centiskorchite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/72bb97fcf85424e3.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Centiskorch",
+      "species_id": 851,
+      "base_pokemon_slug": "centiskorch",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Charizardite X",
+      "location": "Route 13.",
+      "icon": "img/c58756dadd7031b9.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Charizard",
+      "species_id": 6,
+      "base_pokemon_slug": "charizard",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 46,
+        "defense": 33,
+        "sp_atk": 21,
+        "sp_def": 0,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 6,
+        "identifier": "charizard",
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Blaze",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Solar Power",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 84,
+          "defense": 78,
+          "sp_atk": 109,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 534
+        },
+        "height_m": 1.7,
+        "weight_kg": 90.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10034,
+        "identifier": "charizard-mega-x",
+        "types": [
+          "Fire",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 130,
+          "defense": 111,
+          "sp_atk": 130,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 634
+        },
+        "height_m": 1.7,
+        "weight_kg": 110.5,
+        "display_name": "Mega Charizard X"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Charizardite Y",
+      "location": "Route 13.",
+      "icon": "img/e75e028e58e07cd6.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Charizard",
+      "species_id": 6,
+      "base_pokemon_slug": "charizard",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 0,
+        "sp_atk": 50,
+        "sp_def": 30,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 6,
+        "identifier": "charizard",
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Blaze",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Solar Power",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 84,
+          "defense": 78,
+          "sp_atk": 109,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 534
+        },
+        "height_m": 1.7,
+        "weight_kg": 90.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10035,
+        "identifier": "charizard-mega-y",
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Drought",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 104,
+          "defense": 78,
+          "sp_atk": 159,
+          "sp_def": 115,
+          "speed": 100,
+          "total": 634
+        },
+        "height_m": 1.7,
+        "weight_kg": 100.5,
+        "display_name": "Mega Charizard Y"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Cinderacite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/d1845b9360e62f3c.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Cinderace",
+      "species_id": 815,
+      "base_pokemon_slug": "cinderace",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Coalossalite G",
+      "location": "Undella Town.",
+      "icon": "img/d30e7c4436912a09.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Coalossal",
+      "species_id": 839,
+      "base_pokemon_slug": "coalossal",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Copperajite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/b9d15bd52e5cd27b.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Copperajah",
+      "species_id": 879,
+      "base_pokemon_slug": "copperajah",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Dragalgite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/c0c4156f480710be.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Dragalge",
+      "species_id": 691,
+      "base_pokemon_slug": "dragalge",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 15,
+        "sp_atk": 35,
+        "sp_def": 40,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 691,
+        "identifier": "dragalge",
+        "types": [
+          "Poison",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Poison Point",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Poison Touch",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Adaptability",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 75,
+          "defense": 90,
+          "sp_atk": 97,
+          "sp_def": 123,
+          "speed": 44,
+          "total": 494
+        },
+        "height_m": 1.8,
+        "weight_kg": 81.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10299,
+        "identifier": "dragalge-mega",
+        "types": [
+          "Poison",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Regenerator",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 85,
+          "defense": 105,
+          "sp_atk": 132,
+          "sp_def": 163,
+          "speed": 44,
+          "total": 594
+        },
+        "height_m": 2.1,
+        "weight_kg": 100.3,
+        "display_name": "Mega Dragalge"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Drednawite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/32a96b6e33a50411.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Drednaw",
+      "species_id": 834,
+      "base_pokemon_slug": "drednaw",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Duraludonite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/3bd23e4efb50751a.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Duraludon",
+      "species_id": 884,
+      "base_pokemon_slug": "duraludon",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Eeveeite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/c20fddb45e0dcbae.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Eevee",
+      "species_id": 133,
+      "base_pokemon_slug": "eevee",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Falinksite",
+      "location": "Route 10.",
+      "icon": "img/5a6df641a276563b.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Falinks",
+      "species_id": 870,
+      "base_pokemon_slug": "falinks",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 35,
+        "defense": 35,
+        "sp_atk": 0,
+        "sp_def": 5,
+        "speed": 25,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 870,
+        "identifier": "falinks",
+        "types": [
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Battle Armor",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Defiant",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 100,
+          "defense": 100,
+          "sp_atk": 70,
+          "sp_def": 60,
+          "speed": 75,
+          "total": 470
+        },
+        "height_m": 3.0,
+        "weight_kg": 62.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10303,
+        "identifier": "falinks-mega",
+        "types": [
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Defiant",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 135,
+          "defense": 135,
+          "sp_atk": 70,
+          "sp_def": 65,
+          "speed": 100,
+          "total": 570
+        },
+        "height_m": 1.6,
+        "weight_kg": 99.0,
+        "display_name": "Mega Falinks"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Froslassite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/a3780cf51f1e90b1.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Froslass",
+      "species_id": 478,
+      "base_pokemon_slug": "froslass",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0,
+        "sp_atk": 60,
+        "sp_def": 30,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 478,
+        "identifier": "froslass",
+        "types": [
+          "Ice",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Snow Cloak",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Cursed Body",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 80,
+          "defense": 70,
+          "sp_atk": 80,
+          "sp_def": 70,
+          "speed": 110,
+          "total": 480
+        },
+        "height_m": 1.3,
+        "weight_kg": 26.6
+      },
+      "mega_form": {
+        "pokeapi_id": 10285,
+        "identifier": "froslass-mega",
+        "types": [
+          "Ice",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Snow Warning",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 80,
+          "defense": 70,
+          "sp_atk": 140,
+          "sp_def": 100,
+          "speed": 120,
+          "total": 580
+        },
+        "height_m": 2.6,
+        "weight_kg": 29.6,
+        "display_name": "Mega Froslass"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Gardevoirite",
+      "location": "Diantha, after her battle in Shopping Mall Nine.",
+      "icon": "img/542b35481abc332f.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Gardevoir",
+      "species_id": 282,
+      "base_pokemon_slug": "gardevoir",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 0,
+        "sp_atk": 40,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 282,
+        "identifier": "gardevoir",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Synchronize",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Trace",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Telepathy",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 68,
+          "attack": 65,
+          "defense": 65,
+          "sp_atk": 125,
+          "sp_def": 115,
+          "speed": 80,
+          "total": 518
+        },
+        "height_m": 1.6,
+        "weight_kg": 48.4
+      },
+      "mega_form": {
+        "pokeapi_id": 10051,
+        "identifier": "gardevoir-mega",
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Pixilate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 68,
+          "attack": 85,
+          "defense": 65,
+          "sp_atk": 165,
+          "sp_def": 135,
+          "speed": 100,
+          "total": 618
+        },
+        "height_m": 1.6,
+        "weight_kg": 48.4,
+        "display_name": "Mega Gardevoir"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Gengarite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/ea629aa1584ad864.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Gengar",
+      "species_id": 94,
+      "base_pokemon_slug": "gengar",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 20,
+        "sp_atk": 40,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 94,
+        "identifier": "gengar",
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Cursed Body",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 65,
+          "defense": 60,
+          "sp_atk": 130,
+          "sp_def": 75,
+          "speed": 110,
+          "total": 500
+        },
+        "height_m": 1.5,
+        "weight_kg": 40.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10038,
+        "identifier": "gengar-mega",
+        "types": [
+          "Ghost",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Shadow Tag",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 65,
+          "defense": 80,
+          "sp_atk": 170,
+          "sp_def": 95,
+          "speed": 130,
+          "total": 600
+        },
+        "height_m": 1.4,
+        "weight_kg": 40.5,
+        "display_name": "Mega Gengar"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Glalitite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/49dc1a0662cf80c9.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Glalie",
+      "species_id": 362,
+      "base_pokemon_slug": "glalie",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 0,
+        "sp_atk": 40,
+        "sp_def": 0,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 362,
+        "identifier": "glalie",
+        "types": [
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Inner Focus",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Ice Body",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Moody",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 80,
+          "defense": 80,
+          "sp_atk": 80,
+          "sp_def": 80,
+          "speed": 80,
+          "total": 480
+        },
+        "height_m": 1.5,
+        "weight_kg": 256.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10074,
+        "identifier": "glalie-mega",
+        "types": [
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Refrigerate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 120,
+          "defense": 80,
+          "sp_atk": 120,
+          "sp_def": 80,
+          "speed": 100,
+          "total": 580
+        },
+        "height_m": 2.1,
+        "weight_kg": 350.2,
+        "display_name": "Mega Glalie"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Golisopite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/4660bf2cf0465525.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Golisopod",
+      "species_id": 768,
+      "base_pokemon_slug": "golisopod",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 25,
+        "defense": 35,
+        "sp_atk": 10,
+        "sp_def": 30,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 768,
+        "identifier": "golisopod",
+        "types": [
+          "Bug",
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Emergency Exit",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 125,
+          "defense": 140,
+          "sp_atk": 60,
+          "sp_def": 90,
+          "speed": 40,
+          "total": 530
+        },
+        "height_m": 2.0,
+        "weight_kg": 108.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10316,
+        "identifier": "golisopod-mega",
+        "types": [
+          "Bug",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 150,
+          "defense": 175,
+          "sp_atk": 70,
+          "sp_def": 120,
+          "speed": 40,
+          "total": 630
+        },
+        "height_m": 2.3,
+        "weight_kg": 148.0,
+        "display_name": "Mega Golisopod"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Golurkite",
+      "location": "Lacunosa Town.",
+      "icon": "img/7e2c34eeda28c11d.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Golurk",
+      "species_id": 623,
+      "base_pokemon_slug": "golurk",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 35,
+        "defense": 25,
+        "sp_atk": 15,
+        "sp_def": 25,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 623,
+        "identifier": "golurk",
+        "types": [
+          "Ground",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Iron Fist",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Klutz",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "No Guard",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 89,
+          "attack": 124,
+          "defense": 80,
+          "sp_atk": 55,
+          "sp_def": 80,
+          "speed": 55,
+          "total": 483
+        },
+        "height_m": 2.8,
+        "weight_kg": 330.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10313,
+        "identifier": "golurk-mega",
+        "types": [
+          "Ground",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Unseen Fist",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 89,
+          "attack": 159,
+          "defense": 105,
+          "sp_atk": 70,
+          "sp_def": 105,
+          "speed": 55,
+          "total": 583
+        },
+        "height_m": 4.0,
+        "weight_kg": 330.0,
+        "display_name": "Mega Golurk"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Grimmsnarlite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/17be93705143344b.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Grimmsnarl",
+      "species_id": 861,
+      "base_pokemon_slug": "grimmsnarl",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Gyaradosite",
+      "location": "Misty, after her battle on Undella Town's beach.",
+      "icon": "img/7299fe33434f40a9.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Gyarados",
+      "species_id": 130,
+      "base_pokemon_slug": "gyarados",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 30,
+        "sp_atk": 10,
+        "sp_def": 30,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 130,
+        "identifier": "gyarados",
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Intimidate",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Moxie",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 125,
+          "defense": 79,
+          "sp_atk": 60,
+          "sp_def": 100,
+          "speed": 81,
+          "total": 540
+        },
+        "height_m": 6.5,
+        "weight_kg": 235.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10041,
+        "identifier": "gyarados-mega",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Mold Breaker",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 155,
+          "defense": 109,
+          "sp_atk": 70,
+          "sp_def": 130,
+          "speed": 81,
+          "total": 640
+        },
+        "height_m": 6.5,
+        "weight_kg": 305.0,
+        "display_name": "Mega Gyarados"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Hatterenite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/565242765014559d.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Hatterene",
+      "species_id": 858,
+      "base_pokemon_slug": "hatterene",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Hawluchanite",
+      "location": "Route 14.",
+      "icon": "img/2a3750daf5329d8a.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Hawlucha",
+      "species_id": 701,
+      "base_pokemon_slug": "hawlucha",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 45,
+        "defense": 25,
+        "sp_atk": 0,
+        "sp_def": 30,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 701,
+        "identifier": "hawlucha",
+        "types": [
+          "Fighting",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Limber",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Unburden",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Mold Breaker",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 92,
+          "defense": 75,
+          "sp_atk": 74,
+          "sp_def": 63,
+          "speed": 118,
+          "total": 500
+        },
+        "height_m": 0.8,
+        "weight_kg": 21.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10300,
+        "identifier": "hawlucha-mega",
+        "types": [
+          "Fighting",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "No Guard",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 137,
+          "defense": 100,
+          "sp_atk": 74,
+          "sp_def": 93,
+          "speed": 118,
+          "total": 600
+        },
+        "height_m": 1.0,
+        "weight_kg": 25.0,
+        "display_name": "Mega Hawlucha"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Inteleonite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/1384bcbbd8bad61c.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Inteleon",
+      "species_id": 818,
+      "base_pokemon_slug": null,
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Kinglerite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/d0f70e80f4804ca5.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Kingler",
+      "species_id": 99,
+      "base_pokemon_slug": "kingler",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Laprasite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/62f0407aa81118a6.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Lapras",
+      "species_id": 131,
+      "base_pokemon_slug": "lapras",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Melmetalite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/bd6617ab003564da.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Melmetal",
+      "species_id": 809,
+      "base_pokemon_slug": null,
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Orbeetlite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/9333582e9ea2871d.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Orbeetle",
+      "species_id": 826,
+      "base_pokemon_slug": "orbeetle",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Raichunite X",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/fdc443f46b134bd7.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Raichu",
+      "species_id": 26,
+      "base_pokemon_slug": "raichu",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 45,
+        "defense": 40,
+        "sp_atk": 0,
+        "sp_def": 15,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 26,
+        "identifier": "raichu",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Static",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Lightning Rod",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 90,
+          "defense": 55,
+          "sp_atk": 90,
+          "sp_def": 80,
+          "speed": 110,
+          "total": 485
+        },
+        "height_m": 0.8,
+        "weight_kg": 30.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10304,
+        "identifier": "raichu-mega-x",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Electric Surge",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 135,
+          "defense": 95,
+          "sp_atk": 90,
+          "sp_def": 95,
+          "speed": 110,
+          "total": 585
+        },
+        "height_m": 1.2,
+        "weight_kg": 38.0,
+        "display_name": "Mega Raichu X"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Raichunite Y",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/bdef3bb3674db7f4.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Raichu",
+      "species_id": 26,
+      "base_pokemon_slug": "raichu",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 0,
+        "sp_atk": 70,
+        "sp_def": 0,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 26,
+        "identifier": "raichu",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Static",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Lightning Rod",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 90,
+          "defense": 55,
+          "sp_atk": 90,
+          "sp_def": 80,
+          "speed": 110,
+          "total": 485
+        },
+        "height_m": 0.8,
+        "weight_kg": 30.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10305,
+        "identifier": "raichu-mega-y",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "No Guard",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 100,
+          "defense": 55,
+          "sp_atk": 160,
+          "sp_def": 80,
+          "speed": 130,
+          "total": 585
+        },
+        "height_m": 1.0,
+        "weight_kg": 26.0,
+        "display_name": "Mega Raichu Y"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Rillaboomite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/50b124ebf4835027.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Rillaboom",
+      "species_id": 812,
+      "base_pokemon_slug": null,
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Scovillainite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/8797dd833437c30e.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Scovillain",
+      "species_id": 952,
+      "base_pokemon_slug": "scovillain",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 20,
+        "sp_atk": 30,
+        "sp_def": 20,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 952,
+        "identifier": "scovillain",
+        "types": [
+          "Grass",
+          "Fire"
+        ],
+        "abilities": [
+          {
+            "name": "Chlorophyll",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Insomnia",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Moody",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 108,
+          "defense": 65,
+          "sp_atk": 108,
+          "sp_def": 65,
+          "speed": 75,
+          "total": 486
+        },
+        "height_m": 0.9,
+        "weight_kg": 15.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10320,
+        "identifier": "scovillain-mega",
+        "types": [
+          "Grass",
+          "Fire"
+        ],
+        "abilities": [
+          {
+            "name": "Spicy Spray",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 138,
+          "defense": 85,
+          "sp_atk": 138,
+          "sp_def": 85,
+          "speed": 75,
+          "total": 586
+        },
+        "height_m": 1.2,
+        "weight_kg": 22.0,
+        "display_name": "Mega Scovillain"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Snorlaxite G",
+      "location": "Reversal Mountain: beat the Snorlax that Ethan wakes (Lv 50).",
+      "icon": "img/e9c8e66a7fec1650.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Snorlax",
+      "species_id": 143,
+      "base_pokemon_slug": "snorlax",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Swampertite",
+      "location": "Undella Bay, by Surf.",
+      "icon": "img/977cd646530335a2.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Swampert",
+      "species_id": 260,
+      "base_pokemon_slug": "swampert",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 20,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 260,
+        "identifier": "swampert",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Torrent",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Damp",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 100,
+          "attack": 110,
+          "defense": 90,
+          "sp_atk": 85,
+          "sp_def": 90,
+          "speed": 60,
+          "total": 535
+        },
+        "height_m": 1.5,
+        "weight_kg": 81.9
+      },
+      "mega_form": {
+        "pokeapi_id": 10064,
+        "identifier": "swampert-mega",
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Swift Swim",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 100,
+          "attack": 150,
+          "defense": 110,
+          "sp_atk": 95,
+          "sp_def": 110,
+          "speed": 70,
+          "total": 635
+        },
+        "height_m": 1.9,
+        "weight_kg": 102.0,
+        "display_name": "Mega Swampert"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Tatsugirinite",
+      "location": "Shopping Mall Nine, $50,000.",
+      "icon": "img/1081241d18058399.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Tatsugiri",
+      "species_id": 978,
+      "base_pokemon_slug": "tatsugiri",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 15,
+        "defense": 30,
+        "sp_atk": 15,
+        "sp_def": 30,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 978,
+        "identifier": "tatsugiri-curly",
+        "types": [
+          "Dragon",
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Commander",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Storm Drain",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 68,
+          "attack": 50,
+          "defense": 60,
+          "sp_atk": 120,
+          "sp_def": 95,
+          "speed": 82,
+          "total": 475
+        },
+        "height_m": 0.3,
+        "weight_kg": 8.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10322,
+        "identifier": "tatsugiri-curly-mega",
+        "types": [
+          "Dragon",
+          "Water"
+        ],
+        "abilities": [],
+        "base_stats": {
+          "hp": 68,
+          "attack": 65,
+          "defense": 90,
+          "sp_atk": 135,
+          "sp_def": 125,
+          "speed": 92,
+          "total": 575
+        },
+        "height_m": 0.6,
+        "weight_kg": 24.0,
+        "display_name": "Mega Tatsugiri"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Toxtricite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/f0602cf58960dc31.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Toxtricity",
+      "species_id": 849,
+      "base_pokemon_slug": "toxtricity",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Urshifite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/20c11131b7b4250c.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Urshifu",
+      "species_id": 892,
+      "base_pokemon_slug": "urshifu",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Venusaurite G",
+      "location": "Sonia, in Shopping Mall Nine, $50,000.",
+      "icon": "img/b68b26fa7b0adf9b.png",
+      "badge": 6,
+      "badge_label": "6 badges",
+      "obtain_note": "after Skyla",
+      "species": "Venusaur",
+      "species_id": 3,
+      "base_pokemon_slug": "venusaur",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 18,
+        "defense": 40,
+        "sp_atk": 22,
+        "sp_def": 20,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 3,
+        "identifier": "venusaur",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Overgrow",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Chlorophyll",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 82,
+          "defense": 83,
+          "sp_atk": 100,
+          "sp_def": 100,
+          "speed": 80,
+          "total": 525
+        },
+        "height_m": 2.0,
+        "weight_kg": 100.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10033,
+        "identifier": "venusaur-mega",
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "abilities": [
+          {
+            "name": "Thick Fat",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 123,
+          "sp_atk": 122,
+          "sp_def": 120,
+          "speed": 80,
+          "total": 625
+        },
+        "height_m": 2.4,
+        "weight_kg": 155.5,
+        "display_name": "Mega Venusaur"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Blastoisinite G",
+      "location": "Nessa, after her battle in Humilau City.",
+      "icon": "img/ca10a8624e6e7c09.png",
+      "badge": 7,
+      "badge_label": "7 badges",
+      "obtain_note": "after Drayden",
+      "species": "Blastoise",
+      "species_id": 9,
+      "base_pokemon_slug": "blastoise",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 20,
+        "sp_atk": 50,
+        "sp_def": 10,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 9,
+        "identifier": "blastoise",
+        "types": [
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Torrent",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Rain Dish",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 79,
+          "attack": 83,
+          "defense": 100,
+          "sp_atk": 85,
+          "sp_def": 105,
+          "speed": 78,
+          "total": 530
+        },
+        "height_m": 1.6,
+        "weight_kg": 85.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10036,
+        "identifier": "blastoise-mega",
+        "types": [
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Mega Launcher",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 79,
+          "attack": 103,
+          "defense": 120,
+          "sp_atk": 135,
+          "sp_def": 115,
+          "speed": 78,
+          "total": 630
+        },
+        "height_m": 1.6,
+        "weight_kg": 101.1,
+        "display_name": "Mega Blastoise"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Drampanite",
+      "location": "Drayden, after his Gym battle.",
+      "icon": "img/3d8661375e0da48b.png",
+      "badge": 7,
+      "badge_label": "7 badges",
+      "obtain_note": "after Drayden",
+      "species": "Drampa",
+      "species_id": 780,
+      "base_pokemon_slug": "drampa",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 25,
+        "defense": 25,
+        "sp_atk": 25,
+        "sp_def": 25,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 780,
+        "identifier": "drampa",
+        "types": [
+          "Normal",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Berserk",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sap Sipper",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Cloud Nine",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 60,
+          "defense": 85,
+          "sp_atk": 135,
+          "sp_def": 91,
+          "speed": 36,
+          "total": 485
+        },
+        "height_m": 3.0,
+        "weight_kg": 185.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10302,
+        "identifier": "drampa-mega",
+        "types": [
+          "Normal",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Berserk",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 85,
+          "defense": 110,
+          "sp_atk": 160,
+          "sp_def": 116,
+          "speed": 36,
+          "total": 585
+        },
+        "height_m": 3.0,
+        "weight_kg": 240.5,
+        "display_name": "Mega Drampa"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Emboarite",
+      "location": "Route 22.",
+      "icon": "img/6aa65961dfc02f0a.png",
+      "badge": 7,
+      "badge_label": "7 badges",
+      "obtain_note": "after Drayden",
+      "species": "Emboar",
+      "species_id": 500,
+      "base_pokemon_slug": "emboar",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 25,
+        "defense": 10,
+        "sp_atk": 10,
+        "sp_def": 45,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 500,
+        "identifier": "emboar",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Blaze",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Reckless",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 110,
+          "attack": 123,
+          "defense": 65,
+          "sp_atk": 100,
+          "sp_def": 65,
+          "speed": 65,
+          "total": 528
+        },
+        "height_m": 1.6,
+        "weight_kg": 150.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10286,
+        "identifier": "emboar-mega",
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Mold Breaker",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 110,
+          "attack": 148,
+          "defense": 75,
+          "sp_atk": 110,
+          "sp_def": 110,
+          "speed": 75,
+          "total": 628
+        },
+        "height_m": 1.8,
+        "weight_kg": 180.3,
+        "display_name": "Mega Emboar"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Feraligite",
+      "location": "Humilau City.",
+      "icon": "img/2a33ccbc3ad91ad0.png",
+      "badge": 7,
+      "badge_label": "7 badges",
+      "obtain_note": "after Drayden",
+      "species": "Feraligatr",
+      "species_id": 160,
+      "base_pokemon_slug": "feraligatr",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 55,
+        "defense": 25,
+        "sp_atk": 10,
+        "sp_def": 10,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 160,
+        "identifier": "feraligatr",
+        "types": [
+          "Water"
+        ],
+        "abilities": [
+          {
+            "name": "Torrent",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Sheer Force",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 85,
+          "attack": 105,
+          "defense": 100,
+          "sp_atk": 79,
+          "sp_def": 83,
+          "speed": 78,
+          "total": 530
+        },
+        "height_m": 2.3,
+        "weight_kg": 88.8
+      },
+      "mega_form": {
+        "pokeapi_id": 10283,
+        "identifier": "feraligatr-mega",
+        "types": [
+          "Water",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Dragonize",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 85,
+          "attack": 160,
+          "defense": 125,
+          "sp_atk": 89,
+          "sp_def": 93,
+          "speed": 78,
+          "total": 630
+        },
+        "height_m": 2.3,
+        "weight_kg": 108.8,
+        "display_name": "Mega Feraligatr"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Meganiumite",
+      "location": "Route 22.",
+      "icon": "img/fc6adff2577f3fd8.png",
+      "badge": 7,
+      "badge_label": "7 badges",
+      "obtain_note": "after Drayden",
+      "species": "Meganium",
+      "species_id": 154,
+      "base_pokemon_slug": "meganium",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 15,
+        "sp_atk": 60,
+        "sp_def": 15,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 154,
+        "identifier": "meganium",
+        "types": [
+          "Grass"
+        ],
+        "abilities": [
+          {
+            "name": "Overgrow",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Leaf Guard",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 82,
+          "defense": 100,
+          "sp_atk": 83,
+          "sp_def": 100,
+          "speed": 80,
+          "total": 525
+        },
+        "height_m": 1.8,
+        "weight_kg": 100.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10282,
+        "identifier": "meganium-mega",
+        "types": [
+          "Grass",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Mega Sol",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 92,
+          "defense": 115,
+          "sp_atk": 143,
+          "sp_def": 115,
+          "speed": 80,
+          "total": 625
+        },
+        "height_m": 2.4,
+        "weight_kg": 201.0,
+        "display_name": "Mega Meganium"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Sharpedonite",
+      "location": "Route 21, by Surf.",
+      "icon": "img/3ffa740a084b5e95.png",
+      "badge": 7,
+      "badge_label": "7 badges",
+      "obtain_note": "after Drayden",
+      "species": "Sharpedo",
+      "species_id": 319,
+      "base_pokemon_slug": "sharpedo",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 30,
+        "sp_atk": 15,
+        "sp_def": 25,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 319,
+        "identifier": "sharpedo",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Rough Skin",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Speed Boost",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 120,
+          "defense": 40,
+          "sp_atk": 95,
+          "sp_def": 40,
+          "speed": 95,
+          "total": 460
+        },
+        "height_m": 1.8,
+        "weight_kg": 88.8
+      },
+      "mega_form": {
+        "pokeapi_id": 10070,
+        "identifier": "sharpedo-mega",
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Strong Jaw",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 140,
+          "defense": 70,
+          "sp_atk": 110,
+          "sp_def": 65,
+          "speed": 105,
+          "total": 560
+        },
+        "height_m": 2.5,
+        "weight_kg": 130.3,
+        "display_name": "Mega Sharpedo"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Absolite Z",
+      "location": "Victory Road.",
+      "icon": "img/def2c2ac9ca04770.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Absol",
+      "species_id": 359,
+      "base_pokemon_slug": "absol",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 24,
+        "defense": 0,
+        "sp_atk": 0,
+        "sp_def": 0,
+        "speed": 76,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 359,
+        "identifier": "absol",
+        "types": [
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Pressure",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Super Luck",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Justified",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 130,
+          "defense": 60,
+          "sp_atk": 75,
+          "sp_def": 60,
+          "speed": 75,
+          "total": 465
+        },
+        "height_m": 1.2,
+        "weight_kg": 47.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10307,
+        "identifier": "absol-mega-z",
+        "types": [
+          "Dark",
+          "Ghost"
+        ],
+        "abilities": [
+          {
+            "name": "Sharpness",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 154,
+          "defense": 60,
+          "sp_atk": 75,
+          "sp_def": 60,
+          "speed": 151,
+          "total": 565
+        },
+        "height_m": 1.2,
+        "weight_kg": 49.0,
+        "display_name": "Mega Absol Z"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Charizardite G",
+      "location": "Leon, after his battle in Opelucid City, once it thaws.",
+      "icon": "img/6a0b0d4b031c1722.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Charizard",
+      "species_id": 6,
+      "base_pokemon_slug": "charizard",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 46,
+        "defense": 33,
+        "sp_atk": 21,
+        "sp_def": 0,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 6,
+        "identifier": "charizard",
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Blaze",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Solar Power",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 84,
+          "defense": 78,
+          "sp_atk": 109,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 534
+        },
+        "height_m": 1.7,
+        "weight_kg": 90.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10034,
+        "identifier": "charizard-mega-x",
+        "types": [
+          "Fire",
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 78,
+          "attack": 130,
+          "defense": 111,
+          "sp_atk": 130,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 634
+        },
+        "height_m": 1.7,
+        "weight_kg": 110.5,
+        "display_name": "Mega Charizard X"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Chimechite",
+      "location": "Victory Road.",
+      "icon": "img/13dac5969ff79365.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Chimecho",
+      "species_id": 358,
+      "base_pokemon_slug": "chimecho",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 30,
+        "sp_atk": 40,
+        "sp_def": 30,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 358,
+        "identifier": "chimecho",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 50,
+          "defense": 80,
+          "sp_atk": 95,
+          "sp_def": 90,
+          "speed": 65,
+          "total": 455
+        },
+        "height_m": 0.6,
+        "weight_kg": 1.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10306,
+        "identifier": "chimecho-mega",
+        "types": [
+          "Psychic",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 75,
+          "attack": 50,
+          "defense": 110,
+          "sp_atk": 135,
+          "sp_def": 120,
+          "speed": 65,
+          "total": 555
+        },
+        "height_m": 1.2,
+        "weight_kg": 8.0,
+        "display_name": "Mega Chimecho"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Corviknightite G",
+      "location": "Route 23.",
+      "icon": "img/800106d2125cb74b.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Corviknight",
+      "species_id": 823,
+      "base_pokemon_slug": "corviknight",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Dragoninite",
+      "location": "Route 11, by Waterfall.",
+      "icon": "img/c252594af36725cf.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Dragonite",
+      "species_id": 149,
+      "base_pokemon_slug": "dragonite",
+      "stat_delta": {
+        "hp": 0,
+        "attack": -10,
+        "defense": 20,
+        "sp_atk": 45,
+        "sp_def": 25,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 149,
+        "identifier": "dragonite",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Inner Focus",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Multiscale",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 91,
+          "attack": 134,
+          "defense": 95,
+          "sp_atk": 100,
+          "sp_def": 100,
+          "speed": 80,
+          "total": 600
+        },
+        "height_m": 2.2,
+        "weight_kg": 210.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10281,
+        "identifier": "dragonite-mega",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Multiscale",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 91,
+          "attack": 124,
+          "defense": 115,
+          "sp_atk": 145,
+          "sp_def": 125,
+          "speed": 100,
+          "total": 700
+        },
+        "height_m": 2.2,
+        "weight_kg": 290.0,
+        "display_name": "Mega Dragonite"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Heracronite",
+      "location": "Veteran Murphy, after his battle in Lostlorn Forest (Surf and Waterfall).",
+      "icon": "img/339172e79016fc50.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Heracross",
+      "species_id": 214,
+      "base_pokemon_slug": "heracross",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 60,
+        "defense": 40,
+        "sp_atk": 0,
+        "sp_def": 10,
+        "speed": -10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 214,
+        "identifier": "heracross",
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Swarm",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Guts",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Moxie",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 125,
+          "defense": 75,
+          "sp_atk": 40,
+          "sp_def": 95,
+          "speed": 85,
+          "total": 500
+        },
+        "height_m": 1.5,
+        "weight_kg": 54.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10047,
+        "identifier": "heracross-mega",
+        "types": [
+          "Bug",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Skill Link",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 185,
+          "defense": 115,
+          "sp_atk": 40,
+          "sp_def": 105,
+          "speed": 75,
+          "total": 600
+        },
+        "height_m": 1.7,
+        "weight_kg": 62.5,
+        "display_name": "Mega Heracross"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Lucarionite Z",
+      "location": "Victory Road.",
+      "icon": "img/6dc02cf830159314.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Lucario",
+      "species_id": 448,
+      "base_pokemon_slug": "lucario",
+      "stat_delta": {
+        "hp": 0,
+        "attack": -10,
+        "defense": 0,
+        "sp_atk": 49,
+        "sp_def": 0,
+        "speed": 61,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 448,
+        "identifier": "lucario",
+        "types": [
+          "Fighting",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Steadfast",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Inner Focus",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Justified",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 110,
+          "defense": 70,
+          "sp_atk": 115,
+          "sp_def": 70,
+          "speed": 90,
+          "total": 525
+        },
+        "height_m": 1.2,
+        "weight_kg": 54.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10310,
+        "identifier": "lucario-mega-z",
+        "types": [
+          "Fighting",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Aura Guard",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 100,
+          "defense": 70,
+          "sp_atk": 164,
+          "sp_def": 70,
+          "speed": 151,
+          "total": 625
+        },
+        "height_m": 1.3,
+        "weight_kg": 49.4,
+        "display_name": "Mega Lucario Z"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Machampite G",
+      "location": "Victory Road's ruins.",
+      "icon": "img/27c26fcb1385d947.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Machamp",
+      "species_id": 68,
+      "base_pokemon_slug": "machamp",
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Malamarite",
+      "location": "The Shadow Triad, after Ghetsis's battle in Giant Chasm.",
+      "icon": "img/af5a172e5e5083c1.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Malamar",
+      "species_id": 687,
+      "base_pokemon_slug": "malamar",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 0,
+        "sp_atk": 30,
+        "sp_def": 45,
+        "speed": 15,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 687,
+        "identifier": "malamar",
+        "types": [
+          "Dark",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Contrary",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Suction Cups",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Infiltrator",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 86,
+          "attack": 92,
+          "defense": 88,
+          "sp_atk": 68,
+          "sp_def": 75,
+          "speed": 73,
+          "total": 482
+        },
+        "height_m": 1.5,
+        "weight_kg": 47.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10297,
+        "identifier": "malamar-mega",
+        "types": [
+          "Dark",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Contrary",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 86,
+          "attack": 102,
+          "defense": 88,
+          "sp_atk": 98,
+          "sp_def": 120,
+          "speed": 88,
+          "total": 582
+        },
+        "height_m": 2.9,
+        "weight_kg": 69.8,
+        "display_name": "Mega Malamar"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Metagrossite",
+      "location": "Colress, after his battle on the Plasma Frigate.",
+      "icon": "img/734c4f282463b094.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Metagross",
+      "species_id": 376,
+      "base_pokemon_slug": "metagross",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 20,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 40,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 376,
+        "identifier": "metagross",
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Clear Body",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Light Metal",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 135,
+          "defense": 130,
+          "sp_atk": 95,
+          "sp_def": 90,
+          "speed": 70,
+          "total": 600
+        },
+        "height_m": 1.6,
+        "weight_kg": 550.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10076,
+        "identifier": "metagross-mega",
+        "types": [
+          "Steel",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 145,
+          "defense": 150,
+          "sp_atk": 105,
+          "sp_def": 110,
+          "speed": 110,
+          "total": 700
+        },
+        "height_m": 2.5,
+        "weight_kg": 942.9,
+        "display_name": "Mega Metagross"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Salamencite",
+      "location": "Victory Road.",
+      "icon": "img/4a200a40598f8144.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Salamence",
+      "species_id": 373,
+      "base_pokemon_slug": "salamence",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 10,
+        "defense": 50,
+        "sp_atk": 10,
+        "sp_def": 10,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 373,
+        "identifier": "salamence",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Intimidate",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Moxie",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 135,
+          "defense": 80,
+          "sp_atk": 110,
+          "sp_def": 80,
+          "speed": 100,
+          "total": 600
+        },
+        "height_m": 1.5,
+        "weight_kg": 102.6
+      },
+      "mega_form": {
+        "pokeapi_id": 10089,
+        "identifier": "salamence-mega",
+        "types": [
+          "Dragon",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Aerilate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 95,
+          "attack": 145,
+          "defense": 130,
+          "sp_atk": 120,
+          "sp_def": 90,
+          "speed": 120,
+          "total": 700
+        },
+        "height_m": 1.8,
+        "weight_kg": 112.6,
+        "display_name": "Mega Salamence"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Scraftinite",
+      "location": "Hugh, after your battle in Victory Road.",
+      "icon": "img/1c16ce7faaf27570.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Scrafty",
+      "species_id": 560,
+      "base_pokemon_slug": "scrafty",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 20,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 560,
+        "identifier": "scrafty",
+        "types": [
+          "Dark",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Shed Skin",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Moxie",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Intimidate",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 90,
+          "defense": 115,
+          "sp_atk": 45,
+          "sp_def": 115,
+          "speed": 58,
+          "total": 488
+        },
+        "height_m": 1.1,
+        "weight_kg": 30.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10289,
+        "identifier": "scrafty-mega",
+        "types": [
+          "Dark",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Intimidate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 65,
+          "attack": 130,
+          "defense": 135,
+          "sp_atk": 55,
+          "sp_def": 135,
+          "speed": 68,
+          "total": 588
+        },
+        "height_m": 1.1,
+        "weight_kg": 31.0,
+        "display_name": "Mega Scrafty"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Starminite",
+      "location": "Marlon, after his Gym battle.",
+      "icon": "img/b0ed5cda31d7fe20.png",
+      "badge": 8,
+      "badge_label": "8 badges",
+      "obtain_note": "after Marlon",
+      "species": "Starmie",
+      "species_id": 121,
+      "base_pokemon_slug": "starmie",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 25,
+        "defense": 20,
+        "sp_atk": 30,
+        "sp_def": 20,
+        "speed": 5,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 121,
+        "identifier": "starmie",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Illuminate",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Natural Cure",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Analytic",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 75,
+          "defense": 85,
+          "sp_atk": 100,
+          "sp_def": 85,
+          "speed": 115,
+          "total": 520
+        },
+        "height_m": 1.1,
+        "weight_kg": 80.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10280,
+        "identifier": "starmie-mega",
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Huge Power",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 60,
+          "attack": 100,
+          "defense": 105,
+          "sp_atk": 130,
+          "sp_def": 105,
+          "speed": 120,
+          "total": 620
+        },
+        "height_m": 2.3,
+        "weight_kg": 80.0,
+        "display_name": "Mega Starmie"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Aerodactylite",
+      "location": "Nacrene City's museum.",
+      "icon": "img/33d076c504040e3f.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Aerodactyl",
+      "species_id": 142,
+      "base_pokemon_slug": "aerodactyl",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 20,
+        "sp_atk": 10,
+        "sp_def": 20,
+        "speed": 20,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 142,
+        "identifier": "aerodactyl",
+        "types": [
+          "Rock",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Rock Head",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Pressure",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Unnerve",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 105,
+          "defense": 65,
+          "sp_atk": 60,
+          "sp_def": 75,
+          "speed": 130,
+          "total": 515
+        },
+        "height_m": 1.8,
+        "weight_kg": 59.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10042,
+        "identifier": "aerodactyl-mega",
+        "types": [
+          "Rock",
+          "Flying"
+        ],
+        "abilities": [
+          {
+            "name": "Tough Claws",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 135,
+          "defense": 85,
+          "sp_atk": 70,
+          "sp_def": 95,
+          "speed": 150,
+          "total": 615
+        },
+        "height_m": 2.1,
+        "weight_kg": 79.0,
+        "display_name": "Mega Aerodactyl"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Baxcalibrite",
+      "location": "Mt. Silver.",
+      "icon": "img/7e947eb64303e534.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Baxcalibur",
+      "species_id": 998,
+      "base_pokemon_slug": "baxcalibur",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 25,
+        "sp_atk": 30,
+        "sp_def": 15,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 998,
+        "identifier": "baxcalibur",
+        "types": [
+          "Dragon",
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Thermal Exchange",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Ice Body",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 115,
+          "attack": 145,
+          "defense": 92,
+          "sp_atk": 75,
+          "sp_def": 86,
+          "speed": 87,
+          "total": 600
+        },
+        "height_m": 2.1,
+        "weight_kg": 210.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10325,
+        "identifier": "baxcalibur-mega",
+        "types": [
+          "Dragon",
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Thermal Exchange",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 115,
+          "attack": 175,
+          "defense": 117,
+          "sp_atk": 105,
+          "sp_def": 101,
+          "speed": 87,
+          "total": 700
+        },
+        "height_m": 2.1,
+        "weight_kg": 315.0,
+        "display_name": "Mega Baxcalibur"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Crabominite",
+      "location": "Brycen, after his battle in the old Icirrus Gym.",
+      "icon": "img/31ab635db24369bb.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Crabominable",
+      "species_id": 740,
+      "base_pokemon_slug": "crabominable",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 25,
+        "defense": 45,
+        "sp_atk": 0,
+        "sp_def": 40,
+        "speed": -10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 740,
+        "identifier": "crabominable",
+        "types": [
+          "Fighting",
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Hyper Cutter",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Iron Fist",
+            "hidden": false,
+            "slot": 2
+          },
+          {
+            "name": "Anger Point",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 97,
+          "attack": 132,
+          "defense": 77,
+          "sp_atk": 62,
+          "sp_def": 67,
+          "speed": 43,
+          "total": 478
+        },
+        "height_m": 1.7,
+        "weight_kg": 180.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10315,
+        "identifier": "crabominable-mega",
+        "types": [
+          "Fighting",
+          "Ice"
+        ],
+        "abilities": [
+          {
+            "name": "Iron Fist",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 97,
+          "attack": 157,
+          "defense": 122,
+          "sp_atk": 62,
+          "sp_def": 107,
+          "speed": 33,
+          "total": 578
+        },
+        "height_m": 2.6,
+        "weight_kg": 252.8,
+        "display_name": "Mega Crabominable"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Darkranite",
+      "location": "Strange House, the Lunar Wing's room.",
+      "icon": "img/02e87fe03eb22baf.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Darkrai",
+      "species_id": 491,
+      "base_pokemon_slug": "darkrai",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 40,
+        "sp_atk": 30,
+        "sp_def": 40,
+        "speed": -40,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 491,
+        "identifier": "darkrai",
+        "types": [
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Bad Dreams",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 70,
+          "attack": 90,
+          "defense": 90,
+          "sp_atk": 135,
+          "sp_def": 90,
+          "speed": 125,
+          "total": 600
+        },
+        "height_m": 1.5,
+        "weight_kg": 50.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10312,
+        "identifier": "darkrai-mega",
+        "types": [
+          "Dark"
+        ],
+        "abilities": [],
+        "base_stats": {
+          "hp": 70,
+          "attack": 120,
+          "defense": 130,
+          "sp_atk": 165,
+          "sp_def": 130,
+          "speed": 85,
+          "total": 700
+        },
+        "height_m": 3.0,
+        "weight_kg": 240.0,
+        "display_name": "Mega Darkrai"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Diancite",
+      "location": "Victory Road, beside Diancie.",
+      "icon": "img/3e5926c6a3e6baac.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Diancie",
+      "species_id": 719,
+      "base_pokemon_slug": "diancie",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 60,
+        "defense": -40,
+        "sp_atk": 60,
+        "sp_def": -40,
+        "speed": 60,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 719,
+        "identifier": "diancie",
+        "types": [
+          "Rock",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Clear Body",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 50,
+          "attack": 100,
+          "defense": 150,
+          "sp_atk": 100,
+          "sp_def": 150,
+          "speed": 50,
+          "total": 600
+        },
+        "height_m": 0.7,
+        "weight_kg": 8.8
+      },
+      "mega_form": {
+        "pokeapi_id": 10075,
+        "identifier": "diancie-mega",
+        "types": [
+          "Rock",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Magic Bounce",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 50,
+          "attack": 160,
+          "defense": 110,
+          "sp_atk": 160,
+          "sp_def": 110,
+          "speed": 110,
+          "total": 700
+        },
+        "height_m": 1.1,
+        "weight_kg": 27.8,
+        "display_name": "Mega Diancie"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Floettite",
+      "location": "AZ in Ecruteak City, after his battle (with Ho-Oh following you).",
+      "icon": "img/babb86c88d970c7a.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Floette",
+      "species_id": 670,
+      "base_pokemon_slug": "floette",
+      "stat_delta": {
+        "hp": 20,
+        "attack": 40,
+        "defense": 40,
+        "sp_atk": 80,
+        "sp_def": 50,
+        "speed": 50,
+        "total": 280
+      },
+      "base_form": {
+        "pokeapi_id": 670,
+        "identifier": "floette",
+        "types": [
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Flower Veil",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Symbiosis",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 54,
+          "attack": 45,
+          "defense": 47,
+          "sp_atk": 75,
+          "sp_def": 98,
+          "speed": 52,
+          "total": 371
+        },
+        "height_m": 0.2,
+        "weight_kg": 0.9
+      },
+      "mega_form": {
+        "pokeapi_id": 10296,
+        "identifier": "floette-mega",
+        "types": [
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Fairy Aura",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 74,
+          "attack": 85,
+          "defense": 87,
+          "sp_atk": 155,
+          "sp_def": 148,
+          "speed": 102,
+          "total": 651
+        },
+        "height_m": 0.2,
+        "weight_kg": 100.8,
+        "display_name": "Mega Floette"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Garchompite Z",
+      "location": "Cynthia, after your first battle at her villa in Undella Town.",
+      "icon": "img/e13f52e5b136144e.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Garchomp",
+      "species_id": 445,
+      "base_pokemon_slug": "garchomp",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 0,
+        "defense": -10,
+        "sp_atk": 61,
+        "sp_def": 0,
+        "speed": 49,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 445,
+        "identifier": "garchomp",
+        "types": [
+          "Dragon",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Veil",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Rough Skin",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 108,
+          "attack": 130,
+          "defense": 95,
+          "sp_atk": 80,
+          "sp_def": 85,
+          "speed": 102,
+          "total": 600
+        },
+        "height_m": 1.9,
+        "weight_kg": 95.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10309,
+        "identifier": "garchomp-mega-z",
+        "types": [
+          "Dragon"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 108,
+          "attack": 130,
+          "defense": 85,
+          "sp_atk": 141,
+          "sp_def": 85,
+          "speed": 151,
+          "total": 700
+        },
+        "height_m": 1.9,
+        "weight_kg": 99.0,
+        "display_name": "Mega Garchomp Z"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Heatranite",
+      "location": "Reversal Mountain, beside Heatran.",
+      "icon": "img/54d46f2ff3fb360b.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Heatran",
+      "species_id": 485,
+      "base_pokemon_slug": "heatran",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 0,
+        "sp_atk": 45,
+        "sp_def": 35,
+        "speed": -10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 485,
+        "identifier": "heatran",
+        "types": [
+          "Fire",
+          "Steel"
+        ],
+        "abilities": [
+          {
+            "name": "Flash Fire",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Flame Body",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 91,
+          "attack": 90,
+          "defense": 106,
+          "sp_atk": 130,
+          "sp_def": 106,
+          "speed": 77,
+          "total": 600
+        },
+        "height_m": 1.7,
+        "weight_kg": 430.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10311,
+        "identifier": "heatran-mega",
+        "types": [
+          "Fire",
+          "Steel"
+        ],
+        "abilities": [],
+        "base_stats": {
+          "hp": 91,
+          "attack": 120,
+          "defense": 106,
+          "sp_atk": 175,
+          "sp_def": 141,
+          "speed": 67,
+          "total": 700
+        },
+        "height_m": 2.8,
+        "weight_kg": 570.0,
+        "display_name": "Mega Heatran"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Latiasite",
+      "location": "Steven, in Nacrene's museum, while Latias follows you.",
+      "icon": "img/8c1c00ea6715bd11.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Latias",
+      "species_id": 380,
+      "base_pokemon_slug": "latias",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 20,
+        "defense": 30,
+        "sp_atk": 30,
+        "sp_def": 20,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 380,
+        "identifier": "latias",
+        "types": [
+          "Dragon",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 80,
+          "defense": 90,
+          "sp_atk": 110,
+          "sp_def": 130,
+          "speed": 110,
+          "total": 600
+        },
+        "height_m": 1.4,
+        "weight_kg": 40.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10062,
+        "identifier": "latias-mega",
+        "types": [
+          "Dragon",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 100,
+          "defense": 120,
+          "sp_atk": 140,
+          "sp_def": 150,
+          "speed": 110,
+          "total": 700
+        },
+        "height_m": 1.8,
+        "weight_kg": 52.0,
+        "display_name": "Mega Latias"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Latiosite",
+      "location": "Steven, in Nacrene's museum, while Latios follows you.",
+      "icon": "img/0bca4f004d3797e5.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Latios",
+      "species_id": 381,
+      "base_pokemon_slug": "latios",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": 20,
+        "sp_atk": 30,
+        "sp_def": 10,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 381,
+        "identifier": "latios",
+        "types": [
+          "Dragon",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 90,
+          "defense": 80,
+          "sp_atk": 130,
+          "sp_def": 110,
+          "speed": 110,
+          "total": 600
+        },
+        "height_m": 2.0,
+        "weight_kg": 60.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10063,
+        "identifier": "latios-mega",
+        "types": [
+          "Dragon",
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Levitate",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 130,
+          "defense": 100,
+          "sp_atk": 160,
+          "sp_def": 120,
+          "speed": 110,
+          "total": 700
+        },
+        "height_m": 2.3,
+        "weight_kg": 70.0,
+        "display_name": "Mega Latios"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Magearnite",
+      "location": "Plasma Frigate, beside Magearna.",
+      "icon": "img/c406293fff0f5213.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Magearna",
+      "species_id": 801,
+      "base_pokemon_slug": null,
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 0,
+        "sp_atk": 40,
+        "sp_def": 0,
+        "speed": 30,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 801,
+        "identifier": "magearna",
+        "types": [
+          "Steel",
+          "Fairy"
+        ],
+        "abilities": [
+          {
+            "name": "Soul-Heart",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 80,
+          "attack": 95,
+          "defense": 115,
+          "sp_atk": 130,
+          "sp_def": 115,
+          "speed": 65,
+          "total": 600
+        },
+        "height_m": 1.0,
+        "weight_kg": 80.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10317,
+        "identifier": "magearna-mega",
+        "types": [
+          "Steel",
+          "Fairy"
+        ],
+        "abilities": [],
+        "base_stats": {
+          "hp": 80,
+          "attack": 125,
+          "defense": 115,
+          "sp_atk": 170,
+          "sp_def": 115,
+          "speed": 95,
+          "total": 700
+        },
+        "height_m": 1.3,
+        "weight_kg": 248.1,
+        "display_name": "Mega Magearna"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Mewtwonite X",
+      "location": "Wellspring Cave, lower floor.",
+      "icon": "img/218573c38dfe4f0b.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Mewtwo",
+      "species_id": 150,
+      "base_pokemon_slug": "mewtwo",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 80,
+        "defense": 10,
+        "sp_atk": 0,
+        "sp_def": 10,
+        "speed": 0,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 150,
+        "identifier": "mewtwo",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Pressure",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Unnerve",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 106,
+          "attack": 110,
+          "defense": 90,
+          "sp_atk": 154,
+          "sp_def": 90,
+          "speed": 130,
+          "total": 680
+        },
+        "height_m": 2.0,
+        "weight_kg": 122.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10043,
+        "identifier": "mewtwo-mega-x",
+        "types": [
+          "Psychic",
+          "Fighting"
+        ],
+        "abilities": [
+          {
+            "name": "Steadfast",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 106,
+          "attack": 190,
+          "defense": 100,
+          "sp_atk": 154,
+          "sp_def": 100,
+          "speed": 130,
+          "total": 780
+        },
+        "height_m": 2.3,
+        "weight_kg": 127.0,
+        "display_name": "Mega Mewtwo X"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Mewtwonite Y",
+      "location": "Wellspring Cave, lower floor.",
+      "icon": "img/79a2b7e0d74d4616.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Mewtwo",
+      "species_id": 150,
+      "base_pokemon_slug": "mewtwo",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 40,
+        "defense": -20,
+        "sp_atk": 40,
+        "sp_def": 30,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 150,
+        "identifier": "mewtwo",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Pressure",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Unnerve",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 106,
+          "attack": 110,
+          "defense": 90,
+          "sp_atk": 154,
+          "sp_def": 90,
+          "speed": 130,
+          "total": 680
+        },
+        "height_m": 2.0,
+        "weight_kg": 122.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10044,
+        "identifier": "mewtwo-mega-y",
+        "types": [
+          "Psychic"
+        ],
+        "abilities": [
+          {
+            "name": "Insomnia",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 106,
+          "attack": 150,
+          "defense": 70,
+          "sp_atk": 194,
+          "sp_def": 120,
+          "speed": 140,
+          "total": 780
+        },
+        "height_m": 1.5,
+        "weight_kg": 33.0,
+        "display_name": "Mega Mewtwo Y"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Terapagosite",
+      "location": "Mt. Silver 1F's side chamber, where Terapagos slept, once it's caught.",
+      "icon": "img/cd6025a968e6db16.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Terapagos",
+      "species_id": 1024,
+      "base_pokemon_slug": null,
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Tyranitarite",
+      "location": "Mt. Silver 1F, behind a shiny Tyranitar.",
+      "icon": "img/7ee453f41519e643.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Tyranitar",
+      "species_id": 248,
+      "base_pokemon_slug": "tyranitar",
+      "stat_delta": {
+        "hp": 0,
+        "attack": 30,
+        "defense": 40,
+        "sp_atk": 0,
+        "sp_def": 20,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 248,
+        "identifier": "tyranitar",
+        "types": [
+          "Rock",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Stream",
+            "hidden": false,
+            "slot": 1
+          },
+          {
+            "name": "Unnerve",
+            "hidden": true,
+            "slot": 3
+          }
+        ],
+        "base_stats": {
+          "hp": 100,
+          "attack": 134,
+          "defense": 110,
+          "sp_atk": 95,
+          "sp_def": 100,
+          "speed": 61,
+          "total": 600
+        },
+        "height_m": 2.0,
+        "weight_kg": 202.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10049,
+        "identifier": "tyranitar-mega",
+        "types": [
+          "Rock",
+          "Dark"
+        ],
+        "abilities": [
+          {
+            "name": "Sand Stream",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 100,
+          "attack": 164,
+          "defense": 150,
+          "sp_atk": 95,
+          "sp_def": 120,
+          "speed": 71,
+          "total": 700
+        },
+        "height_m": 2.5,
+        "weight_kg": 255.0,
+        "display_name": "Mega Tyranitar"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Ultranecrozium Z",
+      "location": "Lillie, in Juniper's lab, with Dusk Mane or Dawn Wings Necrozma following you.",
+      "icon": "img/8b2b8ef48720b104.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Necrozma",
+      "species_id": 800,
+      "base_pokemon_slug": null,
+      "mega_form": null,
+      "is_custom": true,
+      "note": "Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer docs."
+    },
+    {
+      "stone": "Zeraorite",
+      "location": "Pinwheel Forest, beside Zeraora.",
+      "icon": "img/458db1aa50533d32.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Zeraora",
+      "species_id": 807,
+      "base_pokemon_slug": null,
+      "stat_delta": {
+        "hp": 0,
+        "attack": 45,
+        "defense": 0,
+        "sp_atk": 45,
+        "sp_def": 0,
+        "speed": 10,
+        "total": 100
+      },
+      "base_form": {
+        "pokeapi_id": 807,
+        "identifier": "zeraora",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [
+          {
+            "name": "Volt Absorb",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 88,
+          "attack": 112,
+          "defense": 75,
+          "sp_atk": 102,
+          "sp_def": 80,
+          "speed": 143,
+          "total": 600
+        },
+        "height_m": 1.5,
+        "weight_kg": 44.5
+      },
+      "mega_form": {
+        "pokeapi_id": 10319,
+        "identifier": "zeraora-mega",
+        "types": [
+          "Electric"
+        ],
+        "abilities": [],
+        "base_stats": {
+          "hp": 88,
+          "attack": 157,
+          "defense": 75,
+          "sp_atk": 147,
+          "sp_def": 80,
+          "speed": 153,
+          "total": 700
+        },
+        "height_m": 1.5,
+        "weight_kg": 44.5,
+        "display_name": "Mega Zeraora"
+      },
+      "is_custom": false
+    },
+    {
+      "stone": "Zygardite",
+      "location": "Dragon's Den, beside Zygarde.",
+      "icon": "img/c17f088124b6b52c.png",
+      "badge": null,
+      "badge_label": "After the Champion",
+      "obtain_note": "",
+      "species": "Zygarde",
+      "species_id": 718,
+      "base_pokemon_slug": "zygarde",
+      "stat_delta": {
+        "hp": 108,
+        "attack": -30,
+        "defense": -30,
+        "sp_atk": 135,
+        "sp_def": -10,
+        "speed": 5,
+        "total": 178
+      },
+      "base_form": {
+        "pokeapi_id": 718,
+        "identifier": "zygarde-50",
+        "types": [
+          "Dragon",
+          "Ground"
+        ],
+        "abilities": [
+          {
+            "name": "Aura Break",
+            "hidden": false,
+            "slot": 1
+          }
+        ],
+        "base_stats": {
+          "hp": 108,
+          "attack": 100,
+          "defense": 121,
+          "sp_atk": 81,
+          "sp_def": 95,
+          "speed": 95,
+          "total": 600
+        },
+        "height_m": 5.0,
+        "weight_kg": 305.0
+      },
+      "mega_form": {
+        "pokeapi_id": 10301,
+        "identifier": "zygarde-mega",
+        "types": [
+          "Dragon",
+          "Ground"
+        ],
+        "abilities": [],
+        "base_stats": {
+          "hp": 216,
+          "attack": 70,
+          "defense": 91,
+          "sp_atk": 216,
+          "sp_def": 85,
+          "speed": 100,
+          "total": 778
+        },
+        "height_m": 7.7,
+        "weight_kg": 610.0,
+        "display_name": "Mega Zygarde"
+      },
+      "is_custom": false
+    }
+  ]
+}

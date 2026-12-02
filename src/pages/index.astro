@@ -1,0 +1,108 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { pokemon, regions, encounters, meta, phaseLabels } from "../lib/data";
+import { pageTitle, pageDescription } from "../lib/seo";
+
+const phaseBreakdown = meta.phase_breakdown || {};
+const totalEncounters = meta.stats.encounters;
+const totalRegions = meta.stats.regions;
+const totalPokemon = meta.stats.total_pokemon;
+---
+
+<BaseLayout
+  title={pageTitle("Complete Guide: All Pokémon, Routes & Updates")}
+  description={pageDescription(
+    `Boundless Black 2 — Unova + Johto rom hack. ${totalPokemon} Pokémon, ${totalRegions} regions, ${totalEncounters} wild encounters. Updated for ${meta.data_version}.`
+  )}
+>
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-4 pt-12 pb-8">
+    <div class="text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-3">
+        <span class="text-dark-accent">Boundless</span> Black 2
+        <span class="block text-dark-muted text-xl md:text-2xl font-normal mt-2">Complete Guide</span>
+      </h1>
+      <p class="text-dark-muted max-w-2xl mx-auto">
+        Every Pokémon, every route, every encounter. The definitive data reference for the
+        Boundless Black 2 rom hack — Unova + Johto, modern mechanics, all
+        <strong class="text-dark-text"> {totalPokemon} Pokémon</strong>.
+      </p>
+      <p class="text-xs text-dark-muted mt-2">
+        Data version: {meta.data_version} · Generated {new Date(meta.generated_at).toISOString().slice(0, 10)}
+      </p>
+    </div>
+  </section>
+
+  <!-- Quick Stats -->
+  <section class="max-w-6xl mx-auto px-4 pb-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <a href="/pokedex/" class="bg-dark-card rounded-xl border border-dark-border p-5 text-center hover:border-dark-accent/50 transition-colors">
+        <div class="text-3xl font-extrabold text-dark-accent">{totalPokemon}</div>
+        <div class="text-sm text-dark-muted mt-1">Pokémon</div>
+      </a>
+      <a href="/routes/" class="bg-dark-card rounded-xl border border-dark-border p-5 text-center hover:border-dark-accent/50 transition-colors">
+        <div class="text-3xl font-extrabold text-dark-accent">{totalRegions}</div>
+        <div class="text-sm text-dark-muted mt-1">Regions</div>
+      </a>
+      <div class="bg-dark-card rounded-xl border border-dark-border p-5 text-center">
+        <div class="text-3xl font-extrabold text-dark-accent">{totalEncounters}</div>
+        <div class="text-sm text-dark-muted mt-1">Wild Encounters</div>
+      </div>
+      <a href="/patch/" class="bg-dark-card rounded-xl border border-dark-border p-5 text-center hover:border-dark-accent/50 transition-colors">
+        <div class="text-3xl font-extrabold text-dark-accent">{meta.data_version}</div>
+        <div class="text-sm text-dark-muted mt-1">Latest Version</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Phase Breakdown -->
+  <section class="max-w-6xl mx-auto px-4 pb-12">
+    <h2 class="text-xl font-bold mb-4">Regions by Game Stage</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      {Object.entries(phaseBreakdown).map(([key, data]) => (
+        <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+          <h3 class="font-bold text-dark-text mb-2">{phaseLabels[key] || key}</h3>
+          <div class="text-sm text-dark-muted">
+            <span class="font-bold text-dark-text">{data.regions}</span> regions ·{" "}
+            <span class="font-bold text-dark-text">{data.encounters}</span> encounters
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="max-w-6xl mx-auto px-4 pb-12">
+    <h2 class="text-xl font-bold mb-4">Quick Links</h2>
+    <div class="grid md:grid-cols-3 gap-4">
+      <a href="/pokedex/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">📖 Pokédex</h3>
+        <p class="text-sm text-dark-muted">Browse every Pokémon with stats, types, abilities, moves and where to catch them.</p>
+      </a>
+      <a href="/routes/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">🗺️ Routes</h3>
+        <p class="text-sm text-dark-muted">Every route, cave and city with full encounter tables, rates and level ranges.</p>
+      </a>
+      <a href="/mega-evolution/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">💎 Mega Evolution</h3>
+        <p class="text-sm text-dark-muted">All Mega Stones with locations, Mega forms, types and stat boosts.</p>
+      </a>
+      <a href="/evolutions/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">🔗 Evolution Chains</h3>
+        <p class="text-sm text-dark-muted">Every evolution line with levels, stones and special conditions.</p>
+      </a>
+      <a href="/legendaries/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">✨ Legendaries</h3>
+        <p class="text-sm text-dark-muted">All Legendary and Mythical Pokémon with stats and locations.</p>
+      </a>
+      <a href="/regional-forms/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">🌍 Regional Forms</h3>
+        <p class="text-sm text-dark-muted">Alolan, Galarian, Hisuian and Paldean variants with their own stats.</p>
+      </a>
+      <a href="/patch/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">📝 Patch Notes</h3>
+        <p class="text-sm text-dark-muted">Version history and what changed in each game update.</p>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

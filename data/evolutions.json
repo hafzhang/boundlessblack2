@@ -1,0 +1,8651 @@
+{
+  "generated_at": null,
+  "source": "PokeAPI evolution data (species level)",
+  "chains": {
+    "2": {
+      "species_id": 2,
+      "name": "Ivysaur",
+      "evolves_from": 1,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 3,
+          "name": "Venusaur",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "3": {
+      "species_id": 3,
+      "name": "Venusaur",
+      "evolves_from": 2,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "5": {
+      "species_id": 5,
+      "name": "Charmeleon",
+      "evolves_from": 4,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 6,
+          "name": "Charizard",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "6": {
+      "species_id": 6,
+      "name": "Charizard",
+      "evolves_from": 5,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "8": {
+      "species_id": 8,
+      "name": "Wartortle",
+      "evolves_from": 7,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 9,
+          "name": "Blastoise",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "9": {
+      "species_id": 9,
+      "name": "Blastoise",
+      "evolves_from": 8,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "11": {
+      "species_id": 11,
+      "name": "Metapod",
+      "evolves_from": 10,
+      "method": "Level 7",
+      "evolves_to": [
+        {
+          "species_id": 12,
+          "name": "Butterfree",
+          "method": "Level 10"
+        }
+      ]
+    },
+    "12": {
+      "species_id": 12,
+      "name": "Butterfree",
+      "evolves_from": 11,
+      "method": "Level 10",
+      "evolves_to": []
+    },
+    "14": {
+      "species_id": 14,
+      "name": "Kakuna",
+      "evolves_from": 13,
+      "method": "Level 7",
+      "evolves_to": [
+        {
+          "species_id": 15,
+          "name": "Beedrill",
+          "method": "Level 10"
+        }
+      ]
+    },
+    "15": {
+      "species_id": 15,
+      "name": "Beedrill",
+      "evolves_from": 14,
+      "method": "Level 10",
+      "evolves_to": []
+    },
+    "17": {
+      "species_id": 17,
+      "name": "Pidgeotto",
+      "evolves_from": 16,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 18,
+          "name": "Pidgeot",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "18": {
+      "species_id": 18,
+      "name": "Pidgeot",
+      "evolves_from": 17,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "20": {
+      "species_id": 20,
+      "name": "Raticate",
+      "evolves_from": 19,
+      "method": "Level 20 at night",
+      "evolves_to": []
+    },
+    "22": {
+      "species_id": 22,
+      "name": "Fearow",
+      "evolves_from": 21,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "24": {
+      "species_id": 24,
+      "name": "Arbok",
+      "evolves_from": 23,
+      "method": "Level 22",
+      "evolves_to": []
+    },
+    "25": {
+      "species_id": 25,
+      "name": "Pikachu",
+      "evolves_from": 172,
+      "method": "Level up with friendship ≥220",
+      "evolves_to": [
+        {
+          "species_id": 26,
+          "name": "Raichu",
+          "method": "Use Thunder Stone"
+        }
+      ]
+    },
+    "26": {
+      "species_id": 26,
+      "name": "Raichu",
+      "evolves_from": 25,
+      "method": "Use Thunder Stone",
+      "evolves_to": []
+    },
+    "28": {
+      "species_id": 28,
+      "name": "Sandslash",
+      "evolves_from": 27,
+      "method": "Use Ice Stone",
+      "evolves_to": []
+    },
+    "30": {
+      "species_id": 30,
+      "name": "Nidorina",
+      "evolves_from": 29,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 31,
+          "name": "Nidoqueen",
+          "method": "Use Moon Stone"
+        }
+      ]
+    },
+    "31": {
+      "species_id": 31,
+      "name": "Nidoqueen",
+      "evolves_from": 30,
+      "method": "Use Moon Stone",
+      "evolves_to": []
+    },
+    "33": {
+      "species_id": 33,
+      "name": "Nidorino",
+      "evolves_from": 32,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 34,
+          "name": "Nidoking",
+          "method": "Use Moon Stone"
+        }
+      ]
+    },
+    "34": {
+      "species_id": 34,
+      "name": "Nidoking",
+      "evolves_from": 33,
+      "method": "Use Moon Stone",
+      "evolves_to": []
+    },
+    "35": {
+      "species_id": 35,
+      "name": "Clefairy",
+      "evolves_from": 173,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": [
+        {
+          "species_id": 36,
+          "name": "Clefable",
+          "method": "Use Moon Stone"
+        }
+      ]
+    },
+    "36": {
+      "species_id": 36,
+      "name": "Clefable",
+      "evolves_from": 35,
+      "method": "Use Moon Stone",
+      "evolves_to": []
+    },
+    "38": {
+      "species_id": 38,
+      "name": "Ninetales",
+      "evolves_from": 37,
+      "method": "Use Ice Stone",
+      "evolves_to": []
+    },
+    "39": {
+      "species_id": 39,
+      "name": "Jigglypuff",
+      "evolves_from": 174,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": [
+        {
+          "species_id": 40,
+          "name": "Wigglytuff",
+          "method": "Use Moon Stone"
+        }
+      ]
+    },
+    "40": {
+      "species_id": 40,
+      "name": "Wigglytuff",
+      "evolves_from": 39,
+      "method": "Use Moon Stone",
+      "evolves_to": []
+    },
+    "42": {
+      "species_id": 42,
+      "name": "Golbat",
+      "evolves_from": 41,
+      "method": "Level 22",
+      "evolves_to": [
+        {
+          "species_id": 169,
+          "name": "Crobat",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "44": {
+      "species_id": 44,
+      "name": "Gloom",
+      "evolves_from": 43,
+      "method": "Level 21",
+      "evolves_to": [
+        {
+          "species_id": 45,
+          "name": "Vileplume",
+          "method": "Use Leaf Stone"
+        },
+        {
+          "species_id": 182,
+          "name": "Bellossom",
+          "method": "Use Sun Stone"
+        }
+      ]
+    },
+    "45": {
+      "species_id": 45,
+      "name": "Vileplume",
+      "evolves_from": 44,
+      "method": "Use Leaf Stone",
+      "evolves_to": []
+    },
+    "47": {
+      "species_id": 47,
+      "name": "Parasect",
+      "evolves_from": 46,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "49": {
+      "species_id": 49,
+      "name": "Venomoth",
+      "evolves_from": 48,
+      "method": "Level 31",
+      "evolves_to": []
+    },
+    "51": {
+      "species_id": 51,
+      "name": "Dugtrio",
+      "evolves_from": 50,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "53": {
+      "species_id": 53,
+      "name": "Persian",
+      "evolves_from": 52,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "55": {
+      "species_id": 55,
+      "name": "Golduck",
+      "evolves_from": 54,
+      "method": "Level 33",
+      "evolves_to": []
+    },
+    "57": {
+      "species_id": 57,
+      "name": "Primeape",
+      "evolves_from": 56,
+      "method": "Level 28",
+      "evolves_to": [
+        {
+          "species_id": 979,
+          "name": "Annihilape",
+          "method": "Use move"
+        }
+      ]
+    },
+    "59": {
+      "species_id": 59,
+      "name": "Arcanine",
+      "evolves_from": 58,
+      "method": "Use Fire Stone",
+      "evolves_to": []
+    },
+    "61": {
+      "species_id": 61,
+      "name": "Poliwhirl",
+      "evolves_from": 60,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 62,
+          "name": "Poliwrath",
+          "method": "Use Water Stone"
+        },
+        {
+          "species_id": 186,
+          "name": "Politoed",
+          "method": "Trade holding King’s Rock"
+        }
+      ]
+    },
+    "62": {
+      "species_id": 62,
+      "name": "Poliwrath",
+      "evolves_from": 61,
+      "method": "Use Water Stone",
+      "evolves_to": []
+    },
+    "64": {
+      "species_id": 64,
+      "name": "Kadabra",
+      "evolves_from": 63,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 65,
+          "name": "Alakazam",
+          "method": "Use Linking Cord"
+        }
+      ]
+    },
+    "65": {
+      "species_id": 65,
+      "name": "Alakazam",
+      "evolves_from": 64,
+      "method": "Use Linking Cord",
+      "evolves_to": []
+    },
+    "67": {
+      "species_id": 67,
+      "name": "Machoke",
+      "evolves_from": 66,
+      "method": "Level 28",
+      "evolves_to": [
+        {
+          "species_id": 68,
+          "name": "Machamp",
+          "method": "Use Linking Cord"
+        }
+      ]
+    },
+    "68": {
+      "species_id": 68,
+      "name": "Machamp",
+      "evolves_from": 67,
+      "method": "Use Linking Cord",
+      "evolves_to": []
+    },
+    "70": {
+      "species_id": 70,
+      "name": "Weepinbell",
+      "evolves_from": 69,
+      "method": "Level 21",
+      "evolves_to": [
+        {
+          "species_id": 71,
+          "name": "Victreebel",
+          "method": "Use Leaf Stone"
+        }
+      ]
+    },
+    "71": {
+      "species_id": 71,
+      "name": "Victreebel",
+      "evolves_from": 70,
+      "method": "Use Leaf Stone",
+      "evolves_to": []
+    },
+    "73": {
+      "species_id": 73,
+      "name": "Tentacruel",
+      "evolves_from": 72,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "75": {
+      "species_id": 75,
+      "name": "Graveler",
+      "evolves_from": 74,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 76,
+          "name": "Golem",
+          "method": "Use Linking Cord"
+        }
+      ]
+    },
+    "76": {
+      "species_id": 76,
+      "name": "Golem",
+      "evolves_from": 75,
+      "method": "Use Linking Cord",
+      "evolves_to": []
+    },
+    "78": {
+      "species_id": 78,
+      "name": "Rapidash",
+      "evolves_from": 77,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "80": {
+      "species_id": 80,
+      "name": "Slowbro",
+      "evolves_from": 79,
+      "method": "Use Galarica Cuff",
+      "evolves_to": []
+    },
+    "82": {
+      "species_id": 82,
+      "name": "Magneton",
+      "evolves_from": 81,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 462,
+          "name": "Magnezone",
+          "method": "Level up at a specific location"
+        }
+      ]
+    },
+    "85": {
+      "species_id": 85,
+      "name": "Dodrio",
+      "evolves_from": 84,
+      "method": "Level 31",
+      "evolves_to": []
+    },
+    "87": {
+      "species_id": 87,
+      "name": "Dewgong",
+      "evolves_from": 86,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "89": {
+      "species_id": 89,
+      "name": "Muk",
+      "evolves_from": 88,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "91": {
+      "species_id": 91,
+      "name": "Cloyster",
+      "evolves_from": 90,
+      "method": "Use Water Stone",
+      "evolves_to": []
+    },
+    "93": {
+      "species_id": 93,
+      "name": "Haunter",
+      "evolves_from": 92,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 94,
+          "name": "Gengar",
+          "method": "Use Linking Cord"
+        }
+      ]
+    },
+    "94": {
+      "species_id": 94,
+      "name": "Gengar",
+      "evolves_from": 93,
+      "method": "Use Linking Cord",
+      "evolves_to": []
+    },
+    "97": {
+      "species_id": 97,
+      "name": "Hypno",
+      "evolves_from": 96,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "99": {
+      "species_id": 99,
+      "name": "Kingler",
+      "evolves_from": 98,
+      "method": "Level 28",
+      "evolves_to": []
+    },
+    "101": {
+      "species_id": 101,
+      "name": "Electrode",
+      "evolves_from": 100,
+      "method": "Use Leaf Stone",
+      "evolves_to": []
+    },
+    "103": {
+      "species_id": 103,
+      "name": "Exeggutor",
+      "evolves_from": 102,
+      "method": "Use Leaf Stone",
+      "evolves_to": []
+    },
+    "105": {
+      "species_id": 105,
+      "name": "Marowak",
+      "evolves_from": 104,
+      "method": "Level 28 at night",
+      "evolves_to": []
+    },
+    "106": {
+      "species_id": 106,
+      "name": "Hitmonlee",
+      "evolves_from": 236,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "107": {
+      "species_id": 107,
+      "name": "Hitmonchan",
+      "evolves_from": 236,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "110": {
+      "species_id": 110,
+      "name": "Weezing",
+      "evolves_from": 109,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "112": {
+      "species_id": 112,
+      "name": "Rhydon",
+      "evolves_from": 111,
+      "method": "Level 42",
+      "evolves_to": [
+        {
+          "species_id": 464,
+          "name": "Rhyperior",
+          "method": "Use Protector"
+        }
+      ]
+    },
+    "113": {
+      "species_id": 113,
+      "name": "Chansey",
+      "evolves_from": 440,
+      "method": "Use Oval Stone",
+      "evolves_to": [
+        {
+          "species_id": 242,
+          "name": "Blissey",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "117": {
+      "species_id": 117,
+      "name": "Seadra",
+      "evolves_from": 116,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 230,
+          "name": "Kingdra",
+          "method": "Trade holding Dragon Scale"
+        }
+      ]
+    },
+    "119": {
+      "species_id": 119,
+      "name": "Seaking",
+      "evolves_from": 118,
+      "method": "Level 33",
+      "evolves_to": []
+    },
+    "121": {
+      "species_id": 121,
+      "name": "Starmie",
+      "evolves_from": 120,
+      "method": "Use Water Stone",
+      "evolves_to": []
+    },
+    "122": {
+      "species_id": 122,
+      "name": "Mr. Mime",
+      "evolves_from": 439,
+      "method": "Level up knowing a specific move",
+      "evolves_to": [
+        {
+          "species_id": 866,
+          "name": "Mr. Rime",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "124": {
+      "species_id": 124,
+      "name": "Jynx",
+      "evolves_from": 238,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "125": {
+      "species_id": 125,
+      "name": "Electabuzz",
+      "evolves_from": 239,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 466,
+          "name": "Electivire",
+          "method": "Use Electirizer"
+        }
+      ]
+    },
+    "126": {
+      "species_id": 126,
+      "name": "Magmar",
+      "evolves_from": 240,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 467,
+          "name": "Magmortar",
+          "method": "Use Magmarizer"
+        }
+      ]
+    },
+    "130": {
+      "species_id": 130,
+      "name": "Gyarados",
+      "evolves_from": 129,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "134": {
+      "species_id": 134,
+      "name": "Vaporeon",
+      "evolves_from": 133,
+      "method": "Use Water Stone",
+      "evolves_to": []
+    },
+    "135": {
+      "species_id": 135,
+      "name": "Jolteon",
+      "evolves_from": 133,
+      "method": "Use Thunder Stone",
+      "evolves_to": []
+    },
+    "136": {
+      "species_id": 136,
+      "name": "Flareon",
+      "evolves_from": 133,
+      "method": "Use Fire Stone",
+      "evolves_to": []
+    },
+    "139": {
+      "species_id": 139,
+      "name": "Omastar",
+      "evolves_from": 138,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "141": {
+      "species_id": 141,
+      "name": "Kabutops",
+      "evolves_from": 140,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "143": {
+      "species_id": 143,
+      "name": "Snorlax",
+      "evolves_from": 446,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "148": {
+      "species_id": 148,
+      "name": "Dragonair",
+      "evolves_from": 147,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 149,
+          "name": "Dragonite",
+          "method": "Level 55"
+        }
+      ]
+    },
+    "149": {
+      "species_id": 149,
+      "name": "Dragonite",
+      "evolves_from": 148,
+      "method": "Level 55",
+      "evolves_to": []
+    },
+    "153": {
+      "species_id": 153,
+      "name": "Bayleef",
+      "evolves_from": 152,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 154,
+          "name": "Meganium",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "154": {
+      "species_id": 154,
+      "name": "Meganium",
+      "evolves_from": 153,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "156": {
+      "species_id": 156,
+      "name": "Quilava",
+      "evolves_from": 155,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 157,
+          "name": "Typhlosion",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "157": {
+      "species_id": 157,
+      "name": "Typhlosion",
+      "evolves_from": 156,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "159": {
+      "species_id": 159,
+      "name": "Croconaw",
+      "evolves_from": 158,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 160,
+          "name": "Feraligatr",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "160": {
+      "species_id": 160,
+      "name": "Feraligatr",
+      "evolves_from": 159,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "162": {
+      "species_id": 162,
+      "name": "Furret",
+      "evolves_from": 161,
+      "method": "Level 15",
+      "evolves_to": []
+    },
+    "164": {
+      "species_id": 164,
+      "name": "Noctowl",
+      "evolves_from": 163,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "166": {
+      "species_id": 166,
+      "name": "Ledian",
+      "evolves_from": 165,
+      "method": "Level 18",
+      "evolves_to": []
+    },
+    "168": {
+      "species_id": 168,
+      "name": "Ariados",
+      "evolves_from": 167,
+      "method": "Level 22",
+      "evolves_to": []
+    },
+    "169": {
+      "species_id": 169,
+      "name": "Crobat",
+      "evolves_from": 42,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "171": {
+      "species_id": 171,
+      "name": "Lanturn",
+      "evolves_from": 170,
+      "method": "Level 27",
+      "evolves_to": []
+    },
+    "176": {
+      "species_id": 176,
+      "name": "Togetic",
+      "evolves_from": 175,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": [
+        {
+          "species_id": 468,
+          "name": "Togekiss",
+          "method": "Use Shiny Stone"
+        }
+      ]
+    },
+    "178": {
+      "species_id": 178,
+      "name": "Xatu",
+      "evolves_from": 177,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "180": {
+      "species_id": 180,
+      "name": "Flaaffy",
+      "evolves_from": 179,
+      "method": "Level 15",
+      "evolves_to": [
+        {
+          "species_id": 181,
+          "name": "Ampharos",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "181": {
+      "species_id": 181,
+      "name": "Ampharos",
+      "evolves_from": 180,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "182": {
+      "species_id": 182,
+      "name": "Bellossom",
+      "evolves_from": 44,
+      "method": "Use Sun Stone",
+      "evolves_to": []
+    },
+    "183": {
+      "species_id": 183,
+      "name": "Marill",
+      "evolves_from": 298,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": [
+        {
+          "species_id": 184,
+          "name": "Azumarill",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "184": {
+      "species_id": 184,
+      "name": "Azumarill",
+      "evolves_from": 183,
+      "method": "Level 18",
+      "evolves_to": []
+    },
+    "185": {
+      "species_id": 185,
+      "name": "Sudowoodo",
+      "evolves_from": 438,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "186": {
+      "species_id": 186,
+      "name": "Politoed",
+      "evolves_from": 61,
+      "method": "Trade holding King’s Rock",
+      "evolves_to": []
+    },
+    "188": {
+      "species_id": 188,
+      "name": "Skiploom",
+      "evolves_from": 187,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 189,
+          "name": "Jumpluff",
+          "method": "Level 27"
+        }
+      ]
+    },
+    "189": {
+      "species_id": 189,
+      "name": "Jumpluff",
+      "evolves_from": 188,
+      "method": "Level 27",
+      "evolves_to": []
+    },
+    "192": {
+      "species_id": 192,
+      "name": "Sunflora",
+      "evolves_from": 191,
+      "method": "Use Sun Stone",
+      "evolves_to": []
+    },
+    "195": {
+      "species_id": 195,
+      "name": "Quagsire",
+      "evolves_from": 194,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "196": {
+      "species_id": 196,
+      "name": "Espeon",
+      "evolves_from": 133,
+      "method": "Level up at day with friendship ≥160",
+      "evolves_to": []
+    },
+    "197": {
+      "species_id": 197,
+      "name": "Umbreon",
+      "evolves_from": 133,
+      "method": "Level up at night with friendship ≥160",
+      "evolves_to": []
+    },
+    "199": {
+      "species_id": 199,
+      "name": "Slowking",
+      "evolves_from": 79,
+      "method": "Use Galarica Wreath",
+      "evolves_to": []
+    },
+    "202": {
+      "species_id": 202,
+      "name": "Wobbuffet",
+      "evolves_from": 360,
+      "method": "Level 15",
+      "evolves_to": []
+    },
+    "205": {
+      "species_id": 205,
+      "name": "Forretress",
+      "evolves_from": 204,
+      "method": "Level 31",
+      "evolves_to": []
+    },
+    "208": {
+      "species_id": 208,
+      "name": "Steelix",
+      "evolves_from": 95,
+      "method": "Use Metal Coat",
+      "evolves_to": []
+    },
+    "210": {
+      "species_id": 210,
+      "name": "Granbull",
+      "evolves_from": 209,
+      "method": "Level 23",
+      "evolves_to": []
+    },
+    "212": {
+      "species_id": 212,
+      "name": "Scizor",
+      "evolves_from": 123,
+      "method": "Use Metal Coat",
+      "evolves_to": []
+    },
+    "217": {
+      "species_id": 217,
+      "name": "Ursaring",
+      "evolves_from": 216,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 901,
+          "name": "Ursaluna",
+          "method": "Use Peat Block"
+        }
+      ]
+    },
+    "219": {
+      "species_id": 219,
+      "name": "Magcargo",
+      "evolves_from": 218,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "221": {
+      "species_id": 221,
+      "name": "Piloswine",
+      "evolves_from": 220,
+      "method": "Level 33",
+      "evolves_to": [
+        {
+          "species_id": 473,
+          "name": "Mamoswine",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "224": {
+      "species_id": 224,
+      "name": "Octillery",
+      "evolves_from": 223,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "226": {
+      "species_id": 226,
+      "name": "Mantine",
+      "evolves_from": 458,
+      "method": "Level up",
+      "evolves_to": []
+    },
+    "229": {
+      "species_id": 229,
+      "name": "Houndoom",
+      "evolves_from": 228,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "230": {
+      "species_id": 230,
+      "name": "Kingdra",
+      "evolves_from": 117,
+      "method": "Trade holding Dragon Scale",
+      "evolves_to": []
+    },
+    "232": {
+      "species_id": 232,
+      "name": "Donphan",
+      "evolves_from": 231,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "233": {
+      "species_id": 233,
+      "name": "Porygon2",
+      "evolves_from": 137,
+      "method": "Use Upgrade",
+      "evolves_to": [
+        {
+          "species_id": 474,
+          "name": "Porygon-Z",
+          "method": "Use Dubious Disc"
+        }
+      ]
+    },
+    "237": {
+      "species_id": 237,
+      "name": "Hitmontop",
+      "evolves_from": 236,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "242": {
+      "species_id": 242,
+      "name": "Blissey",
+      "evolves_from": 113,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "247": {
+      "species_id": 247,
+      "name": "Pupitar",
+      "evolves_from": 246,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 248,
+          "name": "Tyranitar",
+          "method": "Level 55"
+        }
+      ]
+    },
+    "248": {
+      "species_id": 248,
+      "name": "Tyranitar",
+      "evolves_from": 247,
+      "method": "Level 55",
+      "evolves_to": []
+    },
+    "253": {
+      "species_id": 253,
+      "name": "Grovyle",
+      "evolves_from": 252,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 254,
+          "name": "Sceptile",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "254": {
+      "species_id": 254,
+      "name": "Sceptile",
+      "evolves_from": 253,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "256": {
+      "species_id": 256,
+      "name": "Combusken",
+      "evolves_from": 255,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 257,
+          "name": "Blaziken",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "257": {
+      "species_id": 257,
+      "name": "Blaziken",
+      "evolves_from": 256,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "259": {
+      "species_id": 259,
+      "name": "Marshtomp",
+      "evolves_from": 258,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 260,
+          "name": "Swampert",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "260": {
+      "species_id": 260,
+      "name": "Swampert",
+      "evolves_from": 259,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "262": {
+      "species_id": 262,
+      "name": "Mightyena",
+      "evolves_from": 261,
+      "method": "Level 18",
+      "evolves_to": []
+    },
+    "264": {
+      "species_id": 264,
+      "name": "Linoone",
+      "evolves_from": 263,
+      "method": "Level 20",
+      "evolves_to": [
+        {
+          "species_id": 862,
+          "name": "Obstagoon",
+          "method": "Level 35 at night"
+        }
+      ]
+    },
+    "266": {
+      "species_id": 266,
+      "name": "Silcoon",
+      "evolves_from": 265,
+      "method": "Level 7",
+      "evolves_to": [
+        {
+          "species_id": 267,
+          "name": "Beautifly",
+          "method": "Level 10"
+        }
+      ]
+    },
+    "267": {
+      "species_id": 267,
+      "name": "Beautifly",
+      "evolves_from": 266,
+      "method": "Level 10",
+      "evolves_to": []
+    },
+    "268": {
+      "species_id": 268,
+      "name": "Cascoon",
+      "evolves_from": 265,
+      "method": "Level 7",
+      "evolves_to": [
+        {
+          "species_id": 269,
+          "name": "Dustox",
+          "method": "Level 10"
+        }
+      ]
+    },
+    "269": {
+      "species_id": 269,
+      "name": "Dustox",
+      "evolves_from": 268,
+      "method": "Level 10",
+      "evolves_to": []
+    },
+    "271": {
+      "species_id": 271,
+      "name": "Lombre",
+      "evolves_from": 270,
+      "method": "Level 14",
+      "evolves_to": [
+        {
+          "species_id": 272,
+          "name": "Ludicolo",
+          "method": "Use Water Stone"
+        }
+      ]
+    },
+    "272": {
+      "species_id": 272,
+      "name": "Ludicolo",
+      "evolves_from": 271,
+      "method": "Use Water Stone",
+      "evolves_to": []
+    },
+    "274": {
+      "species_id": 274,
+      "name": "Nuzleaf",
+      "evolves_from": 273,
+      "method": "Level 14",
+      "evolves_to": [
+        {
+          "species_id": 275,
+          "name": "Shiftry",
+          "method": "Use Leaf Stone"
+        }
+      ]
+    },
+    "275": {
+      "species_id": 275,
+      "name": "Shiftry",
+      "evolves_from": 274,
+      "method": "Use Leaf Stone",
+      "evolves_to": []
+    },
+    "277": {
+      "species_id": 277,
+      "name": "Swellow",
+      "evolves_from": 276,
+      "method": "Level 22",
+      "evolves_to": []
+    },
+    "279": {
+      "species_id": 279,
+      "name": "Pelipper",
+      "evolves_from": 278,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "281": {
+      "species_id": 281,
+      "name": "Kirlia",
+      "evolves_from": 280,
+      "method": "Level 20",
+      "evolves_to": [
+        {
+          "species_id": 282,
+          "name": "Gardevoir",
+          "method": "Level 30"
+        },
+        {
+          "species_id": 475,
+          "name": "Gallade",
+          "method": "Use Dawn Stone"
+        }
+      ]
+    },
+    "282": {
+      "species_id": 282,
+      "name": "Gardevoir",
+      "evolves_from": 281,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "284": {
+      "species_id": 284,
+      "name": "Masquerain",
+      "evolves_from": 283,
+      "method": "Level 22",
+      "evolves_to": []
+    },
+    "286": {
+      "species_id": 286,
+      "name": "Breloom",
+      "evolves_from": 285,
+      "method": "Level 23",
+      "evolves_to": []
+    },
+    "288": {
+      "species_id": 288,
+      "name": "Vigoroth",
+      "evolves_from": 287,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 289,
+          "name": "Slaking",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "289": {
+      "species_id": 289,
+      "name": "Slaking",
+      "evolves_from": 288,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "291": {
+      "species_id": 291,
+      "name": "Ninjask",
+      "evolves_from": 290,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "292": {
+      "species_id": 292,
+      "name": "Shedinja",
+      "evolves_from": 290,
+      "method": "Shed",
+      "evolves_to": []
+    },
+    "294": {
+      "species_id": 294,
+      "name": "Loudred",
+      "evolves_from": 293,
+      "method": "Level 20",
+      "evolves_to": [
+        {
+          "species_id": 295,
+          "name": "Exploud",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "295": {
+      "species_id": 295,
+      "name": "Exploud",
+      "evolves_from": 294,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "297": {
+      "species_id": 297,
+      "name": "Hariyama",
+      "evolves_from": 296,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "301": {
+      "species_id": 301,
+      "name": "Delcatty",
+      "evolves_from": 300,
+      "method": "Use Moon Stone",
+      "evolves_to": []
+    },
+    "305": {
+      "species_id": 305,
+      "name": "Lairon",
+      "evolves_from": 304,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 306,
+          "name": "Aggron",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "306": {
+      "species_id": 306,
+      "name": "Aggron",
+      "evolves_from": 305,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "308": {
+      "species_id": 308,
+      "name": "Medicham",
+      "evolves_from": 307,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "310": {
+      "species_id": 310,
+      "name": "Manectric",
+      "evolves_from": 309,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "315": {
+      "species_id": 315,
+      "name": "Roselia",
+      "evolves_from": 406,
+      "method": "Level up at day with friendship ≥160",
+      "evolves_to": [
+        {
+          "species_id": 407,
+          "name": "Roserade",
+          "method": "Use Shiny Stone"
+        }
+      ]
+    },
+    "317": {
+      "species_id": 317,
+      "name": "Swalot",
+      "evolves_from": 316,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "319": {
+      "species_id": 319,
+      "name": "Sharpedo",
+      "evolves_from": 318,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "321": {
+      "species_id": 321,
+      "name": "Wailord",
+      "evolves_from": 320,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "323": {
+      "species_id": 323,
+      "name": "Camerupt",
+      "evolves_from": 322,
+      "method": "Level 33",
+      "evolves_to": []
+    },
+    "326": {
+      "species_id": 326,
+      "name": "Grumpig",
+      "evolves_from": 325,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "329": {
+      "species_id": 329,
+      "name": "Vibrava",
+      "evolves_from": 328,
+      "method": "Level 35",
+      "evolves_to": [
+        {
+          "species_id": 330,
+          "name": "Flygon",
+          "method": "Level 45"
+        }
+      ]
+    },
+    "330": {
+      "species_id": 330,
+      "name": "Flygon",
+      "evolves_from": 329,
+      "method": "Level 45",
+      "evolves_to": []
+    },
+    "332": {
+      "species_id": 332,
+      "name": "Cacturne",
+      "evolves_from": 331,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "334": {
+      "species_id": 334,
+      "name": "Altaria",
+      "evolves_from": 333,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "340": {
+      "species_id": 340,
+      "name": "Whiscash",
+      "evolves_from": 339,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "342": {
+      "species_id": 342,
+      "name": "Crawdaunt",
+      "evolves_from": 341,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "344": {
+      "species_id": 344,
+      "name": "Claydol",
+      "evolves_from": 343,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "346": {
+      "species_id": 346,
+      "name": "Cradily",
+      "evolves_from": 345,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "348": {
+      "species_id": 348,
+      "name": "Armaldo",
+      "evolves_from": 347,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "350": {
+      "species_id": 350,
+      "name": "Milotic",
+      "evolves_from": 349,
+      "method": "Trade holding Meteorite",
+      "evolves_to": []
+    },
+    "354": {
+      "species_id": 354,
+      "name": "Banette",
+      "evolves_from": 353,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "356": {
+      "species_id": 356,
+      "name": "Dusclops",
+      "evolves_from": 355,
+      "method": "Level 37",
+      "evolves_to": [
+        {
+          "species_id": 477,
+          "name": "Dusknoir",
+          "method": "Use Reaper Cloth"
+        }
+      ]
+    },
+    "358": {
+      "species_id": 358,
+      "name": "Chimecho",
+      "evolves_from": 433,
+      "method": "Level up at night with friendship ≥220",
+      "evolves_to": []
+    },
+    "362": {
+      "species_id": 362,
+      "name": "Glalie",
+      "evolves_from": 361,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "364": {
+      "species_id": 364,
+      "name": "Sealeo",
+      "evolves_from": 363,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 365,
+          "name": "Walrein",
+          "method": "Level 44"
+        }
+      ]
+    },
+    "365": {
+      "species_id": 365,
+      "name": "Walrein",
+      "evolves_from": 364,
+      "method": "Level 44",
+      "evolves_to": []
+    },
+    "367": {
+      "species_id": 367,
+      "name": "Huntail",
+      "evolves_from": 366,
+      "method": "Trade holding Deep Sea Tooth",
+      "evolves_to": []
+    },
+    "368": {
+      "species_id": 368,
+      "name": "Gorebyss",
+      "evolves_from": 366,
+      "method": "Trade holding Deep Sea Scale",
+      "evolves_to": []
+    },
+    "372": {
+      "species_id": 372,
+      "name": "Shelgon",
+      "evolves_from": 371,
+      "method": "Level 30",
+      "evolves_to": [
+        {
+          "species_id": 373,
+          "name": "Salamence",
+          "method": "Level 50"
+        }
+      ]
+    },
+    "373": {
+      "species_id": 373,
+      "name": "Salamence",
+      "evolves_from": 372,
+      "method": "Level 50",
+      "evolves_to": []
+    },
+    "375": {
+      "species_id": 375,
+      "name": "Metang",
+      "evolves_from": 374,
+      "method": "Level 20",
+      "evolves_to": [
+        {
+          "species_id": 376,
+          "name": "Metagross",
+          "method": "Level 45"
+        }
+      ]
+    },
+    "376": {
+      "species_id": 376,
+      "name": "Metagross",
+      "evolves_from": 375,
+      "method": "Level 45",
+      "evolves_to": []
+    },
+    "388": {
+      "species_id": 388,
+      "name": "Grotle",
+      "evolves_from": 387,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 389,
+          "name": "Torterra",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "389": {
+      "species_id": 389,
+      "name": "Torterra",
+      "evolves_from": 388,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "391": {
+      "species_id": 391,
+      "name": "Monferno",
+      "evolves_from": 390,
+      "method": "Level 14",
+      "evolves_to": [
+        {
+          "species_id": 392,
+          "name": "Infernape",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "392": {
+      "species_id": 392,
+      "name": "Infernape",
+      "evolves_from": 391,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "394": {
+      "species_id": 394,
+      "name": "Prinplup",
+      "evolves_from": 393,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 395,
+          "name": "Empoleon",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "395": {
+      "species_id": 395,
+      "name": "Empoleon",
+      "evolves_from": 394,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "397": {
+      "species_id": 397,
+      "name": "Staravia",
+      "evolves_from": 396,
+      "method": "Level 14",
+      "evolves_to": [
+        {
+          "species_id": 398,
+          "name": "Staraptor",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "398": {
+      "species_id": 398,
+      "name": "Staraptor",
+      "evolves_from": 397,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "400": {
+      "species_id": 400,
+      "name": "Bibarel",
+      "evolves_from": 399,
+      "method": "Level 15",
+      "evolves_to": []
+    },
+    "402": {
+      "species_id": 402,
+      "name": "Kricketune",
+      "evolves_from": 401,
+      "method": "Level 10",
+      "evolves_to": []
+    },
+    "404": {
+      "species_id": 404,
+      "name": "Luxio",
+      "evolves_from": 403,
+      "method": "Level 15",
+      "evolves_to": [
+        {
+          "species_id": 405,
+          "name": "Luxray",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "405": {
+      "species_id": 405,
+      "name": "Luxray",
+      "evolves_from": 404,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "407": {
+      "species_id": 407,
+      "name": "Roserade",
+      "evolves_from": 315,
+      "method": "Use Shiny Stone",
+      "evolves_to": []
+    },
+    "409": {
+      "species_id": 409,
+      "name": "Rampardos",
+      "evolves_from": 408,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "411": {
+      "species_id": 411,
+      "name": "Bastiodon",
+      "evolves_from": 410,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "413": {
+      "species_id": 413,
+      "name": "Wormadam",
+      "evolves_from": 412,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "414": {
+      "species_id": 414,
+      "name": "Mothim",
+      "evolves_from": 412,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "416": {
+      "species_id": 416,
+      "name": "Vespiquen",
+      "evolves_from": 415,
+      "method": "Level 21",
+      "evolves_to": []
+    },
+    "419": {
+      "species_id": 419,
+      "name": "Floatzel",
+      "evolves_from": 418,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "421": {
+      "species_id": 421,
+      "name": "Cherrim",
+      "evolves_from": 420,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "423": {
+      "species_id": 423,
+      "name": "Gastrodon",
+      "evolves_from": 422,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "424": {
+      "species_id": 424,
+      "name": "Ambipom",
+      "evolves_from": 190,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "426": {
+      "species_id": 426,
+      "name": "Drifblim",
+      "evolves_from": 425,
+      "method": "Level 28",
+      "evolves_to": []
+    },
+    "428": {
+      "species_id": 428,
+      "name": "Lopunny",
+      "evolves_from": 427,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "429": {
+      "species_id": 429,
+      "name": "Mismagius",
+      "evolves_from": 200,
+      "method": "Use Dusk Stone",
+      "evolves_to": []
+    },
+    "430": {
+      "species_id": 430,
+      "name": "Honchkrow",
+      "evolves_from": 198,
+      "method": "Use Dusk Stone",
+      "evolves_to": []
+    },
+    "432": {
+      "species_id": 432,
+      "name": "Purugly",
+      "evolves_from": 431,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "435": {
+      "species_id": 435,
+      "name": "Skuntank",
+      "evolves_from": 434,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "437": {
+      "species_id": 437,
+      "name": "Bronzong",
+      "evolves_from": 436,
+      "method": "Level 33",
+      "evolves_to": []
+    },
+    "444": {
+      "species_id": 444,
+      "name": "Gabite",
+      "evolves_from": 443,
+      "method": "Level 24",
+      "evolves_to": [
+        {
+          "species_id": 445,
+          "name": "Garchomp",
+          "method": "Level 48"
+        }
+      ]
+    },
+    "445": {
+      "species_id": 445,
+      "name": "Garchomp",
+      "evolves_from": 444,
+      "method": "Level 48",
+      "evolves_to": []
+    },
+    "448": {
+      "species_id": 448,
+      "name": "Lucario",
+      "evolves_from": 447,
+      "method": "Level up at day with friendship ≥160",
+      "evolves_to": []
+    },
+    "450": {
+      "species_id": 450,
+      "name": "Hippowdon",
+      "evolves_from": 449,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "452": {
+      "species_id": 452,
+      "name": "Drapion",
+      "evolves_from": 451,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "454": {
+      "species_id": 454,
+      "name": "Toxicroak",
+      "evolves_from": 453,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "457": {
+      "species_id": 457,
+      "name": "Lumineon",
+      "evolves_from": 456,
+      "method": "Level 31",
+      "evolves_to": []
+    },
+    "460": {
+      "species_id": 460,
+      "name": "Abomasnow",
+      "evolves_from": 459,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "461": {
+      "species_id": 461,
+      "name": "Weavile",
+      "evolves_from": 215,
+      "method": "Use Razor Claw",
+      "evolves_to": []
+    },
+    "462": {
+      "species_id": 462,
+      "name": "Magnezone",
+      "evolves_from": 82,
+      "method": "Level up at a specific location",
+      "evolves_to": []
+    },
+    "463": {
+      "species_id": 463,
+      "name": "Lickilicky",
+      "evolves_from": 108,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "464": {
+      "species_id": 464,
+      "name": "Rhyperior",
+      "evolves_from": 112,
+      "method": "Use Protector",
+      "evolves_to": []
+    },
+    "465": {
+      "species_id": 465,
+      "name": "Tangrowth",
+      "evolves_from": 114,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "466": {
+      "species_id": 466,
+      "name": "Electivire",
+      "evolves_from": 125,
+      "method": "Use Electirizer",
+      "evolves_to": []
+    },
+    "467": {
+      "species_id": 467,
+      "name": "Magmortar",
+      "evolves_from": 126,
+      "method": "Use Magmarizer",
+      "evolves_to": []
+    },
+    "468": {
+      "species_id": 468,
+      "name": "Togekiss",
+      "evolves_from": 176,
+      "method": "Use Shiny Stone",
+      "evolves_to": []
+    },
+    "469": {
+      "species_id": 469,
+      "name": "Yanmega",
+      "evolves_from": 193,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "470": {
+      "species_id": 470,
+      "name": "Leafeon",
+      "evolves_from": 133,
+      "method": "Level up at a specific location",
+      "evolves_to": []
+    },
+    "471": {
+      "species_id": 471,
+      "name": "Glaceon",
+      "evolves_from": 133,
+      "method": "Level up at a specific location",
+      "evolves_to": []
+    },
+    "472": {
+      "species_id": 472,
+      "name": "Gliscor",
+      "evolves_from": 207,
+      "method": "Use Razor Fang",
+      "evolves_to": []
+    },
+    "473": {
+      "species_id": 473,
+      "name": "Mamoswine",
+      "evolves_from": 221,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "474": {
+      "species_id": 474,
+      "name": "Porygon-Z",
+      "evolves_from": 233,
+      "method": "Use Dubious Disc",
+      "evolves_to": []
+    },
+    "475": {
+      "species_id": 475,
+      "name": "Gallade",
+      "evolves_from": 281,
+      "method": "Use Dawn Stone",
+      "evolves_to": []
+    },
+    "476": {
+      "species_id": 476,
+      "name": "Probopass",
+      "evolves_from": 299,
+      "method": "Level up at a specific location",
+      "evolves_to": []
+    },
+    "477": {
+      "species_id": 477,
+      "name": "Dusknoir",
+      "evolves_from": 356,
+      "method": "Use Reaper Cloth",
+      "evolves_to": []
+    },
+    "478": {
+      "species_id": 478,
+      "name": "Froslass",
+      "evolves_from": 361,
+      "method": "Use Dawn Stone",
+      "evolves_to": []
+    },
+    "496": {
+      "species_id": 496,
+      "name": "Servine",
+      "evolves_from": 495,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 497,
+          "name": "Serperior",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "497": {
+      "species_id": 497,
+      "name": "Serperior",
+      "evolves_from": 496,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "499": {
+      "species_id": 499,
+      "name": "Pignite",
+      "evolves_from": 498,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 500,
+          "name": "Emboar",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "500": {
+      "species_id": 500,
+      "name": "Emboar",
+      "evolves_from": 499,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "502": {
+      "species_id": 502,
+      "name": "Dewott",
+      "evolves_from": 501,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 503,
+          "name": "Samurott",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "503": {
+      "species_id": 503,
+      "name": "Samurott",
+      "evolves_from": 502,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "505": {
+      "species_id": 505,
+      "name": "Watchog",
+      "evolves_from": 504,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "507": {
+      "species_id": 507,
+      "name": "Herdier",
+      "evolves_from": 506,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 508,
+          "name": "Stoutland",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "508": {
+      "species_id": 508,
+      "name": "Stoutland",
+      "evolves_from": 507,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "510": {
+      "species_id": 510,
+      "name": "Liepard",
+      "evolves_from": 509,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "512": {
+      "species_id": 512,
+      "name": "Simisage",
+      "evolves_from": 511,
+      "method": "Use Leaf Stone",
+      "evolves_to": []
+    },
+    "514": {
+      "species_id": 514,
+      "name": "Simisear",
+      "evolves_from": 513,
+      "method": "Use Fire Stone",
+      "evolves_to": []
+    },
+    "516": {
+      "species_id": 516,
+      "name": "Simipour",
+      "evolves_from": 515,
+      "method": "Use Water Stone",
+      "evolves_to": []
+    },
+    "518": {
+      "species_id": 518,
+      "name": "Musharna",
+      "evolves_from": 517,
+      "method": "Use Moon Stone",
+      "evolves_to": []
+    },
+    "520": {
+      "species_id": 520,
+      "name": "Tranquill",
+      "evolves_from": 519,
+      "method": "Level 21",
+      "evolves_to": [
+        {
+          "species_id": 521,
+          "name": "Unfezant",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "521": {
+      "species_id": 521,
+      "name": "Unfezant",
+      "evolves_from": 520,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "523": {
+      "species_id": 523,
+      "name": "Zebstrika",
+      "evolves_from": 522,
+      "method": "Level 27",
+      "evolves_to": []
+    },
+    "525": {
+      "species_id": 525,
+      "name": "Boldore",
+      "evolves_from": 524,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 526,
+          "name": "Gigalith",
+          "method": "Trade"
+        }
+      ]
+    },
+    "526": {
+      "species_id": 526,
+      "name": "Gigalith",
+      "evolves_from": 525,
+      "method": "Trade",
+      "evolves_to": []
+    },
+    "528": {
+      "species_id": 528,
+      "name": "Swoobat",
+      "evolves_from": 527,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "530": {
+      "species_id": 530,
+      "name": "Excadrill",
+      "evolves_from": 529,
+      "method": "Level 31",
+      "evolves_to": []
+    },
+    "533": {
+      "species_id": 533,
+      "name": "Gurdurr",
+      "evolves_from": 532,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 534,
+          "name": "Conkeldurr",
+          "method": "Trade"
+        }
+      ]
+    },
+    "534": {
+      "species_id": 534,
+      "name": "Conkeldurr",
+      "evolves_from": 533,
+      "method": "Trade",
+      "evolves_to": []
+    },
+    "536": {
+      "species_id": 536,
+      "name": "Palpitoad",
+      "evolves_from": 535,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 537,
+          "name": "Seismitoad",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "537": {
+      "species_id": 537,
+      "name": "Seismitoad",
+      "evolves_from": 536,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "541": {
+      "species_id": 541,
+      "name": "Swadloon",
+      "evolves_from": 540,
+      "method": "Level 20",
+      "evolves_to": [
+        {
+          "species_id": 542,
+          "name": "Leavanny",
+          "method": "Level up with friendship ≥220"
+        }
+      ]
+    },
+    "542": {
+      "species_id": 542,
+      "name": "Leavanny",
+      "evolves_from": 541,
+      "method": "Level up with friendship ≥220",
+      "evolves_to": []
+    },
+    "544": {
+      "species_id": 544,
+      "name": "Whirlipede",
+      "evolves_from": 543,
+      "method": "Level 22",
+      "evolves_to": [
+        {
+          "species_id": 545,
+          "name": "Scolipede",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "545": {
+      "species_id": 545,
+      "name": "Scolipede",
+      "evolves_from": 544,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "547": {
+      "species_id": 547,
+      "name": "Whimsicott",
+      "evolves_from": 546,
+      "method": "Use Sun Stone",
+      "evolves_to": []
+    },
+    "549": {
+      "species_id": 549,
+      "name": "Lilligant",
+      "evolves_from": 548,
+      "method": "Use Sun Stone",
+      "evolves_to": []
+    },
+    "552": {
+      "species_id": 552,
+      "name": "Krokorok",
+      "evolves_from": 551,
+      "method": "Level 29",
+      "evolves_to": [
+        {
+          "species_id": 553,
+          "name": "Krookodile",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "553": {
+      "species_id": 553,
+      "name": "Krookodile",
+      "evolves_from": 552,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "555": {
+      "species_id": 555,
+      "name": "Darmanitan",
+      "evolves_from": 554,
+      "method": "Use Ice Stone",
+      "evolves_to": []
+    },
+    "558": {
+      "species_id": 558,
+      "name": "Crustle",
+      "evolves_from": 557,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "560": {
+      "species_id": 560,
+      "name": "Scrafty",
+      "evolves_from": 559,
+      "method": "Level 39",
+      "evolves_to": []
+    },
+    "563": {
+      "species_id": 563,
+      "name": "Cofagrigus",
+      "evolves_from": 562,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "565": {
+      "species_id": 565,
+      "name": "Carracosta",
+      "evolves_from": 564,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "567": {
+      "species_id": 567,
+      "name": "Archeops",
+      "evolves_from": 566,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "569": {
+      "species_id": 569,
+      "name": "Garbodor",
+      "evolves_from": 568,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "571": {
+      "species_id": 571,
+      "name": "Zoroark",
+      "evolves_from": 570,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "573": {
+      "species_id": 573,
+      "name": "Cinccino",
+      "evolves_from": 572,
+      "method": "Use Shiny Stone",
+      "evolves_to": []
+    },
+    "575": {
+      "species_id": 575,
+      "name": "Gothorita",
+      "evolves_from": 574,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 576,
+          "name": "Gothitelle",
+          "method": "Level 41"
+        }
+      ]
+    },
+    "576": {
+      "species_id": 576,
+      "name": "Gothitelle",
+      "evolves_from": 575,
+      "method": "Level 41",
+      "evolves_to": []
+    },
+    "578": {
+      "species_id": 578,
+      "name": "Duosion",
+      "evolves_from": 577,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 579,
+          "name": "Reuniclus",
+          "method": "Level 41"
+        }
+      ]
+    },
+    "579": {
+      "species_id": 579,
+      "name": "Reuniclus",
+      "evolves_from": 578,
+      "method": "Level 41",
+      "evolves_to": []
+    },
+    "581": {
+      "species_id": 581,
+      "name": "Swanna",
+      "evolves_from": 580,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "583": {
+      "species_id": 583,
+      "name": "Vanillish",
+      "evolves_from": 582,
+      "method": "Level 35",
+      "evolves_to": [
+        {
+          "species_id": 584,
+          "name": "Vanilluxe",
+          "method": "Level 47"
+        }
+      ]
+    },
+    "584": {
+      "species_id": 584,
+      "name": "Vanilluxe",
+      "evolves_from": 583,
+      "method": "Level 47",
+      "evolves_to": []
+    },
+    "586": {
+      "species_id": 586,
+      "name": "Sawsbuck",
+      "evolves_from": 585,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "589": {
+      "species_id": 589,
+      "name": "Escavalier",
+      "evolves_from": 588,
+      "method": "Trade for a specific Pokémon",
+      "evolves_to": []
+    },
+    "591": {
+      "species_id": 591,
+      "name": "Amoonguss",
+      "evolves_from": 590,
+      "method": "Level 39",
+      "evolves_to": []
+    },
+    "593": {
+      "species_id": 593,
+      "name": "Jellicent",
+      "evolves_from": 592,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "596": {
+      "species_id": 596,
+      "name": "Galvantula",
+      "evolves_from": 595,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "598": {
+      "species_id": 598,
+      "name": "Ferrothorn",
+      "evolves_from": 597,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "600": {
+      "species_id": 600,
+      "name": "Klang",
+      "evolves_from": 599,
+      "method": "Level 38",
+      "evolves_to": [
+        {
+          "species_id": 601,
+          "name": "Klinklang",
+          "method": "Level 49"
+        }
+      ]
+    },
+    "601": {
+      "species_id": 601,
+      "name": "Klinklang",
+      "evolves_from": 600,
+      "method": "Level 49",
+      "evolves_to": []
+    },
+    "603": {
+      "species_id": 603,
+      "name": "Eelektrik",
+      "evolves_from": 602,
+      "method": "Level 39",
+      "evolves_to": [
+        {
+          "species_id": 604,
+          "name": "Eelektross",
+          "method": "Use Thunder Stone"
+        }
+      ]
+    },
+    "604": {
+      "species_id": 604,
+      "name": "Eelektross",
+      "evolves_from": 603,
+      "method": "Use Thunder Stone",
+      "evolves_to": []
+    },
+    "606": {
+      "species_id": 606,
+      "name": "Beheeyem",
+      "evolves_from": 605,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "608": {
+      "species_id": 608,
+      "name": "Lampent",
+      "evolves_from": 607,
+      "method": "Level 41",
+      "evolves_to": [
+        {
+          "species_id": 609,
+          "name": "Chandelure",
+          "method": "Use Dusk Stone"
+        }
+      ]
+    },
+    "609": {
+      "species_id": 609,
+      "name": "Chandelure",
+      "evolves_from": 608,
+      "method": "Use Dusk Stone",
+      "evolves_to": []
+    },
+    "611": {
+      "species_id": 611,
+      "name": "Fraxure",
+      "evolves_from": 610,
+      "method": "Level 38",
+      "evolves_to": [
+        {
+          "species_id": 612,
+          "name": "Haxorus",
+          "method": "Level 48"
+        }
+      ]
+    },
+    "612": {
+      "species_id": 612,
+      "name": "Haxorus",
+      "evolves_from": 611,
+      "method": "Level 48",
+      "evolves_to": []
+    },
+    "614": {
+      "species_id": 614,
+      "name": "Beartic",
+      "evolves_from": 613,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "617": {
+      "species_id": 617,
+      "name": "Accelgor",
+      "evolves_from": 616,
+      "method": "Trade for a specific Pokémon",
+      "evolves_to": []
+    },
+    "620": {
+      "species_id": 620,
+      "name": "Mienshao",
+      "evolves_from": 619,
+      "method": "Level 50",
+      "evolves_to": []
+    },
+    "623": {
+      "species_id": 623,
+      "name": "Golurk",
+      "evolves_from": 622,
+      "method": "Level 43",
+      "evolves_to": []
+    },
+    "625": {
+      "species_id": 625,
+      "name": "Bisharp",
+      "evolves_from": 624,
+      "method": "Level 52",
+      "evolves_to": [
+        {
+          "species_id": 983,
+          "name": "Kingambit",
+          "method": "Three defeated bisharp"
+        }
+      ]
+    },
+    "628": {
+      "species_id": 628,
+      "name": "Braviary",
+      "evolves_from": 627,
+      "method": "Level 54",
+      "evolves_to": []
+    },
+    "630": {
+      "species_id": 630,
+      "name": "Mandibuzz",
+      "evolves_from": 629,
+      "method": "Level 54",
+      "evolves_to": []
+    },
+    "634": {
+      "species_id": 634,
+      "name": "Zweilous",
+      "evolves_from": 633,
+      "method": "Level 50",
+      "evolves_to": [
+        {
+          "species_id": 635,
+          "name": "Hydreigon",
+          "method": "Level 64"
+        }
+      ]
+    },
+    "635": {
+      "species_id": 635,
+      "name": "Hydreigon",
+      "evolves_from": 634,
+      "method": "Level 64",
+      "evolves_to": []
+    },
+    "637": {
+      "species_id": 637,
+      "name": "Volcarona",
+      "evolves_from": 636,
+      "method": "Level 59",
+      "evolves_to": []
+    },
+    "683": {
+      "species_id": 683,
+      "name": "Aromatisse",
+      "evolves_from": 682,
+      "method": "Trade holding Sachet",
+      "evolves_to": []
+    },
+    "662": {
+      "species_id": 662,
+      "name": "Fletchinder",
+      "evolves_from": 661,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 663,
+          "name": "Talonflame",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "709": {
+      "species_id": 709,
+      "name": "Trevenant",
+      "evolves_from": 708,
+      "method": "Trade",
+      "evolves_to": []
+    },
+    "663": {
+      "species_id": 663,
+      "name": "Talonflame",
+      "evolves_from": 662,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "654": {
+      "species_id": 654,
+      "name": "Braixen",
+      "evolves_from": 653,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 655,
+          "name": "Delphox",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "687": {
+      "species_id": 687,
+      "name": "Malamar",
+      "evolves_from": 686,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "655": {
+      "species_id": 655,
+      "name": "Delphox",
+      "evolves_from": 654,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "651": {
+      "species_id": 651,
+      "name": "Quilladin",
+      "evolves_from": 650,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 652,
+          "name": "Chesnaught",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "693": {
+      "species_id": 693,
+      "name": "Clawitzer",
+      "evolves_from": 692,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "652": {
+      "species_id": 652,
+      "name": "Chesnaught",
+      "evolves_from": 651,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "657": {
+      "species_id": 657,
+      "name": "Frogadier",
+      "evolves_from": 656,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 658,
+          "name": "Greninja",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "658": {
+      "species_id": 658,
+      "name": "Greninja",
+      "evolves_from": 657,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "680": {
+      "species_id": 680,
+      "name": "Doublade",
+      "evolves_from": 679,
+      "method": "Level 35",
+      "evolves_to": [
+        {
+          "species_id": 681,
+          "name": "Aegislash",
+          "method": "Use Dusk Stone"
+        }
+      ]
+    },
+    "705": {
+      "species_id": 705,
+      "name": "Sliggoo",
+      "evolves_from": 704,
+      "method": "Level 40",
+      "evolves_to": [
+        {
+          "species_id": 706,
+          "name": "Goodra",
+          "method": "Level 50"
+        }
+      ]
+    },
+    "666": {
+      "species_id": 666,
+      "name": "Vivillon",
+      "evolves_from": 665,
+      "method": "Level 12",
+      "evolves_to": []
+    },
+    "665": {
+      "species_id": 665,
+      "name": "Spewpa",
+      "evolves_from": 664,
+      "method": "Level 9",
+      "evolves_to": [
+        {
+          "species_id": 666,
+          "name": "Vivillon",
+          "method": "Level 12"
+        }
+      ]
+    },
+    "689": {
+      "species_id": 689,
+      "name": "Barbaracle",
+      "evolves_from": 688,
+      "method": "Level 39",
+      "evolves_to": []
+    },
+    "711": {
+      "species_id": 711,
+      "name": "Gourgeist",
+      "evolves_from": 710,
+      "method": "Trade",
+      "evolves_to": []
+    },
+    "660": {
+      "species_id": 660,
+      "name": "Diggersby",
+      "evolves_from": 659,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "670": {
+      "species_id": 670,
+      "name": "Floette",
+      "evolves_from": 669,
+      "method": "Level 19",
+      "evolves_to": [
+        {
+          "species_id": 671,
+          "name": "Florges",
+          "method": "Use Shiny Stone"
+        }
+      ]
+    },
+    "671": {
+      "species_id": 671,
+      "name": "Florges",
+      "evolves_from": 670,
+      "method": "Use Shiny Stone",
+      "evolves_to": []
+    },
+    "681": {
+      "species_id": 681,
+      "name": "Aegislash",
+      "evolves_from": 680,
+      "method": "Use Dusk Stone",
+      "evolves_to": []
+    },
+    "675": {
+      "species_id": 675,
+      "name": "Pangoro",
+      "evolves_from": 674,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "685": {
+      "species_id": 685,
+      "name": "Slurpuff",
+      "evolves_from": 684,
+      "method": "Trade holding Whipped Dream",
+      "evolves_to": []
+    },
+    "691": {
+      "species_id": 691,
+      "name": "Dragalge",
+      "evolves_from": 690,
+      "method": "Level 48",
+      "evolves_to": []
+    },
+    "697": {
+      "species_id": 697,
+      "name": "Tyrantrum",
+      "evolves_from": 696,
+      "method": "Level 39 at day",
+      "evolves_to": []
+    },
+    "699": {
+      "species_id": 699,
+      "name": "Aurorus",
+      "evolves_from": 698,
+      "method": "Level 39 at night",
+      "evolves_to": []
+    },
+    "713": {
+      "species_id": 713,
+      "name": "Avalugg",
+      "evolves_from": 712,
+      "method": "Level 37",
+      "evolves_to": []
+    },
+    "695": {
+      "species_id": 695,
+      "name": "Heliolisk",
+      "evolves_from": 694,
+      "method": "Use Sun Stone",
+      "evolves_to": []
+    },
+    "668": {
+      "species_id": 668,
+      "name": "Pyroar",
+      "evolves_from": 667,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "673": {
+      "species_id": 673,
+      "name": "Gogoat",
+      "evolves_from": 672,
+      "method": "Level 32",
+      "evolves_to": []
+    },
+    "706": {
+      "species_id": 706,
+      "name": "Goodra",
+      "evolves_from": 705,
+      "method": "Level 50",
+      "evolves_to": []
+    },
+    "715": {
+      "species_id": 715,
+      "name": "Noivern",
+      "evolves_from": 714,
+      "method": "Level 48",
+      "evolves_to": []
+    },
+    "678": {
+      "species_id": 678,
+      "name": "Meowstic",
+      "evolves_from": 677,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "700": {
+      "species_id": 700,
+      "name": "Sylveon",
+      "evolves_from": 133,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "738": {
+      "species_id": 738,
+      "name": "Vikavolt",
+      "evolves_from": 737,
+      "method": "Use Thunder Stone",
+      "evolves_to": []
+    },
+    "723": {
+      "species_id": 723,
+      "name": "Dartrix",
+      "evolves_from": 722,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 724,
+          "name": "Decidueye",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "724": {
+      "species_id": 724,
+      "name": "Decidueye",
+      "evolves_from": 723,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "726": {
+      "species_id": 726,
+      "name": "Torracat",
+      "evolves_from": 725,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 727,
+          "name": "Incineroar",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "727": {
+      "species_id": 727,
+      "name": "Incineroar",
+      "evolves_from": 726,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "729": {
+      "species_id": 729,
+      "name": "Brionne",
+      "evolves_from": 728,
+      "method": "Level 17",
+      "evolves_to": [
+        {
+          "species_id": 730,
+          "name": "Primarina",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "730": {
+      "species_id": 730,
+      "name": "Primarina",
+      "evolves_from": 729,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "732": {
+      "species_id": 732,
+      "name": "Trumbeak",
+      "evolves_from": 731,
+      "method": "Level 14",
+      "evolves_to": [
+        {
+          "species_id": 733,
+          "name": "Toucannon",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "733": {
+      "species_id": 733,
+      "name": "Toucannon",
+      "evolves_from": 732,
+      "method": "Level 28",
+      "evolves_to": []
+    },
+    "735": {
+      "species_id": 735,
+      "name": "Gumshoos",
+      "evolves_from": 734,
+      "method": "Level 20 at day",
+      "evolves_to": []
+    },
+    "737": {
+      "species_id": 737,
+      "name": "Charjabug",
+      "evolves_from": 736,
+      "method": "Level 20",
+      "evolves_to": [
+        {
+          "species_id": 738,
+          "name": "Vikavolt",
+          "method": "Use Thunder Stone"
+        }
+      ]
+    },
+    "740": {
+      "species_id": 740,
+      "name": "Crabominable",
+      "evolves_from": 739,
+      "method": "Use Ice Stone",
+      "evolves_to": []
+    },
+    "743": {
+      "species_id": 743,
+      "name": "Ribombee",
+      "evolves_from": 742,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "745": {
+      "species_id": 745,
+      "name": "Lycanroc",
+      "evolves_from": 744,
+      "method": "Level 25 at dusk",
+      "evolves_to": []
+    },
+    "748": {
+      "species_id": 748,
+      "name": "Toxapex",
+      "evolves_from": 747,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "750": {
+      "species_id": 750,
+      "name": "Mudsdale",
+      "evolves_from": 749,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "752": {
+      "species_id": 752,
+      "name": "Araquanid",
+      "evolves_from": 751,
+      "method": "Level 22",
+      "evolves_to": []
+    },
+    "754": {
+      "species_id": 754,
+      "name": "Lurantis",
+      "evolves_from": 753,
+      "method": "Level 34 at day",
+      "evolves_to": []
+    },
+    "756": {
+      "species_id": 756,
+      "name": "Shiinotic",
+      "evolves_from": 755,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "758": {
+      "species_id": 758,
+      "name": "Salazzle",
+      "evolves_from": 757,
+      "method": "Level 33",
+      "evolves_to": []
+    },
+    "760": {
+      "species_id": 760,
+      "name": "Bewear",
+      "evolves_from": 759,
+      "method": "Level 27",
+      "evolves_to": []
+    },
+    "762": {
+      "species_id": 762,
+      "name": "Steenee",
+      "evolves_from": 761,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 763,
+          "name": "Tsareena",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "763": {
+      "species_id": 763,
+      "name": "Tsareena",
+      "evolves_from": 762,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "768": {
+      "species_id": 768,
+      "name": "Golisopod",
+      "evolves_from": 767,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "770": {
+      "species_id": 770,
+      "name": "Palossand",
+      "evolves_from": 769,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "773": {
+      "species_id": 773,
+      "name": "Silvally",
+      "evolves_from": 772,
+      "method": "Level up with friendship ≥160",
+      "evolves_to": []
+    },
+    "783": {
+      "species_id": 783,
+      "name": "Hakamo-o",
+      "evolves_from": 782,
+      "method": "Level 35",
+      "evolves_to": [
+        {
+          "species_id": 784,
+          "name": "Kommo-o",
+          "method": "Level 45"
+        }
+      ]
+    },
+    "784": {
+      "species_id": 784,
+      "name": "Kommo-o",
+      "evolves_from": 783,
+      "method": "Level 45",
+      "evolves_to": []
+    },
+    "790": {
+      "species_id": 790,
+      "name": "Cosmoem",
+      "evolves_from": 789,
+      "method": "Level 43",
+      "evolves_to": [
+        {
+          "species_id": 791,
+          "name": "Solgaleo",
+          "method": "Level 53"
+        },
+        {
+          "species_id": 792,
+          "name": "Lunala",
+          "method": "Level 53"
+        }
+      ]
+    },
+    "791": {
+      "species_id": 791,
+      "name": "Solgaleo",
+      "evolves_from": 790,
+      "method": "Level 53",
+      "evolves_to": []
+    },
+    "792": {
+      "species_id": 792,
+      "name": "Lunala",
+      "evolves_from": 790,
+      "method": "Level 53",
+      "evolves_to": []
+    },
+    "804": {
+      "species_id": 804,
+      "name": "Naganadel",
+      "evolves_from": 803,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "811": {
+      "species_id": 811,
+      "name": "Thwackey",
+      "evolves_from": 810,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 812,
+          "name": "Rillaboom",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "812": {
+      "species_id": 812,
+      "name": "Rillaboom",
+      "evolves_from": 811,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "814": {
+      "species_id": 814,
+      "name": "Raboot",
+      "evolves_from": 813,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 815,
+          "name": "Cinderace",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "815": {
+      "species_id": 815,
+      "name": "Cinderace",
+      "evolves_from": 814,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "817": {
+      "species_id": 817,
+      "name": "Drizzile",
+      "evolves_from": 816,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 818,
+          "name": "Inteleon",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "818": {
+      "species_id": 818,
+      "name": "Inteleon",
+      "evolves_from": 817,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "820": {
+      "species_id": 820,
+      "name": "Greedent",
+      "evolves_from": 819,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "822": {
+      "species_id": 822,
+      "name": "Corvisquire",
+      "evolves_from": 821,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 823,
+          "name": "Corviknight",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "823": {
+      "species_id": 823,
+      "name": "Corviknight",
+      "evolves_from": 822,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "825": {
+      "species_id": 825,
+      "name": "Dottler",
+      "evolves_from": 824,
+      "method": "Level 10",
+      "evolves_to": [
+        {
+          "species_id": 826,
+          "name": "Orbeetle",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "826": {
+      "species_id": 826,
+      "name": "Orbeetle",
+      "evolves_from": 825,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "828": {
+      "species_id": 828,
+      "name": "Thievul",
+      "evolves_from": 827,
+      "method": "Level 18",
+      "evolves_to": []
+    },
+    "830": {
+      "species_id": 830,
+      "name": "Eldegoss",
+      "evolves_from": 829,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "832": {
+      "species_id": 832,
+      "name": "Dubwool",
+      "evolves_from": 831,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "834": {
+      "species_id": 834,
+      "name": "Drednaw",
+      "evolves_from": 833,
+      "method": "Level 22",
+      "evolves_to": []
+    },
+    "836": {
+      "species_id": 836,
+      "name": "Boltund",
+      "evolves_from": 835,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "838": {
+      "species_id": 838,
+      "name": "Carkol",
+      "evolves_from": 837,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 839,
+          "name": "Coalossal",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "839": {
+      "species_id": 839,
+      "name": "Coalossal",
+      "evolves_from": 838,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "841": {
+      "species_id": 841,
+      "name": "Flapple",
+      "evolves_from": 840,
+      "method": "Use Tart Apple",
+      "evolves_to": []
+    },
+    "842": {
+      "species_id": 842,
+      "name": "Appletun",
+      "evolves_from": 840,
+      "method": "Use Sweet Apple",
+      "evolves_to": []
+    },
+    "844": {
+      "species_id": 844,
+      "name": "Sandaconda",
+      "evolves_from": 843,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "847": {
+      "species_id": 847,
+      "name": "Barraskewda",
+      "evolves_from": 846,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "849": {
+      "species_id": 849,
+      "name": "Toxtricity",
+      "evolves_from": 848,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "851": {
+      "species_id": 851,
+      "name": "Centiskorch",
+      "evolves_from": 850,
+      "method": "Level 28",
+      "evolves_to": []
+    },
+    "853": {
+      "species_id": 853,
+      "name": "Grapploct",
+      "evolves_from": 852,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "855": {
+      "species_id": 855,
+      "name": "Polteageist",
+      "evolves_from": 854,
+      "method": "Use Chipped Pot",
+      "evolves_to": []
+    },
+    "857": {
+      "species_id": 857,
+      "name": "Hattrem",
+      "evolves_from": 856,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 858,
+          "name": "Hatterene",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "858": {
+      "species_id": 858,
+      "name": "Hatterene",
+      "evolves_from": 857,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "860": {
+      "species_id": 860,
+      "name": "Morgrem",
+      "evolves_from": 859,
+      "method": "Level 32",
+      "evolves_to": [
+        {
+          "species_id": 861,
+          "name": "Grimmsnarl",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "861": {
+      "species_id": 861,
+      "name": "Grimmsnarl",
+      "evolves_from": 860,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "869": {
+      "species_id": 869,
+      "name": "Alcremie",
+      "evolves_from": 868,
+      "method": "Spin",
+      "evolves_to": []
+    },
+    "873": {
+      "species_id": 873,
+      "name": "Frosmoth",
+      "evolves_from": 872,
+      "method": "Level up at night with friendship ≥160",
+      "evolves_to": []
+    },
+    "879": {
+      "species_id": 879,
+      "name": "Copperajah",
+      "evolves_from": 878,
+      "method": "Level 34",
+      "evolves_to": []
+    },
+    "886": {
+      "species_id": 886,
+      "name": "Drakloak",
+      "evolves_from": 885,
+      "method": "Level 50",
+      "evolves_to": [
+        {
+          "species_id": 887,
+          "name": "Dragapult",
+          "method": "Level 60"
+        }
+      ]
+    },
+    "887": {
+      "species_id": 887,
+      "name": "Dragapult",
+      "evolves_from": 886,
+      "method": "Level 60",
+      "evolves_to": []
+    },
+    "892": {
+      "species_id": 892,
+      "name": "Urshifu",
+      "evolves_from": 891,
+      "method": "Use Scroll of Waters",
+      "evolves_to": []
+    },
+    "863": {
+      "species_id": 863,
+      "name": "Perrserker",
+      "evolves_from": 52,
+      "method": "Level 28",
+      "evolves_to": []
+    },
+    "865": {
+      "species_id": 865,
+      "name": "Sirfetch’d",
+      "evolves_from": 83,
+      "method": "Three critical hits",
+      "evolves_to": []
+    },
+    "866": {
+      "species_id": 866,
+      "name": "Mr. Rime",
+      "evolves_from": 122,
+      "method": "Level 42",
+      "evolves_to": []
+    },
+    "864": {
+      "species_id": 864,
+      "name": "Cursola",
+      "evolves_from": 222,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "862": {
+      "species_id": 862,
+      "name": "Obstagoon",
+      "evolves_from": 264,
+      "method": "Level 35 at night",
+      "evolves_to": []
+    },
+    "867": {
+      "species_id": 867,
+      "name": "Runerigus",
+      "evolves_from": 562,
+      "method": "Take damage",
+      "evolves_to": []
+    },
+    "899": {
+      "species_id": 899,
+      "name": "Wyrdeer",
+      "evolves_from": 234,
+      "method": "Agile style move",
+      "evolves_to": []
+    },
+    "900": {
+      "species_id": 900,
+      "name": "Kleavor",
+      "evolves_from": 123,
+      "method": "Use Black Augurite",
+      "evolves_to": []
+    },
+    "901": {
+      "species_id": 901,
+      "name": "Ursaluna",
+      "evolves_from": 217,
+      "method": "Use Peat Block",
+      "evolves_to": []
+    },
+    "902": {
+      "species_id": 902,
+      "name": "Basculegion",
+      "evolves_from": 550,
+      "method": "Recoil damage",
+      "evolves_to": []
+    },
+    "903": {
+      "species_id": 903,
+      "name": "Sneasler",
+      "evolves_from": 215,
+      "method": "Level up at day",
+      "evolves_to": []
+    },
+    "904": {
+      "species_id": 904,
+      "name": "Overqwil",
+      "evolves_from": 211,
+      "method": "Use move",
+      "evolves_to": []
+    },
+    "907": {
+      "species_id": 907,
+      "name": "Floragato",
+      "evolves_from": 906,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 908,
+          "name": "Meowscarada",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "908": {
+      "species_id": 908,
+      "name": "Meowscarada",
+      "evolves_from": 907,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "910": {
+      "species_id": 910,
+      "name": "Crocalor",
+      "evolves_from": 909,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 911,
+          "name": "Skeledirge",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "911": {
+      "species_id": 911,
+      "name": "Skeledirge",
+      "evolves_from": 910,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "913": {
+      "species_id": 913,
+      "name": "Quaxwell",
+      "evolves_from": 912,
+      "method": "Level 16",
+      "evolves_to": [
+        {
+          "species_id": 914,
+          "name": "Quaquaval",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "914": {
+      "species_id": 914,
+      "name": "Quaquaval",
+      "evolves_from": 913,
+      "method": "Level 36",
+      "evolves_to": []
+    },
+    "916": {
+      "species_id": 916,
+      "name": "Oinkologne",
+      "evolves_from": 915,
+      "method": "Level 18",
+      "evolves_to": []
+    },
+    "918": {
+      "species_id": 918,
+      "name": "Spidops",
+      "evolves_from": 917,
+      "method": "Level 15",
+      "evolves_to": []
+    },
+    "920": {
+      "species_id": 920,
+      "name": "Lokix",
+      "evolves_from": 919,
+      "method": "Level 24",
+      "evolves_to": []
+    },
+    "922": {
+      "species_id": 922,
+      "name": "Pawmo",
+      "evolves_from": 921,
+      "method": "Level 18",
+      "evolves_to": [
+        {
+          "species_id": 923,
+          "name": "Pawmot",
+          "method": "Level up"
+        }
+      ]
+    },
+    "923": {
+      "species_id": 923,
+      "name": "Pawmot",
+      "evolves_from": 922,
+      "method": "Level up",
+      "evolves_to": []
+    },
+    "925": {
+      "species_id": 925,
+      "name": "Maushold",
+      "evolves_from": 924,
+      "method": "In battle level up",
+      "evolves_to": []
+    },
+    "927": {
+      "species_id": 927,
+      "name": "Dachsbun",
+      "evolves_from": 926,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "929": {
+      "species_id": 929,
+      "name": "Dolliv",
+      "evolves_from": 928,
+      "method": "Level 25",
+      "evolves_to": [
+        {
+          "species_id": 930,
+          "name": "Arboliva",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "930": {
+      "species_id": 930,
+      "name": "Arboliva",
+      "evolves_from": 929,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "933": {
+      "species_id": 933,
+      "name": "Naclstack",
+      "evolves_from": 932,
+      "method": "Level 24",
+      "evolves_to": [
+        {
+          "species_id": 934,
+          "name": "Garganacl",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "934": {
+      "species_id": 934,
+      "name": "Garganacl",
+      "evolves_from": 933,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "936": {
+      "species_id": 936,
+      "name": "Armarouge",
+      "evolves_from": 935,
+      "method": "Use Auspicious Armor",
+      "evolves_to": []
+    },
+    "937": {
+      "species_id": 937,
+      "name": "Ceruledge",
+      "evolves_from": 935,
+      "method": "Use Malicious Armor",
+      "evolves_to": []
+    },
+    "939": {
+      "species_id": 939,
+      "name": "Bellibolt",
+      "evolves_from": 938,
+      "method": "Use Thunder Stone",
+      "evolves_to": []
+    },
+    "941": {
+      "species_id": 941,
+      "name": "Kilowattrel",
+      "evolves_from": 940,
+      "method": "Level 25",
+      "evolves_to": []
+    },
+    "943": {
+      "species_id": 943,
+      "name": "Mabosstiff",
+      "evolves_from": 942,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "945": {
+      "species_id": 945,
+      "name": "Grafaiai",
+      "evolves_from": 944,
+      "method": "Level 28",
+      "evolves_to": []
+    },
+    "947": {
+      "species_id": 947,
+      "name": "Brambleghast",
+      "evolves_from": 946,
+      "method": "Level up",
+      "evolves_to": []
+    },
+    "949": {
+      "species_id": 949,
+      "name": "Toedscruel",
+      "evolves_from": 948,
+      "method": "Level 30",
+      "evolves_to": []
+    },
+    "952": {
+      "species_id": 952,
+      "name": "Scovillain",
+      "evolves_from": 951,
+      "method": "Use Fire Stone",
+      "evolves_to": []
+    },
+    "954": {
+      "species_id": 954,
+      "name": "Rabsca",
+      "evolves_from": 953,
+      "method": "Level up",
+      "evolves_to": []
+    },
+    "956": {
+      "species_id": 956,
+      "name": "Espathra",
+      "evolves_from": 955,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "958": {
+      "species_id": 958,
+      "name": "Tinkatuff",
+      "evolves_from": 957,
+      "method": "Level 24",
+      "evolves_to": [
+        {
+          "species_id": 959,
+          "name": "Tinkaton",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "959": {
+      "species_id": 959,
+      "name": "Tinkaton",
+      "evolves_from": 958,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "961": {
+      "species_id": 961,
+      "name": "Wugtrio",
+      "evolves_from": 960,
+      "method": "Level 26",
+      "evolves_to": []
+    },
+    "964": {
+      "species_id": 964,
+      "name": "Palafin",
+      "evolves_from": 963,
+      "method": "Level 38",
+      "evolves_to": []
+    },
+    "966": {
+      "species_id": 966,
+      "name": "Revavroom",
+      "evolves_from": 965,
+      "method": "Level 40",
+      "evolves_to": []
+    },
+    "970": {
+      "species_id": 970,
+      "name": "Glimmora",
+      "evolves_from": 969,
+      "method": "Level 35",
+      "evolves_to": []
+    },
+    "972": {
+      "species_id": 972,
+      "name": "Houndstone",
+      "evolves_from": 971,
+      "method": "Level 30 at night",
+      "evolves_to": []
+    },
+    "975": {
+      "species_id": 975,
+      "name": "Cetitan",
+      "evolves_from": 974,
+      "method": "Use Ice Stone",
+      "evolves_to": []
+    },
+    "979": {
+      "species_id": 979,
+      "name": "Annihilape",
+      "evolves_from": 57,
+      "method": "Use move",
+      "evolves_to": []
+    },
+    "980": {
+      "species_id": 980,
+      "name": "Clodsire",
+      "evolves_from": 194,
+      "method": "Level 20",
+      "evolves_to": []
+    },
+    "981": {
+      "species_id": 981,
+      "name": "Farigiraf",
+      "evolves_from": 203,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "982": {
+      "species_id": 982,
+      "name": "Dudunsparce",
+      "evolves_from": 206,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "983": {
+      "species_id": 983,
+      "name": "Kingambit",
+      "evolves_from": 625,
+      "method": "Three defeated bisharp",
+      "evolves_to": []
+    },
+    "997": {
+      "species_id": 997,
+      "name": "Arctibax",
+      "evolves_from": 996,
+      "method": "Level 35",
+      "evolves_to": [
+        {
+          "species_id": 998,
+          "name": "Baxcalibur",
+          "method": "Level 54"
+        }
+      ]
+    },
+    "998": {
+      "species_id": 998,
+      "name": "Baxcalibur",
+      "evolves_from": 997,
+      "method": "Level 54",
+      "evolves_to": []
+    },
+    "1000": {
+      "species_id": 1000,
+      "name": "Gholdengo",
+      "evolves_from": 999,
+      "method": "Gimmighoul coins",
+      "evolves_to": []
+    },
+    "1011": {
+      "species_id": 1011,
+      "name": "Dipplin",
+      "evolves_from": 840,
+      "method": "Use Syrupy Apple",
+      "evolves_to": [
+        {
+          "species_id": 1019,
+          "name": "Hydrapple",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "1018": {
+      "species_id": 1018,
+      "name": "Archaludon",
+      "evolves_from": 884,
+      "method": "Use Metal Alloy",
+      "evolves_to": []
+    },
+    "1019": {
+      "species_id": 1019,
+      "name": "Hydrapple",
+      "evolves_from": 1011,
+      "method": "Level up knowing a specific move",
+      "evolves_to": []
+    },
+    "1013": {
+      "species_id": 1013,
+      "name": "Sinistcha",
+      "evolves_from": 1012,
+      "method": "Use Masterpiece Teacup",
+      "evolves_to": []
+    },
+    "809": {
+      "species_id": 809,
+      "name": "Melmetal",
+      "evolves_from": 808,
+      "method": "Meltan candies",
+      "evolves_to": []
+    },
+    "1": {
+      "species_id": 1,
+      "name": "Bulbasaur",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 2,
+          "name": "Ivysaur",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "4": {
+      "species_id": 4,
+      "name": "Charmander",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 5,
+          "name": "Charmeleon",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "7": {
+      "species_id": 7,
+      "name": "Squirtle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 8,
+          "name": "Wartortle",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "10": {
+      "species_id": 10,
+      "name": "Caterpie",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 11,
+          "name": "Metapod",
+          "method": "Level 7"
+        }
+      ]
+    },
+    "13": {
+      "species_id": 13,
+      "name": "Weedle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 14,
+          "name": "Kakuna",
+          "method": "Level 7"
+        }
+      ]
+    },
+    "16": {
+      "species_id": 16,
+      "name": "Pidgey",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 17,
+          "name": "Pidgeotto",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "19": {
+      "species_id": 19,
+      "name": "Rattata",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 20,
+          "name": "Raticate",
+          "method": "Level 20 at night"
+        }
+      ]
+    },
+    "21": {
+      "species_id": 21,
+      "name": "Spearow",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 22,
+          "name": "Fearow",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "23": {
+      "species_id": 23,
+      "name": "Ekans",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 24,
+          "name": "Arbok",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "27": {
+      "species_id": 27,
+      "name": "Sandshrew",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 28,
+          "name": "Sandslash",
+          "method": "Use Ice Stone"
+        }
+      ]
+    },
+    "29": {
+      "species_id": 29,
+      "name": "Nidoran♀",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 30,
+          "name": "Nidorina",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "32": {
+      "species_id": 32,
+      "name": "Nidoran♂",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 33,
+          "name": "Nidorino",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "37": {
+      "species_id": 37,
+      "name": "Vulpix",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 38,
+          "name": "Ninetales",
+          "method": "Use Ice Stone"
+        }
+      ]
+    },
+    "41": {
+      "species_id": 41,
+      "name": "Zubat",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 42,
+          "name": "Golbat",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "43": {
+      "species_id": 43,
+      "name": "Oddish",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 44,
+          "name": "Gloom",
+          "method": "Level 21"
+        }
+      ]
+    },
+    "46": {
+      "species_id": 46,
+      "name": "Paras",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 47,
+          "name": "Parasect",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "48": {
+      "species_id": 48,
+      "name": "Venonat",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 49,
+          "name": "Venomoth",
+          "method": "Level 31"
+        }
+      ]
+    },
+    "50": {
+      "species_id": 50,
+      "name": "Diglett",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 51,
+          "name": "Dugtrio",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "52": {
+      "species_id": 52,
+      "name": "Meowth",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 53,
+          "name": "Persian",
+          "method": "Level up with friendship ≥160"
+        },
+        {
+          "species_id": 863,
+          "name": "Perrserker",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "54": {
+      "species_id": 54,
+      "name": "Psyduck",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 55,
+          "name": "Golduck",
+          "method": "Level 33"
+        }
+      ]
+    },
+    "56": {
+      "species_id": 56,
+      "name": "Mankey",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 57,
+          "name": "Primeape",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "58": {
+      "species_id": 58,
+      "name": "Growlithe",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 59,
+          "name": "Arcanine",
+          "method": "Use Fire Stone"
+        }
+      ]
+    },
+    "60": {
+      "species_id": 60,
+      "name": "Poliwag",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 61,
+          "name": "Poliwhirl",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "63": {
+      "species_id": 63,
+      "name": "Abra",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 64,
+          "name": "Kadabra",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "66": {
+      "species_id": 66,
+      "name": "Machop",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 67,
+          "name": "Machoke",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "69": {
+      "species_id": 69,
+      "name": "Bellsprout",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 70,
+          "name": "Weepinbell",
+          "method": "Level 21"
+        }
+      ]
+    },
+    "72": {
+      "species_id": 72,
+      "name": "Tentacool",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 73,
+          "name": "Tentacruel",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "74": {
+      "species_id": 74,
+      "name": "Geodude",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 75,
+          "name": "Graveler",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "77": {
+      "species_id": 77,
+      "name": "Ponyta",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 78,
+          "name": "Rapidash",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "79": {
+      "species_id": 79,
+      "name": "Slowpoke",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 80,
+          "name": "Slowbro",
+          "method": "Use Galarica Cuff"
+        },
+        {
+          "species_id": 199,
+          "name": "Slowking",
+          "method": "Use Galarica Wreath"
+        }
+      ]
+    },
+    "81": {
+      "species_id": 81,
+      "name": "Magnemite",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 82,
+          "name": "Magneton",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "83": {
+      "species_id": 83,
+      "name": "Farfetch’d",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 865,
+          "name": "Sirfetch’d",
+          "method": "Three critical hits"
+        }
+      ]
+    },
+    "84": {
+      "species_id": 84,
+      "name": "Doduo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 85,
+          "name": "Dodrio",
+          "method": "Level 31"
+        }
+      ]
+    },
+    "86": {
+      "species_id": 86,
+      "name": "Seel",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 87,
+          "name": "Dewgong",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "88": {
+      "species_id": 88,
+      "name": "Grimer",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 89,
+          "name": "Muk",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "90": {
+      "species_id": 90,
+      "name": "Shellder",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 91,
+          "name": "Cloyster",
+          "method": "Use Water Stone"
+        }
+      ]
+    },
+    "92": {
+      "species_id": 92,
+      "name": "Gastly",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 93,
+          "name": "Haunter",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "95": {
+      "species_id": 95,
+      "name": "Onix",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 208,
+          "name": "Steelix",
+          "method": "Use Metal Coat"
+        }
+      ]
+    },
+    "96": {
+      "species_id": 96,
+      "name": "Drowzee",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 97,
+          "name": "Hypno",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "98": {
+      "species_id": 98,
+      "name": "Krabby",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 99,
+          "name": "Kingler",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "100": {
+      "species_id": 100,
+      "name": "Voltorb",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 101,
+          "name": "Electrode",
+          "method": "Use Leaf Stone"
+        }
+      ]
+    },
+    "102": {
+      "species_id": 102,
+      "name": "Exeggcute",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 103,
+          "name": "Exeggutor",
+          "method": "Use Leaf Stone"
+        }
+      ]
+    },
+    "104": {
+      "species_id": 104,
+      "name": "Cubone",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 105,
+          "name": "Marowak",
+          "method": "Level 28 at night"
+        }
+      ]
+    },
+    "108": {
+      "species_id": 108,
+      "name": "Lickitung",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 463,
+          "name": "Lickilicky",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "109": {
+      "species_id": 109,
+      "name": "Koffing",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 110,
+          "name": "Weezing",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "111": {
+      "species_id": 111,
+      "name": "Rhyhorn",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 112,
+          "name": "Rhydon",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "114": {
+      "species_id": 114,
+      "name": "Tangela",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 465,
+          "name": "Tangrowth",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "116": {
+      "species_id": 116,
+      "name": "Horsea",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 117,
+          "name": "Seadra",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "118": {
+      "species_id": 118,
+      "name": "Goldeen",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 119,
+          "name": "Seaking",
+          "method": "Level 33"
+        }
+      ]
+    },
+    "120": {
+      "species_id": 120,
+      "name": "Staryu",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 121,
+          "name": "Starmie",
+          "method": "Use Water Stone"
+        }
+      ]
+    },
+    "123": {
+      "species_id": 123,
+      "name": "Scyther",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 212,
+          "name": "Scizor",
+          "method": "Use Metal Coat"
+        },
+        {
+          "species_id": 900,
+          "name": "Kleavor",
+          "method": "Use Black Augurite"
+        }
+      ]
+    },
+    "129": {
+      "species_id": 129,
+      "name": "Magikarp",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 130,
+          "name": "Gyarados",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "133": {
+      "species_id": 133,
+      "name": "Eevee",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 134,
+          "name": "Vaporeon",
+          "method": "Use Water Stone"
+        },
+        {
+          "species_id": 135,
+          "name": "Jolteon",
+          "method": "Use Thunder Stone"
+        },
+        {
+          "species_id": 136,
+          "name": "Flareon",
+          "method": "Use Fire Stone"
+        },
+        {
+          "species_id": 196,
+          "name": "Espeon",
+          "method": "Level up at day with friendship ≥160"
+        },
+        {
+          "species_id": 197,
+          "name": "Umbreon",
+          "method": "Level up at night with friendship ≥160"
+        },
+        {
+          "species_id": 470,
+          "name": "Leafeon",
+          "method": "Level up at a specific location"
+        },
+        {
+          "species_id": 471,
+          "name": "Glaceon",
+          "method": "Level up at a specific location"
+        },
+        {
+          "species_id": 700,
+          "name": "Sylveon",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "137": {
+      "species_id": 137,
+      "name": "Porygon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 233,
+          "name": "Porygon2",
+          "method": "Use Upgrade"
+        }
+      ]
+    },
+    "138": {
+      "species_id": 138,
+      "name": "Omanyte",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 139,
+          "name": "Omastar",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "140": {
+      "species_id": 140,
+      "name": "Kabuto",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 141,
+          "name": "Kabutops",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "147": {
+      "species_id": 147,
+      "name": "Dratini",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 148,
+          "name": "Dragonair",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "152": {
+      "species_id": 152,
+      "name": "Chikorita",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 153,
+          "name": "Bayleef",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "155": {
+      "species_id": 155,
+      "name": "Cyndaquil",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 156,
+          "name": "Quilava",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "158": {
+      "species_id": 158,
+      "name": "Totodile",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 159,
+          "name": "Croconaw",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "161": {
+      "species_id": 161,
+      "name": "Sentret",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 162,
+          "name": "Furret",
+          "method": "Level 15"
+        }
+      ]
+    },
+    "163": {
+      "species_id": 163,
+      "name": "Hoothoot",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 164,
+          "name": "Noctowl",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "165": {
+      "species_id": 165,
+      "name": "Ledyba",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 166,
+          "name": "Ledian",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "167": {
+      "species_id": 167,
+      "name": "Spinarak",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 168,
+          "name": "Ariados",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "170": {
+      "species_id": 170,
+      "name": "Chinchou",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 171,
+          "name": "Lanturn",
+          "method": "Level 27"
+        }
+      ]
+    },
+    "172": {
+      "species_id": 172,
+      "name": "Pichu",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 25,
+          "name": "Pikachu",
+          "method": "Level up with friendship ≥220"
+        }
+      ]
+    },
+    "173": {
+      "species_id": 173,
+      "name": "Cleffa",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 35,
+          "name": "Clefairy",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "174": {
+      "species_id": 174,
+      "name": "Igglybuff",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 39,
+          "name": "Jigglypuff",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "175": {
+      "species_id": 175,
+      "name": "Togepi",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 176,
+          "name": "Togetic",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "177": {
+      "species_id": 177,
+      "name": "Natu",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 178,
+          "name": "Xatu",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "179": {
+      "species_id": 179,
+      "name": "Mareep",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 180,
+          "name": "Flaaffy",
+          "method": "Level 15"
+        }
+      ]
+    },
+    "187": {
+      "species_id": 187,
+      "name": "Hoppip",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 188,
+          "name": "Skiploom",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "190": {
+      "species_id": 190,
+      "name": "Aipom",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 424,
+          "name": "Ambipom",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "191": {
+      "species_id": 191,
+      "name": "Sunkern",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 192,
+          "name": "Sunflora",
+          "method": "Use Sun Stone"
+        }
+      ]
+    },
+    "193": {
+      "species_id": 193,
+      "name": "Yanma",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 469,
+          "name": "Yanmega",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "194": {
+      "species_id": 194,
+      "name": "Wooper",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 195,
+          "name": "Quagsire",
+          "method": "Level 20"
+        },
+        {
+          "species_id": 980,
+          "name": "Clodsire",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "198": {
+      "species_id": 198,
+      "name": "Murkrow",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 430,
+          "name": "Honchkrow",
+          "method": "Use Dusk Stone"
+        }
+      ]
+    },
+    "200": {
+      "species_id": 200,
+      "name": "Misdreavus",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 429,
+          "name": "Mismagius",
+          "method": "Use Dusk Stone"
+        }
+      ]
+    },
+    "203": {
+      "species_id": 203,
+      "name": "Girafarig",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 981,
+          "name": "Farigiraf",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "204": {
+      "species_id": 204,
+      "name": "Pineco",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 205,
+          "name": "Forretress",
+          "method": "Level 31"
+        }
+      ]
+    },
+    "206": {
+      "species_id": 206,
+      "name": "Dunsparce",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 982,
+          "name": "Dudunsparce",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "207": {
+      "species_id": 207,
+      "name": "Gligar",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 472,
+          "name": "Gliscor",
+          "method": "Use Razor Fang"
+        }
+      ]
+    },
+    "209": {
+      "species_id": 209,
+      "name": "Snubbull",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 210,
+          "name": "Granbull",
+          "method": "Level 23"
+        }
+      ]
+    },
+    "211": {
+      "species_id": 211,
+      "name": "Qwilfish",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 904,
+          "name": "Overqwil",
+          "method": "Use move"
+        }
+      ]
+    },
+    "215": {
+      "species_id": 215,
+      "name": "Sneasel",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 461,
+          "name": "Weavile",
+          "method": "Use Razor Claw"
+        },
+        {
+          "species_id": 903,
+          "name": "Sneasler",
+          "method": "Level up at day"
+        }
+      ]
+    },
+    "216": {
+      "species_id": 216,
+      "name": "Teddiursa",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 217,
+          "name": "Ursaring",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "218": {
+      "species_id": 218,
+      "name": "Slugma",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 219,
+          "name": "Magcargo",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "220": {
+      "species_id": 220,
+      "name": "Swinub",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 221,
+          "name": "Piloswine",
+          "method": "Level 33"
+        }
+      ]
+    },
+    "222": {
+      "species_id": 222,
+      "name": "Corsola",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 864,
+          "name": "Cursola",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "223": {
+      "species_id": 223,
+      "name": "Remoraid",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 224,
+          "name": "Octillery",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "228": {
+      "species_id": 228,
+      "name": "Houndour",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 229,
+          "name": "Houndoom",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "231": {
+      "species_id": 231,
+      "name": "Phanpy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 232,
+          "name": "Donphan",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "234": {
+      "species_id": 234,
+      "name": "Stantler",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 899,
+          "name": "Wyrdeer",
+          "method": "Agile style move"
+        }
+      ]
+    },
+    "236": {
+      "species_id": 236,
+      "name": "Tyrogue",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 106,
+          "name": "Hitmonlee",
+          "method": "Level 20"
+        },
+        {
+          "species_id": 107,
+          "name": "Hitmonchan",
+          "method": "Level 20"
+        },
+        {
+          "species_id": 237,
+          "name": "Hitmontop",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "238": {
+      "species_id": 238,
+      "name": "Smoochum",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 124,
+          "name": "Jynx",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "239": {
+      "species_id": 239,
+      "name": "Elekid",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 125,
+          "name": "Electabuzz",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "240": {
+      "species_id": 240,
+      "name": "Magby",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 126,
+          "name": "Magmar",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "246": {
+      "species_id": 246,
+      "name": "Larvitar",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 247,
+          "name": "Pupitar",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "252": {
+      "species_id": 252,
+      "name": "Treecko",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 253,
+          "name": "Grovyle",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "255": {
+      "species_id": 255,
+      "name": "Torchic",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 256,
+          "name": "Combusken",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "258": {
+      "species_id": 258,
+      "name": "Mudkip",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 259,
+          "name": "Marshtomp",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "261": {
+      "species_id": 261,
+      "name": "Poochyena",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 262,
+          "name": "Mightyena",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "263": {
+      "species_id": 263,
+      "name": "Zigzagoon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 264,
+          "name": "Linoone",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "265": {
+      "species_id": 265,
+      "name": "Wurmple",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 266,
+          "name": "Silcoon",
+          "method": "Level 7"
+        },
+        {
+          "species_id": 268,
+          "name": "Cascoon",
+          "method": "Level 7"
+        }
+      ]
+    },
+    "270": {
+      "species_id": 270,
+      "name": "Lotad",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 271,
+          "name": "Lombre",
+          "method": "Level 14"
+        }
+      ]
+    },
+    "273": {
+      "species_id": 273,
+      "name": "Seedot",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 274,
+          "name": "Nuzleaf",
+          "method": "Level 14"
+        }
+      ]
+    },
+    "276": {
+      "species_id": 276,
+      "name": "Taillow",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 277,
+          "name": "Swellow",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "278": {
+      "species_id": 278,
+      "name": "Wingull",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 279,
+          "name": "Pelipper",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "280": {
+      "species_id": 280,
+      "name": "Ralts",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 281,
+          "name": "Kirlia",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "283": {
+      "species_id": 283,
+      "name": "Surskit",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 284,
+          "name": "Masquerain",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "285": {
+      "species_id": 285,
+      "name": "Shroomish",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 286,
+          "name": "Breloom",
+          "method": "Level 23"
+        }
+      ]
+    },
+    "287": {
+      "species_id": 287,
+      "name": "Slakoth",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 288,
+          "name": "Vigoroth",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "290": {
+      "species_id": 290,
+      "name": "Nincada",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 291,
+          "name": "Ninjask",
+          "method": "Level 20"
+        },
+        {
+          "species_id": 292,
+          "name": "Shedinja",
+          "method": "Shed"
+        }
+      ]
+    },
+    "293": {
+      "species_id": 293,
+      "name": "Whismur",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 294,
+          "name": "Loudred",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "296": {
+      "species_id": 296,
+      "name": "Makuhita",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 297,
+          "name": "Hariyama",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "298": {
+      "species_id": 298,
+      "name": "Azurill",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 183,
+          "name": "Marill",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "299": {
+      "species_id": 299,
+      "name": "Nosepass",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 476,
+          "name": "Probopass",
+          "method": "Level up at a specific location"
+        }
+      ]
+    },
+    "300": {
+      "species_id": 300,
+      "name": "Skitty",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 301,
+          "name": "Delcatty",
+          "method": "Use Moon Stone"
+        }
+      ]
+    },
+    "304": {
+      "species_id": 304,
+      "name": "Aron",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 305,
+          "name": "Lairon",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "307": {
+      "species_id": 307,
+      "name": "Meditite",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 308,
+          "name": "Medicham",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "309": {
+      "species_id": 309,
+      "name": "Electrike",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 310,
+          "name": "Manectric",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "316": {
+      "species_id": 316,
+      "name": "Gulpin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 317,
+          "name": "Swalot",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "318": {
+      "species_id": 318,
+      "name": "Carvanha",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 319,
+          "name": "Sharpedo",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "320": {
+      "species_id": 320,
+      "name": "Wailmer",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 321,
+          "name": "Wailord",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "322": {
+      "species_id": 322,
+      "name": "Numel",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 323,
+          "name": "Camerupt",
+          "method": "Level 33"
+        }
+      ]
+    },
+    "325": {
+      "species_id": 325,
+      "name": "Spoink",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 326,
+          "name": "Grumpig",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "328": {
+      "species_id": 328,
+      "name": "Trapinch",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 329,
+          "name": "Vibrava",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "331": {
+      "species_id": 331,
+      "name": "Cacnea",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 332,
+          "name": "Cacturne",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "333": {
+      "species_id": 333,
+      "name": "Swablu",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 334,
+          "name": "Altaria",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "339": {
+      "species_id": 339,
+      "name": "Barboach",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 340,
+          "name": "Whiscash",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "341": {
+      "species_id": 341,
+      "name": "Corphish",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 342,
+          "name": "Crawdaunt",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "343": {
+      "species_id": 343,
+      "name": "Baltoy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 344,
+          "name": "Claydol",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "345": {
+      "species_id": 345,
+      "name": "Lileep",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 346,
+          "name": "Cradily",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "347": {
+      "species_id": 347,
+      "name": "Anorith",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 348,
+          "name": "Armaldo",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "349": {
+      "species_id": 349,
+      "name": "Feebas",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 350,
+          "name": "Milotic",
+          "method": "Trade holding Meteorite"
+        }
+      ]
+    },
+    "353": {
+      "species_id": 353,
+      "name": "Shuppet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 354,
+          "name": "Banette",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "355": {
+      "species_id": 355,
+      "name": "Duskull",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 356,
+          "name": "Dusclops",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "360": {
+      "species_id": 360,
+      "name": "Wynaut",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 202,
+          "name": "Wobbuffet",
+          "method": "Level 15"
+        }
+      ]
+    },
+    "361": {
+      "species_id": 361,
+      "name": "Snorunt",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 362,
+          "name": "Glalie",
+          "method": "Level 42"
+        },
+        {
+          "species_id": 478,
+          "name": "Froslass",
+          "method": "Use Dawn Stone"
+        }
+      ]
+    },
+    "363": {
+      "species_id": 363,
+      "name": "Spheal",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 364,
+          "name": "Sealeo",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "366": {
+      "species_id": 366,
+      "name": "Clamperl",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 367,
+          "name": "Huntail",
+          "method": "Trade holding Deep Sea Tooth"
+        },
+        {
+          "species_id": 368,
+          "name": "Gorebyss",
+          "method": "Trade holding Deep Sea Scale"
+        }
+      ]
+    },
+    "371": {
+      "species_id": 371,
+      "name": "Bagon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 372,
+          "name": "Shelgon",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "374": {
+      "species_id": 374,
+      "name": "Beldum",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 375,
+          "name": "Metang",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "387": {
+      "species_id": 387,
+      "name": "Turtwig",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 388,
+          "name": "Grotle",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "390": {
+      "species_id": 390,
+      "name": "Chimchar",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 391,
+          "name": "Monferno",
+          "method": "Level 14"
+        }
+      ]
+    },
+    "393": {
+      "species_id": 393,
+      "name": "Piplup",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 394,
+          "name": "Prinplup",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "396": {
+      "species_id": 396,
+      "name": "Starly",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 397,
+          "name": "Staravia",
+          "method": "Level 14"
+        }
+      ]
+    },
+    "399": {
+      "species_id": 399,
+      "name": "Bidoof",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 400,
+          "name": "Bibarel",
+          "method": "Level 15"
+        }
+      ]
+    },
+    "401": {
+      "species_id": 401,
+      "name": "Kricketot",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 402,
+          "name": "Kricketune",
+          "method": "Level 10"
+        }
+      ]
+    },
+    "403": {
+      "species_id": 403,
+      "name": "Shinx",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 404,
+          "name": "Luxio",
+          "method": "Level 15"
+        }
+      ]
+    },
+    "406": {
+      "species_id": 406,
+      "name": "Budew",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 315,
+          "name": "Roselia",
+          "method": "Level up at day with friendship ≥160"
+        }
+      ]
+    },
+    "408": {
+      "species_id": 408,
+      "name": "Cranidos",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 409,
+          "name": "Rampardos",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "410": {
+      "species_id": 410,
+      "name": "Shieldon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 411,
+          "name": "Bastiodon",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "412": {
+      "species_id": 412,
+      "name": "Burmy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 413,
+          "name": "Wormadam",
+          "method": "Level 20"
+        },
+        {
+          "species_id": 414,
+          "name": "Mothim",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "415": {
+      "species_id": 415,
+      "name": "Combee",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 416,
+          "name": "Vespiquen",
+          "method": "Level 21"
+        }
+      ]
+    },
+    "418": {
+      "species_id": 418,
+      "name": "Buizel",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 419,
+          "name": "Floatzel",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "420": {
+      "species_id": 420,
+      "name": "Cherubi",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 421,
+          "name": "Cherrim",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "422": {
+      "species_id": 422,
+      "name": "Shellos",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 423,
+          "name": "Gastrodon",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "425": {
+      "species_id": 425,
+      "name": "Drifloon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 426,
+          "name": "Drifblim",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "427": {
+      "species_id": 427,
+      "name": "Buneary",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 428,
+          "name": "Lopunny",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "431": {
+      "species_id": 431,
+      "name": "Glameow",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 432,
+          "name": "Purugly",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "433": {
+      "species_id": 433,
+      "name": "Chingling",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 358,
+          "name": "Chimecho",
+          "method": "Level up at night with friendship ≥220"
+        }
+      ]
+    },
+    "434": {
+      "species_id": 434,
+      "name": "Stunky",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 435,
+          "name": "Skuntank",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "436": {
+      "species_id": 436,
+      "name": "Bronzor",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 437,
+          "name": "Bronzong",
+          "method": "Level 33"
+        }
+      ]
+    },
+    "438": {
+      "species_id": 438,
+      "name": "Bonsly",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 185,
+          "name": "Sudowoodo",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "439": {
+      "species_id": 439,
+      "name": "Mime Jr.",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 122,
+          "name": "Mr. Mime",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "440": {
+      "species_id": 440,
+      "name": "Happiny",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 113,
+          "name": "Chansey",
+          "method": "Use Oval Stone"
+        }
+      ]
+    },
+    "443": {
+      "species_id": 443,
+      "name": "Gible",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 444,
+          "name": "Gabite",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "446": {
+      "species_id": 446,
+      "name": "Munchlax",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 143,
+          "name": "Snorlax",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "447": {
+      "species_id": 447,
+      "name": "Riolu",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 448,
+          "name": "Lucario",
+          "method": "Level up at day with friendship ≥160"
+        }
+      ]
+    },
+    "449": {
+      "species_id": 449,
+      "name": "Hippopotas",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 450,
+          "name": "Hippowdon",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "451": {
+      "species_id": 451,
+      "name": "Skorupi",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 452,
+          "name": "Drapion",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "453": {
+      "species_id": 453,
+      "name": "Croagunk",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 454,
+          "name": "Toxicroak",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "456": {
+      "species_id": 456,
+      "name": "Finneon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 457,
+          "name": "Lumineon",
+          "method": "Level 31"
+        }
+      ]
+    },
+    "458": {
+      "species_id": 458,
+      "name": "Mantyke",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 226,
+          "name": "Mantine",
+          "method": "Level up"
+        }
+      ]
+    },
+    "459": {
+      "species_id": 459,
+      "name": "Snover",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 460,
+          "name": "Abomasnow",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "495": {
+      "species_id": 495,
+      "name": "Snivy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 496,
+          "name": "Servine",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "498": {
+      "species_id": 498,
+      "name": "Tepig",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 499,
+          "name": "Pignite",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "501": {
+      "species_id": 501,
+      "name": "Oshawott",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 502,
+          "name": "Dewott",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "504": {
+      "species_id": 504,
+      "name": "Patrat",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 505,
+          "name": "Watchog",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "506": {
+      "species_id": 506,
+      "name": "Lillipup",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 507,
+          "name": "Herdier",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "509": {
+      "species_id": 509,
+      "name": "Purrloin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 510,
+          "name": "Liepard",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "511": {
+      "species_id": 511,
+      "name": "Pansage",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 512,
+          "name": "Simisage",
+          "method": "Use Leaf Stone"
+        }
+      ]
+    },
+    "513": {
+      "species_id": 513,
+      "name": "Pansear",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 514,
+          "name": "Simisear",
+          "method": "Use Fire Stone"
+        }
+      ]
+    },
+    "515": {
+      "species_id": 515,
+      "name": "Panpour",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 516,
+          "name": "Simipour",
+          "method": "Use Water Stone"
+        }
+      ]
+    },
+    "517": {
+      "species_id": 517,
+      "name": "Munna",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 518,
+          "name": "Musharna",
+          "method": "Use Moon Stone"
+        }
+      ]
+    },
+    "519": {
+      "species_id": 519,
+      "name": "Pidove",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 520,
+          "name": "Tranquill",
+          "method": "Level 21"
+        }
+      ]
+    },
+    "522": {
+      "species_id": 522,
+      "name": "Blitzle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 523,
+          "name": "Zebstrika",
+          "method": "Level 27"
+        }
+      ]
+    },
+    "524": {
+      "species_id": 524,
+      "name": "Roggenrola",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 525,
+          "name": "Boldore",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "527": {
+      "species_id": 527,
+      "name": "Woobat",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 528,
+          "name": "Swoobat",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "529": {
+      "species_id": 529,
+      "name": "Drilbur",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 530,
+          "name": "Excadrill",
+          "method": "Level 31"
+        }
+      ]
+    },
+    "532": {
+      "species_id": 532,
+      "name": "Timburr",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 533,
+          "name": "Gurdurr",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "535": {
+      "species_id": 535,
+      "name": "Tympole",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 536,
+          "name": "Palpitoad",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "540": {
+      "species_id": 540,
+      "name": "Sewaddle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 541,
+          "name": "Swadloon",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "543": {
+      "species_id": 543,
+      "name": "Venipede",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 544,
+          "name": "Whirlipede",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "546": {
+      "species_id": 546,
+      "name": "Cottonee",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 547,
+          "name": "Whimsicott",
+          "method": "Use Sun Stone"
+        }
+      ]
+    },
+    "548": {
+      "species_id": 548,
+      "name": "Petilil",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 549,
+          "name": "Lilligant",
+          "method": "Use Sun Stone"
+        }
+      ]
+    },
+    "550": {
+      "species_id": 550,
+      "name": "Basculin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 902,
+          "name": "Basculegion",
+          "method": "Recoil damage"
+        }
+      ]
+    },
+    "551": {
+      "species_id": 551,
+      "name": "Sandile",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 552,
+          "name": "Krokorok",
+          "method": "Level 29"
+        }
+      ]
+    },
+    "554": {
+      "species_id": 554,
+      "name": "Darumaka",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 555,
+          "name": "Darmanitan",
+          "method": "Use Ice Stone"
+        }
+      ]
+    },
+    "557": {
+      "species_id": 557,
+      "name": "Dwebble",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 558,
+          "name": "Crustle",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "559": {
+      "species_id": 559,
+      "name": "Scraggy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 560,
+          "name": "Scrafty",
+          "method": "Level 39"
+        }
+      ]
+    },
+    "562": {
+      "species_id": 562,
+      "name": "Yamask",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 563,
+          "name": "Cofagrigus",
+          "method": "Level 34"
+        },
+        {
+          "species_id": 867,
+          "name": "Runerigus",
+          "method": "Take damage"
+        }
+      ]
+    },
+    "564": {
+      "species_id": 564,
+      "name": "Tirtouga",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 565,
+          "name": "Carracosta",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "566": {
+      "species_id": 566,
+      "name": "Archen",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 567,
+          "name": "Archeops",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "568": {
+      "species_id": 568,
+      "name": "Trubbish",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 569,
+          "name": "Garbodor",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "570": {
+      "species_id": 570,
+      "name": "Zorua",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 571,
+          "name": "Zoroark",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "572": {
+      "species_id": 572,
+      "name": "Minccino",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 573,
+          "name": "Cinccino",
+          "method": "Use Shiny Stone"
+        }
+      ]
+    },
+    "574": {
+      "species_id": 574,
+      "name": "Gothita",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 575,
+          "name": "Gothorita",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "577": {
+      "species_id": 577,
+      "name": "Solosis",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 578,
+          "name": "Duosion",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "580": {
+      "species_id": 580,
+      "name": "Ducklett",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 581,
+          "name": "Swanna",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "582": {
+      "species_id": 582,
+      "name": "Vanillite",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 583,
+          "name": "Vanillish",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "585": {
+      "species_id": 585,
+      "name": "Deerling",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 586,
+          "name": "Sawsbuck",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "588": {
+      "species_id": 588,
+      "name": "Karrablast",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 589,
+          "name": "Escavalier",
+          "method": "Trade for a specific Pokémon"
+        }
+      ]
+    },
+    "590": {
+      "species_id": 590,
+      "name": "Foongus",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 591,
+          "name": "Amoonguss",
+          "method": "Level 39"
+        }
+      ]
+    },
+    "592": {
+      "species_id": 592,
+      "name": "Frillish",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 593,
+          "name": "Jellicent",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "595": {
+      "species_id": 595,
+      "name": "Joltik",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 596,
+          "name": "Galvantula",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "597": {
+      "species_id": 597,
+      "name": "Ferroseed",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 598,
+          "name": "Ferrothorn",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "599": {
+      "species_id": 599,
+      "name": "Klink",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 600,
+          "name": "Klang",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "602": {
+      "species_id": 602,
+      "name": "Tynamo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 603,
+          "name": "Eelektrik",
+          "method": "Level 39"
+        }
+      ]
+    },
+    "605": {
+      "species_id": 605,
+      "name": "Elgyem",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 606,
+          "name": "Beheeyem",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "607": {
+      "species_id": 607,
+      "name": "Litwick",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 608,
+          "name": "Lampent",
+          "method": "Level 41"
+        }
+      ]
+    },
+    "610": {
+      "species_id": 610,
+      "name": "Axew",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 611,
+          "name": "Fraxure",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "613": {
+      "species_id": 613,
+      "name": "Cubchoo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 614,
+          "name": "Beartic",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "616": {
+      "species_id": 616,
+      "name": "Shelmet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 617,
+          "name": "Accelgor",
+          "method": "Trade for a specific Pokémon"
+        }
+      ]
+    },
+    "619": {
+      "species_id": 619,
+      "name": "Mienfoo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 620,
+          "name": "Mienshao",
+          "method": "Level 50"
+        }
+      ]
+    },
+    "622": {
+      "species_id": 622,
+      "name": "Golett",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 623,
+          "name": "Golurk",
+          "method": "Level 43"
+        }
+      ]
+    },
+    "624": {
+      "species_id": 624,
+      "name": "Pawniard",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 625,
+          "name": "Bisharp",
+          "method": "Level 52"
+        }
+      ]
+    },
+    "627": {
+      "species_id": 627,
+      "name": "Rufflet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 628,
+          "name": "Braviary",
+          "method": "Level 54"
+        }
+      ]
+    },
+    "629": {
+      "species_id": 629,
+      "name": "Vullaby",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 630,
+          "name": "Mandibuzz",
+          "method": "Level 54"
+        }
+      ]
+    },
+    "633": {
+      "species_id": 633,
+      "name": "Deino",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 634,
+          "name": "Zweilous",
+          "method": "Level 50"
+        }
+      ]
+    },
+    "636": {
+      "species_id": 636,
+      "name": "Larvesta",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 637,
+          "name": "Volcarona",
+          "method": "Level 59"
+        }
+      ]
+    },
+    "650": {
+      "species_id": 650,
+      "name": "Chespin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 651,
+          "name": "Quilladin",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "653": {
+      "species_id": 653,
+      "name": "Fennekin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 654,
+          "name": "Braixen",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "656": {
+      "species_id": 656,
+      "name": "Froakie",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 657,
+          "name": "Frogadier",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "659": {
+      "species_id": 659,
+      "name": "Bunnelby",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 660,
+          "name": "Diggersby",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "661": {
+      "species_id": 661,
+      "name": "Fletchling",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 662,
+          "name": "Fletchinder",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "664": {
+      "species_id": 664,
+      "name": "Scatterbug",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 665,
+          "name": "Spewpa",
+          "method": "Level 9"
+        }
+      ]
+    },
+    "667": {
+      "species_id": 667,
+      "name": "Litleo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 668,
+          "name": "Pyroar",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "669": {
+      "species_id": 669,
+      "name": "Flabébé",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 670,
+          "name": "Floette",
+          "method": "Level 19"
+        }
+      ]
+    },
+    "672": {
+      "species_id": 672,
+      "name": "Skiddo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 673,
+          "name": "Gogoat",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "674": {
+      "species_id": 674,
+      "name": "Pancham",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 675,
+          "name": "Pangoro",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "677": {
+      "species_id": 677,
+      "name": "Espurr",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 678,
+          "name": "Meowstic",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "679": {
+      "species_id": 679,
+      "name": "Honedge",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 680,
+          "name": "Doublade",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "682": {
+      "species_id": 682,
+      "name": "Spritzee",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 683,
+          "name": "Aromatisse",
+          "method": "Trade holding Sachet"
+        }
+      ]
+    },
+    "684": {
+      "species_id": 684,
+      "name": "Swirlix",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 685,
+          "name": "Slurpuff",
+          "method": "Trade holding Whipped Dream"
+        }
+      ]
+    },
+    "686": {
+      "species_id": 686,
+      "name": "Inkay",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 687,
+          "name": "Malamar",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "688": {
+      "species_id": 688,
+      "name": "Binacle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 689,
+          "name": "Barbaracle",
+          "method": "Level 39"
+        }
+      ]
+    },
+    "690": {
+      "species_id": 690,
+      "name": "Skrelp",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 691,
+          "name": "Dragalge",
+          "method": "Level 48"
+        }
+      ]
+    },
+    "692": {
+      "species_id": 692,
+      "name": "Clauncher",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 693,
+          "name": "Clawitzer",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "694": {
+      "species_id": 694,
+      "name": "Helioptile",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 695,
+          "name": "Heliolisk",
+          "method": "Use Sun Stone"
+        }
+      ]
+    },
+    "696": {
+      "species_id": 696,
+      "name": "Tyrunt",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 697,
+          "name": "Tyrantrum",
+          "method": "Level 39 at day"
+        }
+      ]
+    },
+    "698": {
+      "species_id": 698,
+      "name": "Amaura",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 699,
+          "name": "Aurorus",
+          "method": "Level 39 at night"
+        }
+      ]
+    },
+    "704": {
+      "species_id": 704,
+      "name": "Goomy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 705,
+          "name": "Sliggoo",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "708": {
+      "species_id": 708,
+      "name": "Phantump",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 709,
+          "name": "Trevenant",
+          "method": "Trade"
+        }
+      ]
+    },
+    "710": {
+      "species_id": 710,
+      "name": "Pumpkaboo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 711,
+          "name": "Gourgeist",
+          "method": "Trade"
+        }
+      ]
+    },
+    "712": {
+      "species_id": 712,
+      "name": "Bergmite",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 713,
+          "name": "Avalugg",
+          "method": "Level 37"
+        }
+      ]
+    },
+    "714": {
+      "species_id": 714,
+      "name": "Noibat",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 715,
+          "name": "Noivern",
+          "method": "Level 48"
+        }
+      ]
+    },
+    "722": {
+      "species_id": 722,
+      "name": "Rowlet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 723,
+          "name": "Dartrix",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "725": {
+      "species_id": 725,
+      "name": "Litten",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 726,
+          "name": "Torracat",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "728": {
+      "species_id": 728,
+      "name": "Popplio",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 729,
+          "name": "Brionne",
+          "method": "Level 17"
+        }
+      ]
+    },
+    "731": {
+      "species_id": 731,
+      "name": "Pikipek",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 732,
+          "name": "Trumbeak",
+          "method": "Level 14"
+        }
+      ]
+    },
+    "734": {
+      "species_id": 734,
+      "name": "Yungoos",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 735,
+          "name": "Gumshoos",
+          "method": "Level 20 at day"
+        }
+      ]
+    },
+    "736": {
+      "species_id": 736,
+      "name": "Grubbin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 737,
+          "name": "Charjabug",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "739": {
+      "species_id": 739,
+      "name": "Crabrawler",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 740,
+          "name": "Crabominable",
+          "method": "Use Ice Stone"
+        }
+      ]
+    },
+    "742": {
+      "species_id": 742,
+      "name": "Cutiefly",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 743,
+          "name": "Ribombee",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "744": {
+      "species_id": 744,
+      "name": "Rockruff",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 745,
+          "name": "Lycanroc",
+          "method": "Level 25 at dusk"
+        }
+      ]
+    },
+    "747": {
+      "species_id": 747,
+      "name": "Mareanie",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 748,
+          "name": "Toxapex",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "749": {
+      "species_id": 749,
+      "name": "Mudbray",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 750,
+          "name": "Mudsdale",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "751": {
+      "species_id": 751,
+      "name": "Dewpider",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 752,
+          "name": "Araquanid",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "753": {
+      "species_id": 753,
+      "name": "Fomantis",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 754,
+          "name": "Lurantis",
+          "method": "Level 34 at day"
+        }
+      ]
+    },
+    "755": {
+      "species_id": 755,
+      "name": "Morelull",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 756,
+          "name": "Shiinotic",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "757": {
+      "species_id": 757,
+      "name": "Salandit",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 758,
+          "name": "Salazzle",
+          "method": "Level 33"
+        }
+      ]
+    },
+    "759": {
+      "species_id": 759,
+      "name": "Stufful",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 760,
+          "name": "Bewear",
+          "method": "Level 27"
+        }
+      ]
+    },
+    "761": {
+      "species_id": 761,
+      "name": "Bounsweet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 762,
+          "name": "Steenee",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "767": {
+      "species_id": 767,
+      "name": "Wimpod",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 768,
+          "name": "Golisopod",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "769": {
+      "species_id": 769,
+      "name": "Sandygast",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 770,
+          "name": "Palossand",
+          "method": "Level 42"
+        }
+      ]
+    },
+    "772": {
+      "species_id": 772,
+      "name": "Type: Null",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 773,
+          "name": "Silvally",
+          "method": "Level up with friendship ≥160"
+        }
+      ]
+    },
+    "782": {
+      "species_id": 782,
+      "name": "Jangmo-o",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 783,
+          "name": "Hakamo-o",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "789": {
+      "species_id": 789,
+      "name": "Cosmog",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 790,
+          "name": "Cosmoem",
+          "method": "Level 43"
+        }
+      ]
+    },
+    "803": {
+      "species_id": 803,
+      "name": "Poipole",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 804,
+          "name": "Naganadel",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "808": {
+      "species_id": 808,
+      "name": "Meltan",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 809,
+          "name": "Melmetal",
+          "method": "Meltan candies"
+        }
+      ]
+    },
+    "810": {
+      "species_id": 810,
+      "name": "Grookey",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 811,
+          "name": "Thwackey",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "813": {
+      "species_id": 813,
+      "name": "Scorbunny",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 814,
+          "name": "Raboot",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "816": {
+      "species_id": 816,
+      "name": "Sobble",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 817,
+          "name": "Drizzile",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "819": {
+      "species_id": 819,
+      "name": "Skwovet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 820,
+          "name": "Greedent",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "821": {
+      "species_id": 821,
+      "name": "Rookidee",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 822,
+          "name": "Corvisquire",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "824": {
+      "species_id": 824,
+      "name": "Blipbug",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 825,
+          "name": "Dottler",
+          "method": "Level 10"
+        }
+      ]
+    },
+    "827": {
+      "species_id": 827,
+      "name": "Nickit",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 828,
+          "name": "Thievul",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "829": {
+      "species_id": 829,
+      "name": "Gossifleur",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 830,
+          "name": "Eldegoss",
+          "method": "Level 20"
+        }
+      ]
+    },
+    "831": {
+      "species_id": 831,
+      "name": "Wooloo",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 832,
+          "name": "Dubwool",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "833": {
+      "species_id": 833,
+      "name": "Chewtle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 834,
+          "name": "Drednaw",
+          "method": "Level 22"
+        }
+      ]
+    },
+    "835": {
+      "species_id": 835,
+      "name": "Yamper",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 836,
+          "name": "Boltund",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "837": {
+      "species_id": 837,
+      "name": "Rolycoly",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 838,
+          "name": "Carkol",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "840": {
+      "species_id": 840,
+      "name": "Applin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 841,
+          "name": "Flapple",
+          "method": "Use Tart Apple"
+        },
+        {
+          "species_id": 842,
+          "name": "Appletun",
+          "method": "Use Sweet Apple"
+        },
+        {
+          "species_id": 1011,
+          "name": "Dipplin",
+          "method": "Use Syrupy Apple"
+        }
+      ]
+    },
+    "843": {
+      "species_id": 843,
+      "name": "Silicobra",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 844,
+          "name": "Sandaconda",
+          "method": "Level 36"
+        }
+      ]
+    },
+    "846": {
+      "species_id": 846,
+      "name": "Arrokuda",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 847,
+          "name": "Barraskewda",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "848": {
+      "species_id": 848,
+      "name": "Toxel",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 849,
+          "name": "Toxtricity",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "850": {
+      "species_id": 850,
+      "name": "Sizzlipede",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 851,
+          "name": "Centiskorch",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "852": {
+      "species_id": 852,
+      "name": "Clobbopus",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 853,
+          "name": "Grapploct",
+          "method": "Level up knowing a specific move"
+        }
+      ]
+    },
+    "854": {
+      "species_id": 854,
+      "name": "Sinistea",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 855,
+          "name": "Polteageist",
+          "method": "Use Chipped Pot"
+        }
+      ]
+    },
+    "856": {
+      "species_id": 856,
+      "name": "Hatenna",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 857,
+          "name": "Hattrem",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "859": {
+      "species_id": 859,
+      "name": "Impidimp",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 860,
+          "name": "Morgrem",
+          "method": "Level 32"
+        }
+      ]
+    },
+    "868": {
+      "species_id": 868,
+      "name": "Milcery",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 869,
+          "name": "Alcremie",
+          "method": "Spin"
+        }
+      ]
+    },
+    "872": {
+      "species_id": 872,
+      "name": "Snom",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 873,
+          "name": "Frosmoth",
+          "method": "Level up at night with friendship ≥160"
+        }
+      ]
+    },
+    "878": {
+      "species_id": 878,
+      "name": "Cufant",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 879,
+          "name": "Copperajah",
+          "method": "Level 34"
+        }
+      ]
+    },
+    "884": {
+      "species_id": 884,
+      "name": "Duraludon",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 1018,
+          "name": "Archaludon",
+          "method": "Use Metal Alloy"
+        }
+      ]
+    },
+    "885": {
+      "species_id": 885,
+      "name": "Dreepy",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 886,
+          "name": "Drakloak",
+          "method": "Level 50"
+        }
+      ]
+    },
+    "891": {
+      "species_id": 891,
+      "name": "Kubfu",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 892,
+          "name": "Urshifu",
+          "method": "Use Scroll of Waters"
+        }
+      ]
+    },
+    "906": {
+      "species_id": 906,
+      "name": "Sprigatito",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 907,
+          "name": "Floragato",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "909": {
+      "species_id": 909,
+      "name": "Fuecoco",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 910,
+          "name": "Crocalor",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "912": {
+      "species_id": 912,
+      "name": "Quaxly",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 913,
+          "name": "Quaxwell",
+          "method": "Level 16"
+        }
+      ]
+    },
+    "915": {
+      "species_id": 915,
+      "name": "Lechonk",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 916,
+          "name": "Oinkologne",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "917": {
+      "species_id": 917,
+      "name": "Tarountula",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 918,
+          "name": "Spidops",
+          "method": "Level 15"
+        }
+      ]
+    },
+    "919": {
+      "species_id": 919,
+      "name": "Nymble",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 920,
+          "name": "Lokix",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "921": {
+      "species_id": 921,
+      "name": "Pawmi",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 922,
+          "name": "Pawmo",
+          "method": "Level 18"
+        }
+      ]
+    },
+    "924": {
+      "species_id": 924,
+      "name": "Tandemaus",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 925,
+          "name": "Maushold",
+          "method": "In battle level up"
+        }
+      ]
+    },
+    "926": {
+      "species_id": 926,
+      "name": "Fidough",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 927,
+          "name": "Dachsbun",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "928": {
+      "species_id": 928,
+      "name": "Smoliv",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 929,
+          "name": "Dolliv",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "932": {
+      "species_id": 932,
+      "name": "Nacli",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 933,
+          "name": "Naclstack",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "935": {
+      "species_id": 935,
+      "name": "Charcadet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 936,
+          "name": "Armarouge",
+          "method": "Use Auspicious Armor"
+        },
+        {
+          "species_id": 937,
+          "name": "Ceruledge",
+          "method": "Use Malicious Armor"
+        }
+      ]
+    },
+    "938": {
+      "species_id": 938,
+      "name": "Tadbulb",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 939,
+          "name": "Bellibolt",
+          "method": "Use Thunder Stone"
+        }
+      ]
+    },
+    "940": {
+      "species_id": 940,
+      "name": "Wattrel",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 941,
+          "name": "Kilowattrel",
+          "method": "Level 25"
+        }
+      ]
+    },
+    "942": {
+      "species_id": 942,
+      "name": "Maschiff",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 943,
+          "name": "Mabosstiff",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "944": {
+      "species_id": 944,
+      "name": "Shroodle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 945,
+          "name": "Grafaiai",
+          "method": "Level 28"
+        }
+      ]
+    },
+    "946": {
+      "species_id": 946,
+      "name": "Bramblin",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 947,
+          "name": "Brambleghast",
+          "method": "Level up"
+        }
+      ]
+    },
+    "948": {
+      "species_id": 948,
+      "name": "Toedscool",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 949,
+          "name": "Toedscruel",
+          "method": "Level 30"
+        }
+      ]
+    },
+    "951": {
+      "species_id": 951,
+      "name": "Capsakid",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 952,
+          "name": "Scovillain",
+          "method": "Use Fire Stone"
+        }
+      ]
+    },
+    "953": {
+      "species_id": 953,
+      "name": "Rellor",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 954,
+          "name": "Rabsca",
+          "method": "Level up"
+        }
+      ]
+    },
+    "955": {
+      "species_id": 955,
+      "name": "Flittle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 956,
+          "name": "Espathra",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "957": {
+      "species_id": 957,
+      "name": "Tinkatink",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 958,
+          "name": "Tinkatuff",
+          "method": "Level 24"
+        }
+      ]
+    },
+    "960": {
+      "species_id": 960,
+      "name": "Wiglett",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 961,
+          "name": "Wugtrio",
+          "method": "Level 26"
+        }
+      ]
+    },
+    "963": {
+      "species_id": 963,
+      "name": "Finizen",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 964,
+          "name": "Palafin",
+          "method": "Level 38"
+        }
+      ]
+    },
+    "965": {
+      "species_id": 965,
+      "name": "Varoom",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 966,
+          "name": "Revavroom",
+          "method": "Level 40"
+        }
+      ]
+    },
+    "969": {
+      "species_id": 969,
+      "name": "Glimmet",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 970,
+          "name": "Glimmora",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "971": {
+      "species_id": 971,
+      "name": "Greavard",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 972,
+          "name": "Houndstone",
+          "method": "Level 30 at night"
+        }
+      ]
+    },
+    "974": {
+      "species_id": 974,
+      "name": "Cetoddle",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 975,
+          "name": "Cetitan",
+          "method": "Use Ice Stone"
+        }
+      ]
+    },
+    "996": {
+      "species_id": 996,
+      "name": "Frigibax",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 997,
+          "name": "Arctibax",
+          "method": "Level 35"
+        }
+      ]
+    },
+    "999": {
+      "species_id": 999,
+      "name": "Gimmighoul",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 1000,
+          "name": "Gholdengo",
+          "method": "Gimmighoul coins"
+        }
+      ]
+    },
+    "1012": {
+      "species_id": 1012,
+      "name": "Poltchageist",
+      "evolves_from": null,
+      "method": null,
+      "evolves_to": [
+        {
+          "species_id": 1013,
+          "name": "Sinistcha",
+          "method": "Use Masterpiece Teacup"
+        }
+      ]
+    }
+  }
+}

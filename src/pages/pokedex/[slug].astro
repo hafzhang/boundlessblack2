@@ -1,0 +1,409 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TypeBadge from "../../components/TypeBadge.astro";
+import StatsTable from "../../components/StatsTable.astro";
+import TypeDefenses from "../../components/TypeDefenses.astro";
+import EvolutionChain from "../../components/EvolutionChain.astro";
+import { pokemon, encounters, megaEvolution } from "../../lib/data";
+import { pageTitle } from "../../lib/seo";
+
+export function getStaticPaths() {
+  return pokemon.map((p) => ({
+    params: { slug: p.slug },
+    props: { p },
+  }));
+}
+
+const { p } = Astro.props;
+
+// ---- Encounters (where to catch) ----
+const encs = encounters.filter((e) => e.pokemon_name === p.name);
+const encountersByRegion = new Map<string, any>();
+for (const enc of encs) {
+  if (!encountersByRegion.has(enc.region_slug)) {
+    encountersByRegion.set(enc.region_slug, {
+      region_slug: enc.region_slug,
+      region_name: enc.region_name,
+      phase: enc.phase,
+      methods: [],
+    });
+  }
+  const r = encountersByRegion.get(enc.region_slug)!;
+  r.methods.push({
+    method: enc.encounter_method,
+    rate_percent: enc.rate_percent,
+    level_min: enc.level_min,
+    level_max: enc.level_max,
+    rarity: getRarity(enc.rate_percent),
+  });
+}
+const locations = Array.from(encountersByRegion.values());
+
+function getRarity(rate: number | null): string {
+  if (rate === null) return "common";
+  if (rate <= 5) return "very-rare";
+  if (rate <= 15) return "rare";
+  if (rate <= 30) return "uncommon";
+  return "common";
+}
+
+function formatPhase(phase: string): string {
+  return (
+    { "unova-pre-game": "Pre-HoF", "unova-post-game": "Post-HoF", johto: "Johto" } as Record<string, string>
+  )[phase] || phase;
+}
+
+// ---- Pretty version names for dex entries ----
+const VERSION_NAMES: Record<string, string> = {
+  red: "Red", blue: "Blue", yellow: "Yellow", gold: "Gold", silver: "Silver",
+  crystal: "Crystal", ruby: "Ruby", sapphire: "Sapphire", emerald: "Emerald",
+  firered: "FireRed", leafgreen: "LeafGreen", diamond: "Diamond", pearl: "Pearl",
+  platinum: "Platinum", heartgold: "HeartGold", soulsilver: "SoulSilver",
+  black: "Black", white: "White", "black-2": "Black 2", "white-2": "White 2",
+  x: "X", y: "Y", "omega-ruby": "Omega Ruby", "alpha-sapphire": "Alpha Sapphire",
+  sun: "Sun", moon: "Moon", "ultra-sun": "Ultra Sun", "ultra-moon": "Ultra Moon",
+  "lets-go-pikachu": "Let's Go Pikachu", "lets-go-eevee": "Let's Go Eevee",
+  sword: "Sword", shield: "Shield", "brilliant-diamond": "Brilliant Diamond", "shining-pearl": "Shining Pearl",
+  "legends-arceus": "Legends Arceus", scarlet: "Scarlet", violet: "Violet",
+  "legends-za": "Legends Z-A",
+};
+function versionName(v: string): string {
+  return VERSION_NAMES[v] || v.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+// ---- Ability helpers ----
+const abilityList: Array<{ name: string; hidden: boolean }> =
+  (p as any).abilities_detail?.length
+    ? (p as any).abilities_detail
+    : ((p as any).abilities || []).map((n: string) => ({ name: n, hidden: false }));
+
+const genus: string | null = (p as any).genus || null;
+const nationalId: number | null = (p as any).national_id ?? null;
+const heightM: number | null = (p as any).height_m ?? null;
+const weightKg: number | null = (p as any).weight_kg ?? null;
+const baseExp: number | null = (p as any).base_experience ?? null;
+const captureRate: number | null = (p as any).capture_rate ?? null;
+const generation: number | null = (p as any).generation ?? null;
+const baseStats = (p as any).base_stats ?? null;
+const defenses = (p as any).type_defenses ?? null;
+const dexEntries: Array<{ version: string; text: string }> = (p as any).dex_entries || [];
+const speciesId: number | null = (p as any).species_id ?? null;
+
+const dexIdLabel = nationalId ? `#${String(nationalId).padStart(4, "0")}` : "";
+
+// ---- Mega Evolution (local data, no runtime API) ----
+const megaEntries: any[] = ((megaEvolution as any).entries || []).filter(
+  (m: any) =>
+    m.base_pokemon_slug === p.slug ||
+    (m.species && m.species.toLowerCase() === p.name.toLowerCase())
+);
+const STAT_LABELS: Record<string, string> = {
+  hp: "HP", attack: "Atk", defense: "Def", sp_atk: "SpA", sp_def: "SpD", speed: "Spe",
+};
+---
+
+<BaseLayout
+  title={pageTitle(`${p.name} Pokédex: stats, evolution, locations & more`)}
+  description={`${p.name} in Boundless Black 2 — ${p.types.join("/")} type, base stats${baseStats ? ` (total ${baseStats.total})` : ""}, abilities, evolution and ${locations.length} location${locations.length === 1 ? "" : "s"} where you can catch it.`}
+>
+  <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
+    <!-- Breadcrumb -->
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <a href="/pokedex/" class="hover:text-dark-text">Pokédex</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">{p.name}</span>
+    </nav>
+
+    <!-- Header card -->
+    <div class="bg-dark-card rounded-xl border border-dark-border p-6 mb-6">
+      <div class="flex items-start justify-between gap-4 flex-wrap">
+        <div>
+          <h1 class="text-3xl font-extrabold mb-1">{p.name}</h1>
+          <p class="text-sm text-dark-muted">
+            {dexIdLabel}{genus ? ` · ${genus}` : ""}{generation ? ` · Gen ${generation}` : ""}
+          </p>
+        </div>
+        <div class="flex flex-col items-end gap-1">
+          <div class="flex gap-1.5">
+            {p.types.map((t) => <TypeBadge type={t} />)}
+          </div>
+          {p.is_regional_form && (
+            <span class="text-[11px] px-2 py-0.5 rounded bg-dark-border text-dark-muted font-bold uppercase tracking-wide">Regional Form</span>
+          )}
+        </div>
+      </div>
+
+      <!-- Quick facts -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5 text-sm">
+        <div class="bg-dark-bg/60 rounded-lg px-3 py-2">
+          <div class="text-[10px] uppercase tracking-wide text-dark-muted">Height</div>
+          <div class="font-bold">{heightM !== null ? `${heightM} m` : "—"}</div>
+        </div>
+        <div class="bg-dark-bg/60 rounded-lg px-3 py-2">
+          <div class="text-[10px] uppercase tracking-wide text-dark-muted">Weight</div>
+          <div class="font-bold">{weightKg !== null ? `${weightKg} kg` : "—"}</div>
+        </div>
+        <div class="bg-dark-bg/60 rounded-lg px-3 py-2">
+          <div class="text-[10px] uppercase tracking-wide text-dark-muted">Base Exp</div>
+          <div class="font-bold">{baseExp ?? "—"}</div>
+        </div>
+        <div class="bg-dark-bg/60 rounded-lg px-3 py-2">
+          <div class="text-[10px] uppercase tracking-wide text-dark-muted">Catch Rate</div>
+          <div class="font-bold">{captureRate ?? "—"}</div>
+        </div>
+      </div>
+
+      <!-- Abilities + status -->
+      <div class="grid sm:grid-cols-2 gap-4 mt-5 text-sm">
+        <div>
+          <h3 class="font-bold text-dark-muted text-xs uppercase tracking-wide mb-2">Abilities</h3>
+          {abilityList.length > 0 ? (
+            <ul class="space-y-1">
+              {abilityList.map((a) => (
+                <li>
+                  {a.name}
+                  {a.hidden && <span class="text-dark-muted text-xs ml-1">(hidden)</span>}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <span class="text-dark-muted italic">Not documented</span>
+          )}
+        </div>
+        <div>
+          <h3 class="font-bold text-dark-muted text-xs uppercase tracking-wide mb-2">In Boundless Black 2</h3>
+          <ul class="space-y-1">
+            <li>{p.seen_in_wild ? "✅ Found in the wild" : "❌ Not found in the wild"}</li>
+            <li>{p.seen_in_trainers ? "⚔️ Used by trainers" : "— Not on any trainer team"}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Base stats -->
+    {baseStats && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Base Stats</h2>
+        <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+          <StatsTable stats={baseStats} />
+        </div>
+      </div>
+    )}
+
+    <!-- Type defenses -->
+    {defenses && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Type Defenses</h2>
+        <p class="text-xs text-dark-muted mb-3">Damage multiplier when hit by each attacking type. Red = weak, green = resistant, faded = immune.</p>
+        <TypeDefenses defenses={defenses} />
+      </div>
+    )}
+
+    <!-- Evolution -->
+    {speciesId !== null && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Evolution</h2>
+        <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+          <EvolutionChain speciesId={speciesId} />
+        </div>
+      </div>
+    )}
+
+    <!-- Mega Evolution -->
+    {megaEntries.length > 0 && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Mega Evolution</h2>
+        <div class="space-y-4">
+          {megaEntries.map((m) => {
+            const mega = m.mega_form;
+            const deltas = m.stat_delta
+              ? Object.entries(m.stat_delta).filter(([k, v]) => k !== "total" && v !== 0)
+              : [];
+            return (
+              <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+                <div class="flex items-start justify-between gap-3 flex-wrap">
+                  <div>
+                    <div class="text-xs uppercase tracking-wide text-dark-muted">{m.stone}</div>
+                    <div class="text-xl font-bold mt-0.5">
+                      {mega ? mega.display_name : `Mega ${m.species}`}
+                      {m.is_custom && (
+                        <span class="tip text-[10px] px-1.5 py-0.5 rounded bg-dark-bg border border-dark-border text-dark-muted font-normal align-middle ml-2">
+                          custom
+                          <span class="tip-body">
+                            Custom Boundless Black 2 Mega Evolution — form stats are not published in the developer documentation.
+                          </span>
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                  {mega && (
+                    <div class="flex gap-1.5">
+                      {mega.types.map((t: string) => <TypeBadge type={t} />)}
+                    </div>
+                  )}
+                </div>
+
+                <p class="text-sm mt-3">
+                  <span class="text-dark-muted">Mega Stone: </span>
+                  <span class="font-semibold">{m.location}</span>
+                  {m.badge_label && <span class="text-dark-muted"> · {m.badge_label}</span>}
+                </p>
+
+                {mega ? (
+                  <>
+                    {mega.abilities?.length > 0 && (
+                      <p class="text-sm mt-1">
+                        <span class="text-dark-muted">Ability: </span>
+                        {mega.abilities.map((a: any, i: number) => (
+                          <span>{i > 0 ? ", " : ""}{a.name}{a.hidden ? " (hidden)" : ""}</span>
+                        ))}
+                      </p>
+                    )}
+                    <div class="grid sm:grid-cols-2 gap-4 mt-4">
+                      <div>
+                        <h3 class="text-xs uppercase tracking-wide text-dark-muted font-bold mb-2">Mega Base Stats</h3>
+                        <StatsTable stats={mega.base_stats} />
+                      </div>
+                      <div>
+                        <h3 class="text-xs uppercase tracking-wide text-dark-muted font-bold mb-2">Change vs Base Form</h3>
+                        <div class="flex flex-wrap gap-1.5">
+                          {deltas.map(([k, v]) => {
+                            const label = STAT_LABELS[k] || k;
+                            const baseVal = m.base_form?.base_stats?.[k];
+                            const megaVal = mega.base_stats?.[k];
+                            return (
+                              <span class="tip text-xs px-2 py-0.5 rounded bg-dark-bg border border-dark-border">
+                                {label}{" "}
+                                <span class={(v as number) > 0 ? "text-green-400" : "text-red-400"}>
+                                  {(v as number) > 0 ? "+" : ""}{v as number}
+                                </span>
+                                <span class="tip-body">
+                                  {label}: base {baseVal ?? "—"} → Mega {megaVal ?? "—"} ({(v as number) > 0 ? "+" : ""}{v as number})
+                                </span>
+                              </span>
+                            );
+                          })}
+                          {m.stat_delta?.total != null && (
+                            <span class="tip text-xs px-2 py-0.5 rounded bg-dark-border font-bold">
+                              BST +{m.stat_delta.total}
+                              <span class="tip-body">
+                                Total base stats: {m.base_form?.base_stats?.total ?? "—"} → {mega.base_stats?.total ?? "—"} (+{m.stat_delta.total})
+                              </span>
+                            </span>
+                          )}
+                        </div>
+                        <div class="tip text-xs text-dark-muted mt-3 inline-block">
+                          Height: {mega.height_m} m · Weight: {mega.weight_kg} kg
+                          {m.base_form && (
+                            <span class="tip-body">
+                              Base form: {m.base_form.height_m} m · {m.base_form.weight_kg} kg
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <p class="text-xs text-dark-muted italic mt-2">
+                    Custom Mega Evolution — form stats are not published in the developer documentation.
+                  </p>
+                )}
+              </div>
+            );
+          })}
+        </div>
+        <a href="/mega-evolution/" class="inline-block text-sm text-dark-accent hover:underline mt-3">
+          See all 124 Mega Stones →
+        </a>
+      </div>
+    )}
+
+    <!-- Dex entries -->
+    {dexEntries.length > 0 && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Pokédex Entries</h2>
+        <div class="space-y-2">
+          {dexEntries.map((e) => (
+            <div class="bg-dark-card rounded-lg border border-dark-border p-4">
+              <div class="text-[11px] uppercase tracking-wide text-dark-accent font-bold mb-1">{versionName(e.version)}</div>
+              <p class="text-sm text-dark-text/90">{e.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <!-- Locations -->
+    {locations.length > 0 && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Where to catch {p.name}</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm border-collapse">
+            <thead>
+              <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+                <th class="text-left py-2 pr-4">Region</th>
+                <th class="text-left py-2 pr-4">Stage</th>
+                <th class="text-left py-2 pr-4">Method</th>
+                <th class="text-left py-2 pr-4">Rate</th>
+                <th class="text-left py-2">Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              {locations.flatMap((loc) =>
+                loc.methods.map((m: any, i: number) => (
+                  <tr class="border-b border-dark-border/50">
+                    {i === 0 ? (
+                      <>
+                        <td class="py-2 pr-4 font-bold" rowspan={loc.methods.length}>
+                          <a href={`/routes/${loc.region_slug}/`} class="text-dark-accent hover:underline">
+                            {loc.region_name}
+                          </a>
+                        </td>
+                        <td class="py-2 pr-4 text-dark-muted" rowspan={loc.methods.length}>
+                          {formatPhase(loc.phase)}
+                        </td>
+                      </>
+                    ) : null}
+                    <td class="py-2 pr-4">{m.method}</td>
+                    <td class="py-2 pr-4">
+                      {m.rate_percent !== null ? (
+                        <span class={`inline-block px-2 py-0.5 rounded text-xs font-bold rarity-${m.rarity}`}>
+                          {m.rate_percent}%
+                        </span>
+                      ) : "—"}
+                    </td>
+                    <td class="py-2">
+                      {m.level_min !== null
+                        ? `Lv ${m.level_min}${m.level_max !== null && m.level_max !== m.level_min ? `–${m.level_max}` : ""}`
+                        : "—"}
+                    </td>
+                  </tr>
+                ))
+              )}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    )}
+
+    <!-- Moves observed -->
+    {p.moves && p.moves.length > 0 && (
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-3">Moves Observed</h2>
+        <p class="text-xs text-dark-muted mb-3">* Moves seen on trainer-owned {p.name} in the developer docs — not a complete learnset.</p>
+        <div class="flex flex-wrap gap-2">
+          {p.moves.map((m) => (
+            <span class="bg-dark-card border border-dark-border px-3 py-1 rounded text-sm">{m}</span>
+          ))}
+        </div>
+      </div>
+    )}
+
+    <!-- Data source note -->
+    <p class="text-xs text-dark-muted border-t border-dark-border pt-4 mt-8">
+      Base stats, evolution and Pokédex text from PokeAPI. Encounter data from the Boundless Black 2 developer documentation. Mega Evolution forms from PokeAPI; Mega Stone locations from the developer docs.
+    </p>
+  </section>
+</BaseLayout>
