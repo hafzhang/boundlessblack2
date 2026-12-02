@@ -1,0 +1,37 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { pageTitle } from "../lib/seo";
+---
+
+<BaseLayout
+  title={pageTitle("Page Not Found")}
+  description="The requested Boundless Black 2 guide page could not be found."
+  noindex={true}
+>
+  <section class="max-w-3xl mx-auto px-4 py-16 text-center">
+    <p class="text-dark-accent font-mono font-bold mb-3">404</p>
+    <h1 class="text-3xl md:text-4xl font-extrabold mb-4">Page not found</h1>
+    <p class="text-dark-muted leading-relaxed mb-8">
+      The page may have moved, or the address may be incorrect. Use one of these links to continue
+      browsing the Boundless Black 2 guide.
+    </p>
+    <div class="grid sm:grid-cols-2 gap-3 text-left">
+      <a href="/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <strong class="block text-sm">Home</strong>
+        <span class="text-xs text-dark-muted">Guide overview and key resources</span>
+      </a>
+      <a href="/pokedex/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <strong class="block text-sm">Pokédex</strong>
+        <span class="text-xs text-dark-muted">Search all documented Pokémon</span>
+      </a>
+      <a href="/routes/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <strong class="block text-sm">Routes &amp; Encounters</strong>
+        <span class="text-xs text-dark-muted">Find wild Pokémon by area</span>
+      </a>
+      <a href="/install/" class="bg-dark-card border border-dark-border rounded-xl p-4 hover:border-dark-accent/50">
+        <strong class="block text-sm">Installation Guide</strong>
+        <span class="text-xs text-dark-muted">Setup steps and common fixes</span>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

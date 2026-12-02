@@ -40,6 +40,52 @@ const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
       </div>
     </div>
 
+    <section class="bg-dark-card rounded-xl border border-dark-border p-5 mb-6" aria-labelledby="safe-update">
+      <h2 id="safe-update" class="text-xl font-bold mb-3">Safe update checklist</h2>
+      <ol class="list-decimal pl-5 space-y-2 text-sm text-dark-muted leading-relaxed">
+        <li>
+          <strong class="text-dark-text">Read the official release notes first.</strong>
+          Check whether the update changes save compatibility, patching requirements or the supported base game before replacing anything.
+        </li>
+        <li>
+          <strong class="text-dark-text">Back up your save and current game files.</strong>
+          Keep a separate copy of your <code>.sav</code>, your current patched game and your clean legally obtained base ROM. Do not overwrite the only copy.
+        </li>
+        <li>
+          <strong class="text-dark-text">Patch a clean base ROM again.</strong>
+          Use the developer's current patcher rather than applying a new update on top of an already modified file, unless the official instructions explicitly say otherwise.
+        </li>
+        <li>
+          <strong class="text-dark-text">Test before deleting the old version.</strong>
+          Load a copy of your save, confirm that your party, location and progress look correct, and keep the previous version available until you are satisfied.
+        </li>
+      </ol>
+      <a href="/install/" class="inline-block mt-4 text-sm text-dark-accent hover:underline">
+        Review the full installation and troubleshooting guide →
+      </a>
+    </section>
+
+    <section class="mb-8" aria-labelledby="version-meaning">
+      <h2 id="version-meaning" class="text-xl font-bold mb-3">What the version number means</h2>
+      <div class="space-y-3 text-sm text-dark-muted leading-relaxed">
+        <p>
+          The version shown here identifies the <strong class="text-dark-text">developer documentation snapshot</strong>
+          used to build this website. It tells you which data revision is reflected in the Pokédex, encounters,
+          Mega Stone locations, items and level caps; it is not a separate release published by this site.
+        </p>
+        <p>
+          The source documentation does not currently include a structured changelog, so individual patch entries
+          below may be empty even when a current version is shown. For exact bug fixes, balance changes and save
+          compatibility notices, use the official release notes linked above. When a new documentation snapshot is
+          imported, the relevant pages are regenerated together to avoid mixing data from different versions.
+        </p>
+        <p>
+          This is an unofficial reference site. It does not host ROMs, patches, pre-patched games or other Nintendo
+          game files, and it cannot provide technical support for unofficial downloads.
+        </p>
+      </div>
+    </section>
+
     <!-- Tracked patches -->
     {patches.length > 0 ? (
       <div class="space-y-4">

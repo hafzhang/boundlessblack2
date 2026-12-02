@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://boundlessblack2.guide/sitemap.xml
+Sitemap: https://www.boundlessblack2.guide/sitemap.xml

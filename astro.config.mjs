@@ -3,7 +3,7 @@ import tailwind from "@astrojs/tailwind";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://boundlessblack2.guide",
+  site: "https://www.boundlessblack2.guide",
   integrations: [tailwind()],
   build: {
     // Static output (default), SSR not needed

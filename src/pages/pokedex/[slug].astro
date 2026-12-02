@@ -169,9 +169,9 @@ const jsonLd = [
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://boundlessblack2.guide/" },
-      { "@type": "ListItem", position: 2, name: "Pokédex", item: "https://boundlessblack2.guide/pokedex/" },
-      { "@type": "ListItem", position: 3, name: p.name, item: `https://boundlessblack2.guide/pokedex/${p.slug}/` },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.boundlessblack2.guide/" },
+      { "@type": "ListItem", position: 2, name: "Pokédex", item: "https://www.boundlessblack2.guide/pokedex/" },
+      { "@type": "ListItem", position: 3, name: p.name, item: `https://www.boundlessblack2.guide/pokedex/${p.slug}/` },
     ],
   },
   {
@@ -187,7 +187,7 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={pageTitle(`${p.name} Pokédex: stats, evolution, locations & more`)}
+  title={pageTitle(`${p.name} Pokédex — Stats & Locations`)}
   description={`${p.name} in Boundless Black 2 — ${p.types.join("/")} type, base stats${baseStats ? ` (total ${baseStats.total})` : ""}, abilities, evolution and ${locations.length} location${locations.length === 1 ? "" : "s"} where you can catch it.`}
   image={ogImage}
   jsonLd={jsonLd}

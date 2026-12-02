@@ -8,20 +8,34 @@ export interface Props {
   description?: string;
   image?: string | null;
   jsonLd?: Record<string, any> | Record<string, any>[];
+  noindex?: boolean;
 }
 
 const {
   title = "Boundless Black 2 Guide — Pokédex, Routes, Install & Updates",
   description = "Unofficial guide to the Boundless Black 2 ROM hack: full Pokédex, all 161 routes, wild encounters, Mega Stones, level caps and installation steps.",
-  image = null,
+  image = "/og-default.png",
   jsonLd = [],
+  noindex = false,
 } = Astro.props;
 
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
-const blocks = Array.isArray(jsonLd) ? jsonLd : [jsonLd];
-const imageUrl = image
-  ? new URL(image, Astro.site ?? Astro.url).toString()
-  : undefined;
+const siteUrl = Astro.site?.toString();
+const pageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: title,
+  description,
+  url: canonical,
+  inLanguage: "en",
+  isPartOf: {
+    "@type": "WebSite",
+    name: "Boundless Black 2 Guide",
+    url: siteUrl,
+  },
+};
+const blocks = [pageJsonLd, ...(Array.isArray(jsonLd) ? jsonLd : [jsonLd])];
+const imageUrl = new URL(image || "/og-default.png", Astro.site ?? Astro.url).toString();
 ---
 <!doctype html>
 <html lang="en">
@@ -30,6 +44,7 @@ const imageUrl = image
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#15171c" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     {canonical && <link rel="canonical" href={canonical} />}

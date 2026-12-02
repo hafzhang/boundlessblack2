@@ -13,6 +13,11 @@ export function getStaticPaths() {
 
 const { region } = Astro.props;
 
+const sameNameRegions = regions.filter((r) => r.name === region.name);
+const partNumber = sameNameRegions.findIndex((r) => r.slug === region.slug) + 1;
+const displayName = partNumber > 1 ? `${region.name} (Part ${partNumber})` : region.name;
+const routeTitle = displayName.length > 44 ? displayName : `${displayName} — Encounters`;
+
 // Get all encounters for this region
 const regionEncounters = encounters.filter((e) => e.region_slug === region.slug);
 
@@ -48,8 +53,8 @@ const uniquePokemon = [...new Set(regionEncounters.map((e) => e.pokemon_name))].
 ---
 
 <BaseLayout
-  title={pageTitle(`${region.name} — Where to catch Pokémon`)}
-  description={`All wild Pokémon encounters at ${region.name} in Boundless Black 2 — ${regionEncounters.length} entries across ${sortedMethods.length} method${sortedMethods.length !== 1 ? "s" : ""}.`}
+  title={pageTitle(routeTitle)}
+  description={`All wild Pokémon encounters at ${displayName} in Boundless Black 2 — ${regionEncounters.length} entries across ${sortedMethods.length} method${sortedMethods.length !== 1 ? "s" : ""}.`}
 >
   <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
     <!-- Breadcrumb -->
@@ -58,12 +63,12 @@ const uniquePokemon = [...new Set(regionEncounters.map((e) => e.pokemon_name))].
       <span class="mx-1">/</span>
       <a href="/routes/" class="hover:text-dark-text">Routes</a>
       <span class="mx-1">/</span>
-      <span class="text-dark-text">{region.name}</span>
+      <span class="text-dark-text">{displayName}</span>
     </nav>
 
     <!-- Header -->
     <div class="bg-dark-card rounded-xl border border-dark-border p-6 mb-6">
-      <h1 class="text-3xl font-extrabold mb-2">{region.name}</h1>
+      <h1 class="text-3xl font-extrabold mb-2">{displayName}</h1>
       <div class="flex flex-wrap items-center gap-3 text-sm text-dark-muted">
         <span class="px-2 py-0.5 rounded bg-dark-border text-dark-text font-bold text-xs uppercase tracking-wide">
           {phaseLabels[region.phase] || region.phase}

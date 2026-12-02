@@ -8,9 +8,15 @@ const description =
   "Where to buy Ability Capsules, Ability Patches, Bottle Caps and Nature Mints in Boundless Black 2, plus the full Mega Stone list by gym badge.";
 
 const entries = (megaEvolution as any).entries || [];
-const stoneGroups = new Map<number, number>();
-for (const e of entries) stoneGroups.set(e.badge, (stoneGroups.get(e.badge) || 0) + 1);
-const stoneSummary = [...stoneGroups.entries()].sort((a, b) => a[0] - b[0]);
+const stoneGroups = new Map<string, { label: string; count: number }>();
+for (const e of entries) {
+  const label = e.badge_label || "Other";
+  const group = stoneGroups.get(label) || { label, count: 0 };
+  group.count += 1;
+  stoneGroups.set(label, group);
+}
+const stoneSummary = [...stoneGroups.values()];
+const badgeAnchor = (label: string) => `badge-${label.replace(/\s+/g, "-").toLowerCase()}`;
 
 const reminderGirl = [
   { item: "Ability Capsule", price: "$30,000", effect: "Switches a Pokémon between its two normal abilities." },
@@ -30,8 +36,8 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://boundlessblack2.guide/" },
-    { "@type": "ListItem", position: 2, name: "Items", item: "https://boundlessblack2.guide/items/" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.boundlessblack2.guide/" },
+    { "@type": "ListItem", position: 2, name: "Items", item: "https://www.boundlessblack2.guide/items/" },
   ],
 };
 ---
@@ -107,10 +113,10 @@ const jsonLd = {
       unlock in batches tied to gym badges, so you cannot collect them all in one sweep of Unova.
     </p>
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
-      {stoneSummary.map(([badge, count]) => (
-        <a href={`/mega-evolution/#badge-${badge}`} class="bg-dark-card border border-dark-border rounded-lg p-3 text-center hover:border-dark-accent/50">
-          <div class="text-2xl font-extrabold text-dark-accent font-mono">{count}</div>
-          <div class="text-xs text-dark-muted mt-0.5">{badge === 9 ? "Post-game" : `${badge} badge${badge === 1 ? "" : "s"}`}</div>
+      {stoneSummary.map((group) => (
+        <a href={`/mega-evolution/#${badgeAnchor(group.label)}`} class="bg-dark-card border border-dark-border rounded-lg p-3 text-center hover:border-dark-accent/50">
+          <div class="text-2xl font-extrabold text-dark-accent font-mono">{group.count}</div>
+          <div class="text-xs text-dark-muted mt-0.5">{group.label}</div>
         </a>
       ))}
     </div>

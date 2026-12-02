@@ -1,5 +1,5 @@
 import type { APIRoute } from "astro";
-import { pokemon, regions, GENERATIONS } from "../lib/data";
+import { pokemon, regions, GENERATIONS, meta } from "../lib/data";
 
 const STATIC_PATHS = [
   "/",
@@ -22,7 +22,8 @@ const STATIC_PATHS = [
 ];
 
 export const GET: APIRoute = ({ site }) => {
-  const base = (site?.toString() || "https://boundlessblack2.guide/").replace(/\/$/, "");
+  const base = (site?.toString() || "https://www.boundlessblack2.guide/").replace(/\/$/, "");
+  const lastmod = new Date(meta.generated_at).toISOString().slice(0, 10);
   const urls = [
     ...STATIC_PATHS,
     ...GENERATIONS.map((g) => `/pokedex/gen-${g.gen}/`),
@@ -31,7 +32,7 @@ export const GET: APIRoute = ({ site }) => {
   ];
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map((u) => `  <url><loc>${base}${u}</loc></url>`).join("\n")}
+${urls.map((u) => `  <url><loc>${base}${u}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")}
 </urlset>`;
   return new Response(body, {
     headers: { "Content-Type": "application/xml; charset=utf-8" },
