@@ -64,6 +64,8 @@ const imageUrl = new URL(image || "/og-default.png", Astro.site ?? Astro.url).to
     {blocks.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />
     ))}
+    <!-- Google AdSense -->
+    <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1306182464724668" crossorigin="anonymous"></script>
   </head>
   <body class="min-h-screen flex flex-col">
     <Header />
