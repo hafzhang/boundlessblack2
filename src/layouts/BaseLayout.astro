@@ -68,7 +68,35 @@ const imageUrl = new URL(image || "/og-default.png", Astro.site ?? Astro.url).to
   <body class="min-h-screen flex flex-col">
     <Header />
     <main class="flex-1">
+      <!-- Top ad slot: 728x90 leaderboard + container banner -->
+      <div class="ad-slot flex justify-center overflow-hidden px-2 py-3" aria-hidden="true">
+        <script is:inline>
+          atOptions = {
+            'key' : 'e4c86e9b6719444984b27ce3f2c2757d',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script is:inline data-cfasync="false" src="https://bauval.org/22/e4c86e9b6719444984b27ce3f2c2757d"></script>
+        <script is:inline async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/a1d813c57b0fea60ff5f65aa5426c259"></script>
+        <div id="container-a1d813c57b0fea60ff5f65aa5426c259"></div>
+      </div>
       <slot />
+      <!-- Bottom ad slot: 320x50 -->
+      <div class="ad-slot flex justify-center overflow-hidden px-2 py-3" aria-hidden="true">
+        <script is:inline>
+          atOptions = {
+            'key' : 'cd8f2a0e00a651ba30b7463bf14ce806',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+        <script is:inline data-cfasync="false" src="https://bauval.org/22/cd8f2a0e00a651ba30b7463bf14ce806"></script>
+      </div>
     </main>
     <Footer />
   </body>
