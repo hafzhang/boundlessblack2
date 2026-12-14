@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { meta } from "../../lib/data";
 import patchesData from "../../../data/patches.json";
 import { pageTitle } from "../../lib/seo";
+import { alternatesFor } from "../../lib/i18n";
 
 const patches = (patchesData as any).patches ?? [];
 const currentVersion = meta.data_version;
@@ -12,6 +13,7 @@ const generated = new Date(meta.generated_at).toISOString().slice(0, 10);
 <BaseLayout
   title={pageTitle(`Patch Notes — ${currentVersion}`)}
   description={`Boundless Black 2 version updates and patch notes. Currently tracking data version ${currentVersion}.`}
+  alternates={alternatesFor("patch")}
 >
   <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
     <h1 class="text-3xl font-extrabold mb-2">Patch Notes</h1>

@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import LangBar from "../../../components/LangBar.astro";
+import { COPY, alternatesFor, LOCALE_HTML_LANG, TRANSLATED_LOCALES, type TranslatedLocale } from "../../../lib/i18n";
+import patchesData from "../../../../data/patches.json";
+
+export function getStaticPaths() {
+  return TRANSLATED_LOCALES.map((locale) => ({
+    params: { lang: locale },
+    props: { locale },
+  }));
+}
+
+interface Props {
+  locale: TranslatedLocale;
+}
+
+const { locale } = Astro.props;
+const copy = COPY[locale];
+const t = copy.patch;
+const patches = ((patchesData as any).patches ?? []) as any[];
+---
+
+<BaseLayout title={t.title} description={t.description} htmlLang={LOCALE_HTML_LANG[locale]} alternates={alternatesFor("patch")}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <LangBar page="patch" current={locale} />
+    <h1 class="text-3xl font-extrabold mb-3">{t.h1}</h1>
+    <p class="text-dark-muted leading-relaxed mb-6">{t.intro}</p>
+
+    <div class="overflow-x-auto mb-6">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+            <th class="text-left py-2 pr-4">{t.colVersion}</th>
+            <th class="text-left py-2 pr-4">{t.colDate}</th>
+            <th class="text-left py-2 pr-4">{t.colSave}</th>
+            <th class="text-left py-2">{t.colSource}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {patches.map((p) => (
+            <tr class="border-b border-dark-border/50 align-top">
+              <td class="py-2.5 pr-4 font-bold whitespace-nowrap">{p.version}</td>
+              <td class="py-2.5 pr-4 text-dark-muted whitespace-nowrap">{p.date}</td>
+              <td class="py-2.5 pr-4 text-dark-text">{p.version === "v1.0" ? t.saveInitial : t.saveNotStated}</td>
+              <td class="py-2.5">
+                <a href={p.source_url} target="_blank" rel="noopener" class="text-dark-accent hover:underline">
+                  {p.version} ↗
+                </a>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <p class="text-sm text-dark-muted leading-relaxed mb-6">{t.footerNote}</p>
+
+    <div class="grid sm:grid-cols-2 gap-3">
+      <a href="https://magickappy.github.io/boundless-black-2/download/" target="_blank" rel="noopener" class="bg-dark-card rounded-xl border border-dark-border p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Official download ↗</div>
+        <p class="text-xs text-dark-muted mt-1">magickappy.github.io/boundless-black-2</p>
+      </a>
+      <a href="https://github.com/magickappy/boundless-black-2/commits/main/" target="_blank" rel="noopener" class="bg-dark-card rounded-xl border border-dark-border p-4 hover:border-dark-accent/50">
+        <div class="font-bold text-sm">Official version history ↗</div>
+        <p class="text-xs text-dark-muted mt-1">github.com/magickappy/boundless-black-2</p>
+      </a>
+    </div>
+
+    <p class="text-sm text-dark-muted mt-8 leading-relaxed">
+      {t.englishNote}
+      <a href="/patch/" class="text-dark-accent hover:underline">/patch/</a>
+    </p>
+    <p class="text-sm text-dark-muted mt-4">
+      <a href={`/${locale}/install/`} class="text-dark-accent hover:underline">{copy.nav.install} →</a>
+    </p>
+  </section>
+</BaseLayout>

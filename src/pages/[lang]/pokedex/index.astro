@@ -1,0 +1,67 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import LangBar from "../../../components/LangBar.astro";
+import { COPY, alternatesFor, LOCALE_HTML_LANG, TRANSLATED_LOCALES, type TranslatedLocale } from "../../../lib/i18n";
+import { POKEDEX_STATS, GENERATIONS } from "../../../lib/data";
+
+export function getStaticPaths() {
+  return TRANSLATED_LOCALES.map((locale) => ({
+    params: { lang: locale },
+    props: { locale },
+  }));
+}
+
+interface Props {
+  locale: TranslatedLocale;
+}
+
+const { locale } = Astro.props;
+const copy = COPY[locale];
+const t = copy.pokedex;
+const generationCount = (g: { range: [number, number] }) => g.range[1] - g.range[0] + 1;
+---
+
+<BaseLayout title={t.title} description={t.description} htmlLang={LOCALE_HTML_LANG[locale]} alternates={alternatesFor("pokedex")}>
+  <section class="max-w-4xl mx-auto px-4 pt-8 pb-12">
+    <LangBar page="pokedex" current={locale} />
+    <h1 class="text-3xl font-extrabold mb-3">{t.h1}</h1>
+    <p class="text-dark-muted leading-relaxed mb-6">{t.intro}</p>
+
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4 text-center">
+        <div class="text-2xl font-extrabold text-dark-accent">{POKEDEX_STATS.species}</div>
+        <div class="text-xs text-dark-muted mt-1">Species</div>
+      </div>
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4 text-center">
+        <div class="text-2xl font-extrabold text-dark-accent">{POKEDEX_STATS.entries}</div>
+        <div class="text-xs text-dark-muted mt-1">Entries</div>
+      </div>
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4 text-center">
+        <div class="text-2xl font-extrabold text-dark-accent">{POKEDEX_STATS.variants}</div>
+        <div class="text-xs text-dark-muted mt-1">Forms</div>
+      </div>
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4 text-center">
+        <div class="text-2xl font-extrabold text-dark-accent">{POKEDEX_STATS.documentedEntries}</div>
+        <div class="text-xs text-dark-muted mt-1">Documented</div>
+      </div>
+    </div>
+
+    <h2 class="text-xl font-bold mb-3">{t.gensTitle}</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-8">
+      {GENERATIONS.map((g) => (
+        <a href={`/pokedex/gen-${g.gen}/`} class="bg-dark-card rounded-lg border border-dark-border px-4 py-3 hover:border-dark-accent/50 transition-colors block">
+          <div class="font-bold text-sm">{g.label}</div>
+          <div class="text-xs text-dark-muted mt-0.5">{g.region} · {generationCount(g)}</div>
+        </a>
+      ))}
+    </div>
+
+    <p class="text-sm text-dark-muted leading-relaxed">
+      {t.englishNote}
+      <a href="/pokedex/" class="text-dark-accent hover:underline">/pokedex/</a>
+    </p>
+    <p class="text-sm text-dark-muted mt-4">
+      <a href={`/${locale}/`} class="text-dark-accent hover:underline">← {copy.nav.home}</a>
+    </p>
+  </section>
+</BaseLayout>

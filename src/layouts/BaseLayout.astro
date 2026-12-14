@@ -9,6 +9,8 @@ export interface Props {
   image?: string | null;
   jsonLd?: Record<string, any> | Record<string, any>[];
   noindex?: boolean;
+  htmlLang?: string;
+  alternates?: { hreflang: string; href: string }[];
 }
 
 const {
@@ -17,6 +19,8 @@ const {
   image = "/og-default.png",
   jsonLd = [],
   noindex = false,
+  htmlLang = "en",
+  alternates = [],
 } = Astro.props;
 
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
@@ -38,7 +42,7 @@ const blocks = [pageJsonLd, ...(Array.isArray(jsonLd) ? jsonLd : [jsonLd])];
 const imageUrl = new URL(image || "/og-default.png", Astro.site ?? Astro.url).toString();
 ---
 <!doctype html>
-<html lang="en">
+<html lang={htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -48,6 +52,9 @@ const imageUrl = new URL(image || "/og-default.png", Astro.site ?? Astro.url).to
     <meta name="theme-color" content="#15171c" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     {canonical && <link rel="canonical" href={canonical} />}
+    {alternates.map((a) => (
+      <link rel="alternate" hreflang={a.hreflang} href={a.href} />
+    ))}
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />

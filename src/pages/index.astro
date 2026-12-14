@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { meta, phaseLabels, POKEDEX_STATS } from "../lib/data";
 import { pageTitle, pageDescription } from "../lib/seo";
+import { alternatesFor } from "../lib/i18n";
 
 const phaseBreakdown = (meta as any).phase_breakdown || {};
 const stats = (meta as any).stats;
@@ -73,7 +74,7 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} jsonLd={jsonLd} alternates={alternatesFor("home")}>
   <!-- Hero -->
   <section class="max-w-6xl mx-auto px-4 pt-12 pb-8">
     <div class="text-center">
@@ -93,6 +94,44 @@ const jsonLd = [
         <a href="/install/" class="px-4 py-2 rounded-lg bg-dark-accent text-white text-sm font-bold hover:opacity-90">How to install →</a>
         <a href="/pokedex/" class="px-4 py-2 rounded-lg bg-dark-card border border-dark-border text-sm font-bold hover:border-dark-accent/60">Browse the Pokédex</a>
       </div>
+    </div>
+  </section>
+
+  <!-- Quick facts -->
+  <section class="max-w-4xl mx-auto px-4 pb-8">
+    <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+      <h2 class="text-lg font-bold mb-3">Boundless Black 2 at a glance</h2>
+      <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">What it is</dt>
+          <dd class="text-dark-text font-medium text-right">A large ROM hack of Pokémon Black 2</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Developer</dt>
+          <dd class="text-dark-text font-medium text-right">magickappy (unofficial fan project)</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Base ROM</dt>
+          <dd class="text-dark-text font-medium text-right">Clean Pokémon Black 2 (White 2 also works)</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Current version</dt>
+          <dd class="text-dark-text font-medium text-right">{meta.data_version}</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Length</dt>
+          <dd class="text-dark-text font-medium text-right">Two campaigns: Unova, then Johto after the Hall of Fame</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Plays on</dt>
+          <dd class="text-dark-text font-medium text-right">melonDS, DraStic, 3DS or flashcard</dd>
+        </div>
+      </dl>
+      <p class="text-xs text-dark-muted mt-3 leading-relaxed">
+        The developer documentation does not publish a completion time in hours, so this guide describes scope
+        instead of quoting one. Boundless Black 2 is distributed as a patch: you must supply your own legally
+        obtained base ROM.
+      </p>
     </div>
   </section>
 
@@ -265,6 +304,14 @@ const jsonLd = [
       <a href="/living-dex/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
         <h3 class="font-bold text-lg mb-1">Living Dex</h3>
         <p class="text-sm text-dark-muted">Track your caught Pokémon in the browser — no account needed.</p>
+      </a>
+      <a href="/special-encounters/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">Special Encounters</h3>
+        <p class="text-sm text-dark-muted">Where each Mythical and Legendary is documented, and what is not.</p>
+      </a>
+      <a href="/docs/" class="bg-dark-card rounded-xl border border-dark-border p-5 hover:border-dark-accent/50 transition-colors block">
+        <h3 class="font-bold text-lg mb-1">Documentation</h3>
+        <p class="text-sm text-dark-muted">The full documentation index: install, versions, dex, routes and more.</p>
       </a>
     </div>
   </section>

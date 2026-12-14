@@ -1,0 +1,179 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TypeBadge from "../../components/TypeBadge.astro";
+import { pokemon, encounters, phaseLabels, regionDisplayName, regionBySlug, meta } from "../../lib/data";
+
+const all = pokemon as any[];
+const encs = encounters as any[];
+const namesWithEncounters = new Set(encs.map((e) => e.pokemon_name));
+
+export function getStaticPaths() {
+  const encounterNames = new Set((encounters as any[]).map((e) => e.pokemon_name));
+  const list = (pokemon as any[]).filter(
+    (p) => p.is_mythical || (p.is_legendary && encounterNames.has(p.name))
+  );
+  return list.map((p) => ({
+    params: { slug: p.slug },
+    props: { p },
+  }));
+}
+
+interface Props {
+  p: any;
+}
+
+const { p } = Astro.props;
+
+const rows = encs
+  .filter((e) => e.pokemon_name === p.name)
+  .sort((a, b) => (a.phase || "").localeCompare(b.phase || ""));
+
+const methodSummary = (() => {
+  const byMethod = new Map<string, number>();
+  for (const r of rows) {
+    const key = r.encounter_method || "Unknown";
+    byMethod.set(key, (byMethod.get(key) || 0) + 1);
+  }
+  return [...byMethod.entries()].map(([method, count]) => ({ method, count }));
+})();
+
+const levelRange = (() => {
+  const levels = rows.flatMap((r) => [r.level_min, r.level_max]).filter((v) => typeof v === "number");
+  if (levels.length === 0) return null;
+  return { min: Math.min(...levels), max: Math.max(...levels) };
+})();
+
+const title = rows.length
+  ? `${p.name} in Boundless Black 2 — Wild Location & Rate`
+  : `${p.name} in Boundless Black 2 — Obtainability`;
+const description = rows.length
+  ? `Where to find ${p.name} in Boundless Black 2: ${rows.length} documented encounter row${rows.length === 1 ? "" : "s"} with method, rate and level, plus repeatability and version notes.`
+  : `${p.name} is a ${p.is_mythical ? "Mythical" : "Legendary"} Pokémon in Boundless Black 2. The developer documentation does not list a wild location, and this page does not invent one.`;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.boundlessblack2.guide/" },
+    { "@type": "ListItem", position: 2, name: "Special Encounters", item: "https://www.boundlessblack2.guide/special-encounters/" },
+    { "@type": "ListItem", position: 3, name: p.name, item: `https://www.boundlessblack2.guide/special-encounters/${p.slug}/` },
+  ],
+};
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <a href="/special-encounters/" class="hover:text-dark-text">Special Encounters</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">{p.name}</span>
+    </nav>
+
+    <div class="flex items-center gap-2 mb-2">
+      <h1 class="text-3xl font-extrabold">{p.name}</h1>
+      <span class="text-xs font-bold uppercase tracking-wide px-2 py-0.5 rounded bg-dark-card border border-dark-border text-dark-muted">
+        {p.is_mythical ? "Mythical" : "Legendary"}
+      </span>
+    </div>
+    <div class="flex flex-wrap items-center gap-2 mb-4">
+      {p.types?.map((t: string) => <TypeBadge type={t} />)}
+      <span class="text-sm text-dark-muted">{p.genus} · Generation {p.generation}</span>
+    </div>
+
+    {rows.length > 0 ? (
+      <p class="text-dark-muted leading-relaxed mb-6">
+        {p.name} appears in <strong class="text-dark-text">{rows.length} documented encounter row{rows.length === 1 ? "" : "s"}</strong>
+        {" "}across the official wild-encounter tables, using {methodSummary.map((m) => m.method.toLowerCase()).join(" and ")}
+        {levelRange && <> at level {levelRange.min === levelRange.max ? levelRange.min : `${levelRange.min}–${levelRange.max}`}</>}.
+        The locations below are exact route pages, so you can check every other Pokémon in the same area.
+      </p>
+    ) : (
+      <p class="text-dark-muted leading-relaxed mb-6">
+        {p.name} is a {p.is_mythical ? "Mythical" : "Legendary"} Pokémon in the Pokédex, but the developer
+        documentation does not list it as a wild encounter. There is no published route, method, rate or level for
+        it on this site's data snapshot. It may be distributed through an event, a gift or a trade, but that is
+        <strong class="text-dark-text">not described in the source</strong>, so no method is presented here.
+      </p>
+    )}
+
+    {rows.length > 0 && (
+      <section class="mb-8" aria-labelledby="locations">
+        <h2 id="locations" class="text-xl font-bold mb-3">Documented locations</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm border-collapse">
+            <thead>
+              <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+                <th class="text-left py-2 pr-4">Location</th>
+                <th class="text-left py-2 pr-4">Method</th>
+                <th class="text-right py-2 pr-4">Rate</th>
+                <th class="text-right py-2 pr-4">Level</th>
+                <th class="text-left py-2">Phase</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((r) => (
+                <tr class="border-b border-dark-border/50 align-top">
+                  <td class="py-2.5 pr-4 font-semibold">
+                    <a href={`/routes/${r.region_slug}/`} class="hover:text-dark-accent hover:underline">
+                      {regionDisplayName(regionBySlug.get(r.region_slug) ?? r)}
+                    </a>
+                  </td>
+                  <td class="py-2.5 pr-4 text-dark-muted">{r.encounter_method}</td>
+                  <td class="py-2.5 pr-4 text-right font-mono">
+                    {r.rate_percent !== null && r.rate_percent !== undefined ? `${r.rate_percent}%` : "—"}
+                  </td>
+                  <td class="py-2.5 pr-4 text-right font-mono">
+                    {r.level_min === r.level_max ? r.level_min : `${r.level_min}–${r.level_max}`}
+                  </td>
+                  <td class="py-2.5 text-dark-muted">{phaseLabels[r.phase] || r.phase}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <section class="grid sm:grid-cols-2 gap-3 mb-8">
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4">
+        <h2 class="text-sm font-bold mb-1">Can you get it more than once?</h2>
+        <p class="text-xs text-dark-muted leading-relaxed">
+          {rows.length > 0
+            ? "Yes — these are ordinary wild encounters, so they repeat every time the area rolls a new encounter. The rate is per encounter, not per save file."
+            : "Not officially stated. With no documented encounter, repeatability cannot be confirmed from the source."}
+        </p>
+      </div>
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4">
+        <h2 class="text-sm font-bold mb-1">Which version added it?</h2>
+        <p class="text-xs text-dark-muted leading-relaxed">
+          The data reflects documentation <strong class="text-dark-text">{meta.data_version}</strong>. The official
+          version commits do not publish a per-Pokémon changelog, so an exact “added in version X” claim is not
+          available and is not invented.
+        </p>
+      </div>
+      <div class="bg-dark-card rounded-xl border border-dark-border p-4 sm:col-span-2">
+        <h2 class="text-sm font-bold mb-1">Trigger conditions, items or events</h2>
+        <p class="text-xs text-dark-muted leading-relaxed">
+          Not officially stated. The developer documentation records wild encounter tables and trainer parties; it
+          does not describe a special trigger, key item or event distribution for this Pokémon. Check the
+          <a href="/patch/" class="underline hover:text-dark-text">patch notes</a> and the official documentation
+          before assuming one exists.
+        </p>
+      </div>
+    </section>
+
+    <div class="flex flex-wrap gap-2">
+      <a href={`/pokedex/${p.slug}/`} class="text-sm px-3 py-1.5 rounded-lg bg-dark-card border border-dark-border hover:border-dark-accent/60">
+        Stats, abilities &amp; learnset →
+      </a>
+      <a href="/legendaries/" class="text-sm px-3 py-1.5 rounded-lg bg-dark-card border border-dark-border hover:border-dark-accent/60">
+        All Legendaries &amp; Mythicals →
+      </a>
+      <a href="/special-encounters/" class="text-sm px-3 py-1.5 rounded-lg bg-dark-card border border-dark-border hover:border-dark-accent/60">
+        ← Special Encounters
+      </a>
+    </div>
+  </section>
+</BaseLayout>

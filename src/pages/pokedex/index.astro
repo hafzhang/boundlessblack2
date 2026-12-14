@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import TypeBadge from "../../components/TypeBadge.astro";
 import { pokemon, GENERATIONS, POKEDEX_STATS } from "../../lib/data";
 import { pageTitle, pageDescription } from "../../lib/seo";
+import { alternatesFor } from "../../lib/i18n";
 
 // Sort alphabetically
 const sorted = [...pokemon].sort((a, b) => a.name.localeCompare(b.name));
@@ -14,6 +15,7 @@ const letters = [...new Set(sorted.map((p) => p.name[0].toUpperCase()))].sort();
   description={pageDescription(
     `Browse ${POKEDEX_STATS.species} species across ${POKEDEX_STATS.entries} Pokédex entries, including forms and variants. ${POKEDEX_STATS.documentedEntries} entries appear in Boundless Black 2 developer documentation.`
   )}
+  alternates={alternatesFor("pokedex")}
 >
   <section class="max-w-6xl mx-auto px-4 pt-8 pb-12">
     <h1 class="text-3xl font-extrabold mb-2">Pokédex</h1>

@@ -1,0 +1,92 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import LangBar from "../../components/LangBar.astro";
+import { COPY, alternatesFor, LOCALE_HTML_LANG, TRANSLATED_LOCALES, type TranslatedLocale } from "../../lib/i18n";
+import { POKEDEX_STATS, meta } from "../../lib/data";
+
+export function getStaticPaths() {
+  return TRANSLATED_LOCALES.map((locale) => ({
+    params: { lang: locale },
+    props: { locale },
+  }));
+}
+
+interface Props {
+  locale: TranslatedLocale;
+}
+
+const { locale } = Astro.props;
+const copy = COPY[locale];
+const t = copy.home;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: `Pokémon Boundless Black 2 — ${copy.nav.home}`,
+  url: `https://www.boundlessblack2.guide/${locale}/`,
+  inLanguage: LOCALE_HTML_LANG[locale],
+  description: t.description,
+};
+---
+
+<BaseLayout
+  title={t.title}
+  description={t.description}
+  htmlLang={LOCALE_HTML_LANG[locale]}
+  alternates={alternatesFor("home")}
+  jsonLd={jsonLd}
+>
+  <section class="max-w-6xl mx-auto px-4 pt-8 pb-6">
+    <LangBar page="home" current={locale} />
+
+    <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight mb-2">{t.h1}</h1>
+    <p class="text-dark-accent font-semibold mb-3">{t.tagline}</p>
+    <p class="text-dark-muted max-w-3xl leading-relaxed">{t.intro}</p>
+
+    <div class="flex flex-wrap gap-2 mt-5">
+      <a href={`/${locale}/install/`} class="px-4 py-2 rounded-lg bg-dark-accent text-white text-sm font-bold hover:opacity-90">
+        {copy.nav.install} →
+      </a>
+      <a href={`/${locale}/pokedex/`} class="px-4 py-2 rounded-lg bg-dark-card border border-dark-border text-sm font-bold hover:border-dark-accent/60">
+        {copy.nav.pokedex}
+      </a>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-8">
+    <div class="bg-dark-card rounded-xl border border-dark-border p-5">
+      <h2 class="text-lg font-bold mb-3">{t.factsTitle}</h2>
+      <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+        {t.facts.map((f) => (
+          <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+            <dt class="text-dark-muted">{f.label}</dt>
+            <dd class="text-dark-text font-medium text-right">{f.value}</dd>
+          </div>
+        ))}
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Pokédex</dt>
+          <dd class="text-dark-text font-medium text-right">
+            {POKEDEX_STATS.species} / {POKEDEX_STATS.entries}
+          </dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Data</dt>
+          <dd class="text-dark-text font-medium text-right">{meta.data_version}</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 pb-10">
+    <h2 class="text-xl font-bold mb-4">{t.exploreTitle}</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      {t.links.map((l) => (
+        <a href={l.href} class="bg-dark-card rounded-xl border border-dark-border p-4 hover:border-dark-accent/50 transition-colors block">
+          <h3 class="font-bold text-sm mb-1">{l.label}</h3>
+          <p class="text-xs text-dark-muted leading-relaxed">{l.desc}</p>
+        </a>
+      ))}
+    </div>
+    <p class="text-sm text-dark-muted mt-6 leading-relaxed">{t.englishNote}</p>
+  </section>
+</BaseLayout>

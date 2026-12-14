@@ -1,0 +1,133 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { pokemon, encounters, meta } from "../../lib/data";
+
+const all = pokemon as any[];
+const encs = encounters as any[];
+
+const namesWithEncounters = new Set(encs.map((e) => e.pokemon_name));
+
+const mythicals = all
+  .filter((p) => p.is_mythical)
+  .sort((a, b) => (a.national_id ?? 9999) - (b.national_id ?? 9999));
+
+const legendaryWithLocation = all
+  .filter((p) => p.is_legendary && !p.is_mythical && namesWithEncounters.has(p.name))
+  .sort((a, b) => (a.national_id ?? 9999) - (b.national_id ?? 9999));
+
+const title = "Special Encounters — Mythical & Legendary Pokémon";
+const description =
+  "Where to obtain Mythical and Legendary Pokémon in Boundless Black 2. Each documented wild location is listed with method, rate and level, and every Pokémon without a documented location is labelled clearly instead of guessed.";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.boundlessblack2.guide/" },
+    { "@type": "ListItem", position: 2, name: "Special Encounters", item: "https://www.boundlessblack2.guide/special-encounters/" },
+  ],
+};
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <section class="max-w-5xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Special Encounters</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-3">Special Encounters</h1>
+    <p class="text-dark-muted leading-relaxed mb-4">
+      Mythical and Legendary Pokémon are the hardest part of a living dex, because the developer documentation
+      only records ordinary wild encounters and trainer parties. This section separates the Pokémon that have a
+      <strong class="text-dark-text">documented wild location</strong> from those the documentation does not
+      describe, so you never chase a method that has not been published.
+    </p>
+    <p class="text-sm text-dark-muted leading-relaxed mb-8">
+      Data snapshot: documentation <strong class="text-dark-text">{meta.data_version}</strong>. Where a trigger,
+      event item or repeatability rule is not in the source, the page says
+      <em>“Not officially stated”</em> instead of filling the gap with a guess.
+    </p>
+
+    <section class="mb-10" aria-labelledby="mythical">
+      <h2 id="mythical" class="text-2xl font-extrabold mb-1">Mythical Pokémon</h2>
+      <p class="text-sm text-dark-muted mb-4">
+        {mythicals.length} Mythical Pokémon are present in the Pokédex data. Status shows whether the developer
+        documentation lists a wild location for them.
+      </p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+        {mythicals.map((p) => {
+          const found = namesWithEncounters.has(p.name);
+          return (
+            <a
+              href={`/special-encounters/${p.slug}/`}
+              class="bg-dark-card rounded-lg border border-dark-border px-4 py-3 hover:border-dark-accent/50 transition-colors block"
+            >
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-sm">{p.name}</span>
+                <span
+                  class:list={[
+                    "text-[10px] font-bold uppercase tracking-wide px-1.5 py-0.5 rounded",
+                    found ? "bg-dark-accent text-white" : "bg-dark-bg text-dark-muted border border-dark-border",
+                  ]}
+                >
+                  {found ? "Wild location" : "No location"}
+                </span>
+              </div>
+              <div class="text-xs text-dark-muted mt-1">
+                {p.types?.join(" / ")} · Gen {p.generation}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </section>
+
+    <section class="mb-10" aria-labelledby="legendary">
+      <h2 id="legendary" class="text-2xl font-extrabold mb-1">Legendary Pokémon with a documented wild location</h2>
+      <p class="text-sm text-dark-muted mb-4">
+        These Legendary Pokémon appear in the official wild-encounter tables. Other Legendary Pokémon do not have
+        a documented wild location; see the
+        <a href="/legendaries/" class="underline hover:text-dark-text">Legendaries &amp; Mythicals index</a> for
+        the full roster.
+      </p>
+      {legendaryWithLocation.length > 0 ? (
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+          {legendaryWithLocation.map((p) => (
+            <a
+              href={`/special-encounters/${p.slug}/`}
+              class="bg-dark-card rounded-lg border border-dark-accent/30 px-4 py-3 hover:border-dark-accent/60 transition-colors block"
+            >
+              <div class="font-bold text-sm">{p.name}</div>
+              <div class="text-xs text-dark-muted mt-1">
+                {p.types?.join(" / ")} · Gen {p.generation} · wild location documented
+              </div>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p class="text-sm text-dark-muted italic">No Legendary Pokémon currently has a documented wild location.</p>
+      )}
+    </section>
+
+    <section aria-labelledby="how">
+      <h2 id="how" class="text-2xl font-extrabold mb-3">How to read these pages</h2>
+      <ul class="list-disc pl-5 space-y-2 text-sm text-dark-muted leading-relaxed">
+        <li>
+          <strong class="text-dark-text">Documented wild location</strong> means the Pokémon appears in a route's
+          encounter table with a method, rate and level. Those encounters are repeatable.
+        </li>
+        <li>
+          <strong class="text-dark-text">No location</strong> means the developer documentation does not list the
+          Pokémon as a wild encounter. It may still be obtainable through an event, a gift or a trade, but that is
+          not published, so this site does not invent a method.
+        </li>
+        <li>
+          Trainer-only appearances are not proof of player obtainability, so they are not presented as an
+          acquisition path.
+        </li>
+      </ul>
+    </section>
+  </section>
+</BaseLayout>

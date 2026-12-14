@@ -1,0 +1,220 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { meta, POKEDEX_STATS } from "../../lib/data";
+
+const title = "Pokémon Boundless Black 2 Documentation — Wiki & Dex";
+const description =
+  "Documentation hub for the Pokémon Boundless Black 2 ROM hack: installation, version updates, full Pokédex, 161 routes, level caps, Mega Stones, items and special encounters, with a short overview of how the hack differs from vanilla Black 2.";
+
+const sections = [
+  {
+    id: "install",
+    title: "Installation",
+    body: "Boundless Black 2 ships as a patch, not a standalone game. You supply a clean, legally obtained Black 2 or White 2 ROM, run the developer's browser patcher, and load the patched .nds in melonDS, DraStic or on modified hardware. The install page walks through all four steps plus the most common errors.",
+    links: [
+      { label: "Install guide", href: "/install/" },
+      { label: "Troubleshooting", href: "/install/#troubleshooting" },
+    ],
+  },
+  {
+    id: "versions",
+    title: "Version updates & patch notes",
+    body: "The official repository does not publish GitHub Releases or tags, so the patch notes transcribe each official version commit instead. Every entry states what the source confirms and whether a new save is officially required — when the source is silent, the page says “Not officially stated” rather than guessing.",
+    links: [
+      { label: "Patch notes", href: "/patch/" },
+      { label: "Official download page", href: "https://magickappy.github.io/boundless-black-2/download/" },
+    ],
+  },
+  {
+    id: "pokedex",
+    title: "Pokédex",
+    body: `The documentation lists ${POKEDEX_STATS.species} National Pokédex species across ${POKEDEX_STATS.entries} entries, because ${POKEDEX_STATS.variants} forms and variants have their own pages. ${POKEDEX_STATS.documentedEntries} entries appear in the developer documentation as wild encounters or trainer Pokémon. Every entry page carries types, abilities, base stats, evolution data and a documented-location table.`,
+    links: [
+      { label: "Full Pokédex", href: "/pokedex/" },
+      { label: "Evolutions", href: "/evolutions/" },
+      { label: "Regional forms", href: "/regional-forms/" },
+      { label: "Living Dex tracker", href: "/living-dex/" },
+    ],
+  },
+  {
+    id: "routes",
+    title: "Routes, areas & walkthrough",
+    body: "All 161 areas are documented with encounter tables, level ranges, trainer parties and pickup items. The walkthrough orders those areas along the main progression and links each one, so you can follow the campaign from the first gym to the Johto epilogue.",
+    links: [
+      { label: "Walkthrough", href: "/walkthrough/" },
+      { label: "All areas", href: "/routes/" },
+    ],
+  },
+  {
+    id: "progression",
+    title: "Level caps & gym progression",
+    body: "The hack replaces level scaling with hard caps: 15 at the start, then 21, 28, 34, 38, 45, 53 and 58 after each gym, and 74 at the Champion. After the Hall of Fame the cap disappears. Difficulty settings change trainer teams, not the caps.",
+    links: [
+      { label: "Level caps", href: "/level-caps/" },
+      { label: "Starters", href: "/starters/" },
+    ],
+  },
+  {
+    id: "mega",
+    title: "Mega Evolution, items & shops",
+    body: "124 Mega Stones are distributed across Unova and unlock in batches tied to gym badges. The items documentation also covers the Ability Capsule, Ability Patch, Bottle Caps, Nature Mints and EV items sold at the World Tournament grounds.",
+    links: [
+      { label: "Mega Evolution", href: "/mega-evolution/" },
+      { label: "Items & shops", href: "/items/" },
+    ],
+  },
+  {
+    id: "special",
+    title: "Legendaries & special encounters",
+    body: "Mythical and legendary Pokémon do not always appear in ordinary grass. The special-encounter documentation separates Pokémon with a documented wild location from those the developer documentation does not describe, and explains where a documented encounter exists.",
+    links: [
+      { label: "Special encounters", href: "/special-encounters/" },
+      { label: "Legendaries & mythicals", href: "/legendaries/" },
+    ],
+  },
+];
+
+const differences = [
+  { topic: "Base game", detail: "Pokémon Black 2 (White 2 also works as the base ROM)" },
+  { topic: "Pokédex", detail: `All ${POKEDEX_STATS.species} National Pokédex species, plus ${POKEDEX_STATS.variants} separate forms` },
+  { topic: "Type chart", detail: "Modern Fairy type and modern movepools" },
+  { topic: "Mega Evolution", detail: "124 Mega Stones, unlocked by gym badge" },
+  { topic: "Regions", detail: "Original Unova campaign plus a Johto campaign after the Hall of Fame" },
+  { topic: "Progression", detail: "Level caps instead of level scaling" },
+  { topic: "Difficulty", detail: "Easy, Normal and Hard change trainer teams only" },
+];
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.boundlessblack2.guide/" },
+      { "@type": "ListItem", position: 2, name: "Documentation", item: "https://www.boundlessblack2.guide/docs/" },
+    ],
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Pokémon Boundless Black 2 Documentation",
+    description,
+    url: "https://www.boundlessblack2.guide/docs/",
+    hasPart: sections.map((s) => ({
+      "@type": "WebPage",
+      name: s.title,
+      url: `https://www.boundlessblack2.guide/docs/#${s.id}`,
+    })),
+  },
+];
+---
+
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <section class="max-w-3xl mx-auto px-4 pt-8 pb-12">
+    <nav class="text-sm text-dark-muted mb-4">
+      <a href="/" class="hover:text-dark-text">Home</a>
+      <span class="mx-1">/</span>
+      <span class="text-dark-text">Documentation</span>
+    </nav>
+
+    <h1 class="text-3xl font-extrabold mb-3">Documentation</h1>
+    <p class="text-dark-muted leading-relaxed mb-4">
+      This is the documentation index for <strong class="text-dark-text">Pokémon Boundless Black 2</strong>, a
+      large ROM hack of Pokémon Black 2. It works like a wiki hub: each section below summarises one part of
+      the game and links to the detailed page. Everything is generated from the project's official developer
+      documentation, currently version <strong class="text-dark-text">{meta.data_version}</strong>.
+    </p>
+    <p class="text-dark-muted leading-relaxed mb-8">
+      If you are new, start with installation, then read the version history so you patch the right release.
+      If you are already playing, jump straight to the Pokédex, the walkthrough or the level caps.
+    </p>
+
+    <div class="bg-dark-card rounded-xl border border-dark-border p-5 mb-10">
+      <h2 class="text-lg font-bold mb-3">At a glance</h2>
+      <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Developer</dt>
+          <dd class="text-dark-text font-medium">magickappy (fan project)</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Base game</dt>
+          <dd class="text-dark-text font-medium">Pokémon Black 2 / White 2</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Current version</dt>
+          <dd class="text-dark-text font-medium">{meta.data_version}</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Species / entries</dt>
+          <dd class="text-dark-text font-medium">{POKEDEX_STATS.species} / {POKEDEX_STATS.entries}</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Areas</dt>
+          <dd class="text-dark-text font-medium">{meta.stats.regions}</dd>
+        </div>
+        <div class="flex justify-between gap-4 border-b border-dark-border/50 py-1.5">
+          <dt class="text-dark-muted">Platforms</dt>
+          <dd class="text-dark-text font-medium text-right">melonDS, DraStic, 3DS / flashcard</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="space-y-8">
+      {sections.map((s) => (
+        <section id={s.id} class="scroll-mt-20">
+          <h2 class="text-2xl font-bold text-dark-text mb-2">{s.title}</h2>
+          <p class="text-dark-muted leading-relaxed mb-3">{s.body}</p>
+          <div class="flex flex-wrap gap-2">
+            {s.links.map((l) => (
+              <a
+                href={l.href}
+                class="text-sm px-3 py-1.5 rounded-lg bg-dark-card border border-dark-border hover:border-dark-accent/60 text-dark-text"
+              >
+                {l.label} →
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <section id="differences" class="scroll-mt-20">
+        <h2 class="text-2xl font-bold text-dark-text mb-3">How Boundless Black 2 differs from vanilla Black 2</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm border-collapse">
+            <thead>
+              <tr class="text-xs uppercase tracking-wide text-dark-muted border-b border-dark-border">
+                <th class="text-left py-2 pr-4">Topic</th>
+                <th class="text-left py-2">Change</th>
+              </tr>
+            </thead>
+            <tbody>
+              {differences.map((d) => (
+                <tr class="border-b border-dark-border/50">
+                  <td class="py-2.5 pr-4 font-semibold whitespace-nowrap">{d.topic}</td>
+                  <td class="py-2.5 text-dark-muted">{d.detail}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="sources" class="scroll-mt-20">
+        <h2 class="text-2xl font-bold text-dark-text mb-3">Where this documentation comes from</h2>
+        <p class="text-dark-muted leading-relaxed">
+          Hack-specific data — encounters, trainer parties, Mega Stone locations, shop prices and level caps —
+          is parsed from the project's developer documentation. Base stats, abilities, typings, evolution
+          chains, flavour text and learnsets come from PokeAPI. Where the documentation is silent, pages say so
+          instead of inventing a value. See the
+          <a href="/about/" class="underline hover:text-dark-text">about page</a> for the full methodology.
+        </p>
+      </section>
+    </div>
+
+    <p class="text-sm text-dark-muted mt-10">
+      Prefer your own language? This documentation overview is also available in
+      <a href="/es/" class="text-dark-accent hover:underline">Español</a>,
+      <a href="/pt/" class="text-dark-accent hover:underline">Português</a> and
+      <a href="/it/" class="text-dark-accent hover:underline">Italiano</a>.
+    </p>
+  </section>
+</BaseLayout>
